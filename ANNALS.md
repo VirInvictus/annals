@@ -8,9 +8,9 @@ remain canonical; this file is a projection, reproducible with
 
 ## The shape of the work
 
-- **51 repositories tracked · 1,831 releases recorded · 5,695 commits, authored by Brandon LaRocque**
+- **51 repositories tracked · 1,831 releases recorded · 5,696 commits, authored by Brandon LaRocque**
 - Span: 2025-08-10 to 2026-12-05
-- This month (2026-12): 89 releases across 14 repos · 167 commits
+- This month (2026-12): 89 releases across 14 repos · 168 commits
 
 | Repository | What it is | Releases | Latest | Last release | Commits | Active since |
 |---|---|---:|---|---|---:|---|
@@ -44,7 +44,7 @@ remain canonical; this file is a projection, reproducible with
 | [vir-search](https://github.com/VirInvictus/vir-search) | Domain-agnostic Rust library parsing Calibre-style search expressions into a typed AST. | 12 | 1.4.3 | 2026-09-15 | 61 | 2026-08-23 |
 | whisker-street | Discord stock market where the server members are the stocks: presence-driven prices and a CPMM market maker. | 12 | 0.8.0 | 2026-11-18 | 17 | 2026-10-22 |
 | [Topograph](https://github.com/VirInvictus/Topograph) | Filesystem size explorer: lazy tree view plus a squarified cushion treemap (a qdirstat analog). | 11 | 0.4.1 | 2026-10-07 | 53 | 2026-08-14 |
-| annals | This generator: the workspace's whole work record, rendered from every repo's patchnotes and git history. | 11 | 0.8.0 | 2026-12-05 | 21 | 2026-10-09 |
+| annals | This generator: the workspace's whole work record, rendered from every repo's patchnotes and git history. | 11 | 0.8.0 | 2026-12-05 | 22 | 2026-10-09 |
 | [Docket](https://github.com/VirInvictus/Docket) | Native GTK4 plain-text task editor, clean-room faithful to the TaskPaper 3 format and query language. | 10 | 1.1.5 | 2026-12-02 | 30 | 2026-10-12 |
 | Commonplace |  | 9 | 0.6.3 | 2026-12-03 | 45 | 2026-11-17 |
 | [saforums.koplugin](https://github.com/VirInvictus/saforums.koplugin) | KOReader plugin reading the Something Awful Forums as native e-reader widgets: login, unread tracking, bookmarks. | 9 | 0.5.4 | 2026-10-24 | 63 | 2026-10-08 |
@@ -83,7 +83,7 @@ remain canonical; this file is a projection, reproducible with
 | 2026-09 | ▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇ 349 | ▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇ 1,712 |
 | 2026-10 | ▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇ 194 | ▇▇▇▇▇▇▇▇▇▇▇▇▇▇ 826 |
 | 2026-11 | ▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇ 193 | ▇▇▇▇▇▇▇▇▇ 575 |
-| 2026-12 | ▇▇▇▇▇▇▇ 89 | ▇▇▇ 167 |
+| 2026-12 | ▇▇▇▇▇▇▇ 89 | ▇▇▇ 168 |
 
 ## The languages
 
