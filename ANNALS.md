@@ -8,9 +8,9 @@ remain canonical; this file is a projection, reproducible with
 
 ## The shape of the work
 
-- **51 repositories tracked · 1,824 releases recorded · 5,930 commits, authored by Brandon LaRocque**
-- Span: 2025-08-10 to 2026-12-04
-- This month (2026-12): 82 releases across 13 repos · 178 commits
+- **50 repositories tracked · 1,792 releases recorded · 5,876 commits, authored by Brandon LaRocque**
+- Span: 2025-08-10 to 2026-12-05
+- This month (2026-12): 79 releases across 12 repos · 175 commits
 
 | Repository | What it is | Releases | Latest | Last release | Commits | Active since |
 |---|---|---:|---|---|---:|---|
@@ -25,15 +25,14 @@ remain canonical; this file is a projection, reproducible with
 | [Framework](https://github.com/VirInvictus/Framework) | Native GTK4 document viewer for PDF, DjVu, comics, and EPUB-class ebooks, on twin render pipelines. | 98 | 1.0.3 | 2026-11-17 | 175 | 2026-04-06 |
 | [cquarry](https://github.com/VirInvictus/cquarry) | Canonical read-only Calibre database layer with a faithful port of Calibre's search grammar; the opt-in write module is the one sanctioned mutation path. | 62 | 1.34.0 | 2026-12-04 | 349 | 2026-08-23 |
 | [opends](https://github.com/VirInvictus/opends) | Open toolkit and bugfix patches for SSI's Dark Sun CRPGs: save inspectors, format extractors, disassemblers, darkfixes. | 51 | - | 2026-12-02 | 497 | 2026-05-03 |
-| [Hermitage](https://github.com/VirInvictus/Hermitage) | Visually immersive GTK4 gallery browser for Calibre libraries, reading metadata.db read-only; ships a Flatpak. | 46 | 1.8.9 | 2026-12-01 | 124 | 2026-04-10 |
+| [Hermitage](https://github.com/VirInvictus/Hermitage) | Visually immersive GTK4 gallery browser for Calibre libraries, reading metadata.db read-only; ships a Flatpak. | 47 | 1.8.10 | 2026-12-05 | 125 | 2026-04-10 |
 | [deadbeef-cui](https://github.com/VirInvictus/deadbeef-cui) | Faceted library-browser plugin for DeaDBeeF in the Columns UI style, on medialib and scriptable presets. | 43 | 2.2.1 | 2026-10-22 | 198 | 2026-04-09 |
 | [Colophon](https://github.com/VirInvictus/Colophon) | GTK4 statistics viewer for KOReader reading logs; imports a copy of statistics.sqlite3, Cairo charts. | 35 | 2.6.2 | 2026-11-17 | 106 | 2026-07-03 |
 | [Hearthfall](https://github.com/VirInvictus/Hearthfall) | Grimdark clan-survival terminal game: stdlib-only engine, single seeded RNG, Textual TUI. | 35 | 0.28.0 | 2026-09-15 | 91 | 2026-07-19 |
 | hex |  | 35 | 0.23.0 | 2026-11-09 | 106 | 2026-11-04 |
-| [dragon-agents](https://github.com/VirInvictus/dragon-agents) | Local ZCode plugin of twenty-three read-only research subagents: repo mapping, release audits, CI triage, markets and finance briefs. | 34 | 1.7.5 | 2026-12-01 | 58 | 2026-09-03 |
 | Haveli | Two-player LAN digital build of Jaipur on a content-agnostic deterministic engine (private: the faithful dataset is git-ignored). | 28 | 1.2.0 | 2026-09-15 | 66 | 2026-06-15 |
 | [Quire](https://github.com/VirInvictus/Quire) | Soulver-style notepad calculator for Linux: plain-text sheets where prose and expressions share the page and answers fill a results column. | 26 | 1.5.7 | 2026-11-20 | 119 | 2026-10-05 |
-| [Carrel-calibre-web](https://github.com/VirInvictus/Carrel-calibre-web) | Fork of calibre-web carrying Carrel's code: single-user, database attached read-only, reads through cquarry. | 24 | 0.6.49 | 2026-12-01 | 130 | 2026-06-11 |
+| [Carrel-calibre-web](https://github.com/VirInvictus/Carrel-calibre-web) | Fork of calibre-web carrying Carrel's code: single-user, database attached read-only, reads through cquarry. | 25 | 0.6.50 | 2026-12-05 | 131 | 2026-06-11 |
 | [Carrel](https://github.com/VirInvictus/Carrel) | Contract and theme for a single-user Calibre reading room (CSS + docs; the code lives in the calibre-web fork). | 20 | 0.9.10 | 2026-09-15 | 75 | 2026-06-11 |
 | cquarry-plugins |  | 19 | 0.13.0 | 2026-12-04 | 21 | 2026-11-23 |
 | crash-course | Arcade aircraft-crash damage-maximizer (Burnout's crash mode rebuilt around airliners), built for my son. | 19 | 0.18.0 | 2026-10-07 | 31 | 2026-10-04 |
@@ -45,7 +44,7 @@ remain canonical; this file is a projection, reproducible with
 | whisker-street | Discord stock market where the server members are the stocks: presence-driven prices and a CPMM market maker. | 12 | 0.8.0 | 2026-11-18 | 17 | 2026-10-22 |
 | [Topograph](https://github.com/VirInvictus/Topograph) | Filesystem size explorer: lazy tree view plus a squarified cushion treemap (a qdirstat analog). | 11 | 0.4.1 | 2026-10-07 | 53 | 2026-08-14 |
 | [Docket](https://github.com/VirInvictus/Docket) | Native GTK4 plain-text task editor, clean-room faithful to the TaskPaper 3 format and query language. | 10 | 1.1.5 | 2026-12-02 | 30 | 2026-10-12 |
-| annals | This generator: the workspace's whole work record, rendered from every repo's patchnotes and git history. | 10 | 0.7.0 | 2026-11-18 | 141 | 2026-10-09 |
+| annals | This generator: the workspace's whole work record, rendered from every repo's patchnotes and git history. | 10 | 0.7.0 | 2026-11-18 | 142 | 2026-10-09 |
 | Commonplace |  | 9 | 0.6.3 | 2026-12-03 | 45 | 2026-11-17 |
 | [saforums.koplugin](https://github.com/VirInvictus/saforums.koplugin) | KOReader plugin reading the Something Awful Forums as native e-reader widgets: login, unread tracking, bookmarks. | 9 | 0.5.4 | 2026-10-24 | 63 | 2026-10-08 |
 | [2-kobo-style-sleepscreen-banner-prettified](https://github.com/VirInvictus/2-kobo-style-sleepscreen-banner-prettified) | KOReader user patch redrawing the sleep screen as a Kobo-style floating card (prettified fork). | 8 | 2.1.4 | 2026-09-14 | 29 | 2026-07-05 |
@@ -61,7 +60,7 @@ remain canonical; this file is a projection, reproducible with
 | quire-windows |  | 1 | 0.1.0 | ≈2026-11-20 | 1 | 2026-11-20 |
 | [1-timezone](https://github.com/VirInvictus/1-timezone) | KOReader user patch forcing a correct POSIX TZ inside the process. | 0 | - | - | 7 | 2026-07-05 |
 | [VirInvictus](https://github.com/VirInvictus/VirInvictus) | The GitHub profile README repo: one line and a shipping status per project. | 0 | - | - | 155 | 2026-06-22 |
-| [VirInvictus.github.io](https://github.com/VirInvictus/VirInvictus.github.io) | This site: static Jekyll on GitHub Pages; /patchnotes/ serves the annals record. | 0 | - | - | 371 | 2026-04-16 |
+| [VirInvictus.github.io](https://github.com/VirInvictus/VirInvictus.github.io) | This site: static Jekyll on GitHub Pages; /patchnotes/ serves the annals record. | 0 | - | - | 372 | 2026-04-16 |
 | [dead-reckoning-bookend-preset](https://github.com/VirInvictus/dead-reckoning-bookend-preset) | One-file KOReader preset: session pace, chapter ETA, projected finish. | 0 | - | - | 15 | 2026-07-03 |
 | project-void | Party-based isometric CRPG in the Dark Sun / Fallout 2 lineage on lethal Cairn combat math (pre-development). | 0 | - | - | 16 | 2026-04-17 |
 | project-yeschef | Grand-strategy restaurant sim in the CK3 / Victoria 3 lineage; you play the General Manager (pre-development). | 0 | - | - | 6 | 2026-05-23 |
@@ -80,14 +79,14 @@ remain canonical; this file is a projection, reproducible with
 | 2026-06 | ▇▇▇ 43 | ▇▇▇▇ 216 |
 | 2026-07 | ▇▇▇▇▇▇▇▇▇▇▇▇ 154 | ▇▇▇▇▇▇▇▇ 475 |
 | 2026-08 | ▇▇▇▇▇▇▇▇▇▇▇▇▇ 164 | ▇▇▇▇▇▇▇▇▇▇▇▇▇ 766 |
-| 2026-09 | ▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇ 349 | ▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇ 1,712 |
-| 2026-10 | ▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇ 194 | ▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇ 934 |
-| 2026-11 | ▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇ 193 | ▇▇▇▇▇▇▇▇▇▇▇ 691 |
-| 2026-12 | ▇▇▇▇▇▇▇ 82 | ▇▇▇ 178 |
+| 2026-09 | ▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇ 347 | ▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇ 1,705 |
+| 2026-10 | ▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇ 188 | ▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇ 923 |
+| 2026-11 | ▇▇▇▇▇▇▇▇▇▇▇▇▇▇ 172 | ▇▇▇▇▇▇▇▇▇▇▇ 658 |
+| 2026-12 | ▇▇▇▇▇▇ 79 | ▇▇▇ 175 |
 
 ## The languages
 
-536,523 lines of code · 27 languages · 50 repos
+535,151 lines of code · 27 languages · 49 repos
 
 Code lines measured by `tokei` over each tracked repo's tree: reference clones and fork checkouts (the `[languages]` exclude) never count, and neither do lockfiles or data formats. A snapshot of the trees as they stand, not a measure of authorship pace.
 
@@ -98,9 +97,9 @@ Code lines measured by `tokei` over each tracked repo's tree: reference clones a
 
 | Language | Share | Code lines | Repos |
 |---|---|---:|---:|
-| Python | ▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇ 41.4% | 221,880 | 25 |
-| Rust | ▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇ 35.2% | 188,692 | 13 |
-| GDScript | ▇▇▇▇▇ 9.2% | 49,568 | 6 |
+| Python | ▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇ 41.2% | 220,508 | 24 |
+| Rust | ▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇ 35.3% | 188,692 | 13 |
+| GDScript | ▇▇▇▇▇ 9.3% | 49,568 | 6 |
 | Lua | ▇▇▇ 5.3% | 28,208 | 6 |
 | C | ▇▇▇ 5.1% | 27,205 | 2 |
 | CSS | ▇ 1.1% | 6,122 | 6 |
@@ -114,14 +113,14 @@ Code lines measured by `tokei` over each tracked repo's tree: reference clones a
 
 ## Adoption
 
-Package downloads from PyPI and crates.io, without mirrors, as of 2026-12-03. The cache refreshes nightly via `scripts/fetch-adoption`.
+Package downloads from PyPI and crates.io, without mirrors, as of 2026-12-04. The cache refreshes nightly via `scripts/fetch-adoption`.
 
 | Package | Registry | 7 days | 30 days | 3 months | Lifetime |
 |---|---|---:|---:|---:|---:|
-| [bindery-cli](https://pypi.org/project/bindery-cli/) | PyPI | 1,599 | 3,961 | 9,332 | 9,437 |
-| [lattice-music](https://pypi.org/project/lattice-music/) | PyPI | 559 | 1,054 | 2,814 | 2,909 |
-| [calibrequarry](https://pypi.org/project/calibrequarry/) | PyPI | 1,928 | 4,733 | 13,161 | 13,270 |
-| [cquarry](https://pypi.org/project/cquarry/) | PyPI | 1,120 | 1,825 | 5,937 | 6,144 |
+| [bindery-cli](https://pypi.org/project/bindery-cli/) | PyPI | 2,399 | 4,499 | 10,129 | 10,323 |
+| [lattice-music](https://pypi.org/project/lattice-music/) | PyPI | 628 | 1,124 | 2,890 | 2,993 |
+| [calibrequarry](https://pypi.org/project/calibrequarry/) | PyPI | 2,268 | 5,100 | 13,531 | 13,650 |
+| [cquarry](https://pypi.org/project/cquarry/) | PyPI | 1,310 | 2,014 | 5,980 | 6,368 |
 
 ## The record
 
@@ -129,6 +128,8 @@ Package downloads from PyPI and crates.io, without mirrors, as of 2026-12-03. Th
 
 #### December 2026
 
+- **12-05 · Carrel-calibre-web 0.6.50** · The cquarry 1.32.0 CI pin
+- **12-05 · Hermitage 1.8.10** · cquarry 1.32.0 minimum for pip installs
 - **12-04 · CalibreQuarry 4.1.0** · Add gated book-path repair for plugins through `PlanGate.plan_update_path` and adopt `cquarry >= 1.34.0` (issue #113).
 - **12-04 · bindery-cli 1.9.0** · Observe uses the selected validator and compares findings between engines
 - **12-04 · bindery-cli 1.8.0** · epubveri is an optional repair oracle
@@ -194,11 +195,6 @@ Package downloads from PyPI and crates.io, without mirrors, as of 2026-12-03. Th
 - **12-01 · cquarry 1.29.8** · The write-side file-safety wave (issues #27, #29, #26)
 - **12-01 · cquarry 1.29.7** · The commit-integrity wave (issues #24, #28)
 - **12-01 · cquarry 1.29.6** · The search-fidelity wave (issues #30, #32, #33)
-- **12-01 · dragon-agents 1.7.5** · CI charter-bump gate (#41), the second half of the #32 consider-clause parked at v1.7.1.
-- **12-01 · dragon-agents 1.7.4** · Search-and-probe craft batch (#39, #40, #43, #44), three seats, all pinned in validate.py, all filed from the 2026-12-01 vir-tui dispatch debug reports.
-- **12-01 · dragon-agents 1.7.3** · Method-upgrade batch (#27, #35, #34, #37), three seats, all pinned in validate.py.
-- **12-01 · dragon-agents 1.7.2** · Charter-correctness batch (#26, #31, #33, #36, #42), five seats, all fenced and pinned in validate.py.
-- **12-01 · dragon-agents 1.7.1** · Validator and eval-infrastructure hardening (issues #28, #29, #30, #32), no charter changes.
 - **12-01 · lattice-music 6.8.1** · vir-tui floor raised to `>=2.6.0` on Brandon's word, so the hacker theme is a supported surface for every lattice user: `VIR_TUI_THEME=hacker` styles the CLI formatters and the curses TUI's glyphs natively through vir-tui (no lattice-side code or flag; the environment variable is vir-tui's own mechanism).
 - **12-01 · lattice-music** · no version bump: sweep close-out
 - **12-01 · lattice-music 6.8.0** · The large-library performance pass and the vir-tui adoption (issue #23), plus the vir-tui floor bump the companion sweep filed (issue #25):
@@ -227,8 +223,6 @@ Package downloads from PyPI and crates.io, without mirrors, as of 2026-12-03. Th
 - **11-30 · cquarry 1.29.5** · The batch-semantics wave (issues #16, #18)
 - **11-30 · cquarry 1.29.4** · The write-side surgical wave (issues #17, #19)
 - **11-30 · cquarry 1.29.3** · The read-side wave (issues #20-#23)
-- **11-30 · dragon-agents 1.7.0** · The batch-research wave (roster 40: twenty-seven read-only, twelve chartered write seats, one multimodal judge), drafted by charter-architect from issue #21, the 2026-11-24/25 264-book wave's gap finding: the pipeline's heaviest recurring research ran through 24 unchartered general-purpose dispatches (~40M tokens), every one re-explaining the same standing rules.
-- **11-30 · dragon-agents 1.6.5** · Three charter patches from the standing debug-report duty, batched under the 2026-11-13 policy.
 - **11-24 · CalibreQuarry 3.96.2** · The documentation audit pass: the role-split reorg, the drift fixes, and the quarry-wall logo
 - **11-24 · CalibreQuarry 3.96.1** · Re-tag at green: the v3.96.0 tag carried a red-CI lint miss
 - **11-24 · CalibreQuarry 3.96.0** · Multi-file plugins: the loader's package half
@@ -241,7 +235,6 @@ Package downloads from PyPI and crates.io, without mirrors, as of 2026-12-03. Th
 - **11-24 · cquarry-plugins 0.5.2** · TESTS: the quality_check suite's own `_load_plugin` helper never registered the loaded module in sys.modules before exec_module -- the harness's loader does exactly that, and a multi-file package's relative imports resolve their parent THROUGH sys.modules, so the suite failed to import wherever the harness's registration hadn't already primed the name.
 - **11-24 · cquarry-plugins 0.5.1** · ERRATUM for v0.5.0, found by the dogfood drill the moment the package loaded outside its repository root: the package's imports were ABSOLUTE (`from quality_check import ...`), which only resolve when the repo root happens to be on sys.path -- everywhere else the battery died with ModuleNotFoundError before the first check ran.
 - **11-24 · cquarry-plugins 0.5.0** · The quality_check port lands (Phase 3): the battery as a multi-file package riding host 3.96.0's package loader (api_version 3, floor calibrequarry >= 3.96.1).
-- **11-24 · dragon-agents 1.6.4** · Two charter patches from the standing debug-report duty, batched under the 2026-11-13 policy.
 - **11-24 · lattice-music** · no version bump: the docs pass
 - **11-23 · CalibreQuarry 3.94.2** · `plugin run`'s verb tail passes verbatim (REMAINDER), host flags first
 - **11-23 · CalibreQuarry 3.94.1** · The WriteGate's plan output carries the label pairs run_write_batch consumes
@@ -253,7 +246,6 @@ Package downloads from PyPI and crates.io, without mirrors, as of 2026-12-03. Th
 - **11-23 · cquarry-plugins 0.4.0** · The find_duplicates actions land (Phase 2's actions half, contract 3): `merge --keeper ID --ids ID,ID [--fields ...]` carries calibre's merge behind the gates -- formats copied into the keeper's directory and registered (a format the keeper already carries stays), the chosen fields fill/union into the keeper (a conflicting identifier is reviewer-visible and never overwritten), and the absorbed rows are removed in the same one-batch transaction; the plan prints in BOTH modes (the plan is the record under --apply too, so a CONFLICT line is never invisible), and the file copies happen outside the batch.
 - **11-23 · cquarry-plugins 0.3.0** · The find_duplicates port lands (Phase 2, the read half): the matcher ladder carried verbatim (identical / similar with the automerge strip / soundex with the adjustable per-field lengths / fuzzy with its aggressive reductions, the author reversal hashes, the ignore-word lists; the recorded tags-soundex length correction noted for the variations half), the three search types (title/author with the reversed-author hash, binary compare over the two-pass size-then-sha walk with an mtime-keyed sha cache in the plugin config, identifier exact-equality), the grouping pipeline with upstream's exemption partition (the don't-repartition subtlety ported with its comment), per-library exemptions stored in the plugin config under contract 2 (`exempt --books/--authors/--list/ --remove/--clear`; upstream's library-database prefs is the recorded storage substitution, keyed by the absolute library path), the cross-library mode (`search --against PATH`, report-only, no exemptions), and the group report as text or `--format json` in upstream's export shape (the recorded replacement for the GUI's marked-book highlighting).
 - **11-23 · cquarry-plugins 0.2.0** · The extract_isbn port lands (Phase 1): the scanner (upstream's regex, strip passes, -10/-13 prefix handling, same-digit rejection, and validation order; the checksum formulas ported from calibre's check_isbn), the EPUB spine windows (stdlib zip + container.xml + OPF parsing under the EPUB_FILE_SCANS table), the PDF page windows (pdftotext + pdfinfo; the 100-byte near-empty extraction is the recorded encrypted/image-only decline), and the scan verb with upstream's failure classes carried: the dry run reports found / same / CONFLICT / none-found / no-format per book (a stored different ISBN is reviewer-visible, never auto-overwritten; the changed-ids line is pipe-ready) and the host's --apply writes through the WriteGate.
-- **11-23 · dragon-agents 1.6.3** · Two charter patches from the standing debug-report duty, batched under the 2026-11-13 policy.
 - **11-23 · opends ovr-map 0.4.1** · `ovr-map` v0.4.1
 - **11-23 · opends** · Documentation audit and the daaki85 worklist
 - **11-22 · lattice-music 6.6.0** · --exportDb: the library hierarchy as a SQLite database
@@ -268,14 +260,8 @@ Package downloads from PyPI and crates.io, without mirrors, as of 2026-12-03. Th
 - **11-20 · Quire 1.5.7** · vir-gtk lock moved 1.4.3 → 1.5.0 (`d37ef6e`): the shared base sheet's checked/active default went quiet (upstream issue #1; state display stops spending the accent).
 - **11-20 · bindery-cli 1.2.4** · The cover analyzer resolves hrefs against the OPF (issue #36)
 - **11-20 · bindery-cli 1.2.3** · The census cap fix: observe against epubcheck 5.4.0
-- **11-20 · dragon-agents 1.6.2** · One charter patch from the standing debug-report duty (issue #12): the pixel-judge Bash allowlist gains `magick` (`convert` as the ImageMagick 6 name) so a dispatch can crop a capture region and print channel statistics instead of eyeballing a low-amplitude artifact (recorded live on a phase-10 window acceptance, where the seat could not quantify a faint ghost region because only full-file `identify` was allowlisted).
-- **11-20 · dragon-agents 1.6.1** · Four charter patches from the standing debug-report duty, batched under the 2026-11-13 policy.
 - **11-20 · vir-gtk 1.5.0** · The base sheet's checked default goes quiet: state display stops spending the accent (issue #1).
 - **11-18 · annals 0.7.0** · The Adoption section: package download totals in the record, so the work log shows reach alongside the work.
-- **11-18 · dragon-agents 1.6.0** · The comparative-design and marketing wave: one new read-only seat, the fleet's first in-repo authored skill, four charter patches from the comparative seat-design report, the evals convention, and a README rebuilt for readability.
-- **11-18 · dragon-agents 1.5.0** · The life-domains wave plus the fleet's first vendored skills: two new read-only seats, one shared charter line on every charter, and skills/ in the repo.
-- **11-18 · dragon-agents 1.4.0** · The issue-and-propagation wave: five new seats drafted by charter-architect from the roster-expansion campaign (a 28-source prior-art report, a full sweep of the workspace's workflow corpus, and usage mining), riding one release with a release-auditor method patch.
-- **11-18 · dragon-agents 1.3.4** · One shared charter line across all thirty agents, from the standing debug-report duty (issue #7): zsh shell discipline.
 - **11-18 · whisker-street 0.8.0** · The bot entry point answers `--help` and `--version` before the environment is read (issue #1): a machine with no `DISCORD_TOKEN` configured now gets the usage text or the version string instead of a `ConfigError` traceback.
 - **11-17 · Atrium 0.77.0** · fixture guard + consumer-wave catch-up
 - **11-17 · CalibreQuarry 3.93.0** · The evidence extractor widens past a late copyright leaf (issue #70)
@@ -295,7 +281,6 @@ Package downloads from PyPI and crates.io, without mirrors, as of 2026-12-03. Th
 - **11-17 · Hearth 0.13.70** · The move-catalog sync test: the drift class both tracker issues exemplified can no longer ride a release.
 - **11-17 · Hearth 0.13.69** · The tracker-close release: issues #1 and #2 re-verified against the tree, their live residuals fixed, and the docs brought to the post-blitz truth.
 - **11-17 · bindery-cli 1.2.2** · The half-spine veto (issue #35): the shell census read the wrong layout
-- **11-17 · dragon-agents 1.3.3** · Two latro charter patches from the standing debug-report duty, batched under the charter-patch policy.
 - **11-17 · opends darkfix-ds1 0.2.0-beta.4** · `darkfix-ds1` v0.2.0-beta.4
 - **11-17 · opends darkfix-ds1 0.2.0-beta.3** · `darkfix-ds1` v0.2.0-beta.3
 - **11-17 · opends darkfix-ds1 0.2.0-beta.2** · `darkfix-ds1` v0.2.0-beta.2
@@ -323,24 +308,14 @@ Package downloads from PyPI and crates.io, without mirrors, as of 2026-12-03. Th
 - **11-16 · bindery-cli 1.2.0** · The CSS dead-font drop (issue #27)
 - **11-16 · bindery-cli 1.1.1** · The audit batch (issues #28-#33)
 - **11-16 · cquarry 1.29.2** · The audit-fix wave (issues #12-#15)
-- **11-16 · dragon-agents 1.3.2** · Two charter patches from dispatch Debug Reports, batched under the charter-patch policy.
 - **11-16 · lattice-music 6.5.0** · The report discipline: every report mode prints to stdout by default
 - **11-16 · lattice-music 6.4.3** · Four analysis-correctness fixes
 - **11-16 · lattice-music 6.4.2** · Five machine-surface contract violations, closed
 - **11-13 · CalibreQuarry 3.87.0** · The phase-1 battery reads the file it is looking at (issues #53, #54, #55)
 - **11-13 · Docket 1.1.0** · The start page: the welcome document stops being four lines of instructions and becomes a working task list that demos the whole app in one screen, generated with live dates so the seeded Today search returns real rows the moment the app opens: a Start-here checklist teaching by doing, a one-screen format tour whose done line strikes itself through, an embedded Searches project with live queries, and a small dated project exercising priorities, contexts, and the archive.
 - **11-13 · Viaduct 4.4.3** · Inoreader login works end to end
-- **11-13 · dragon-agents 1.3.1** · workspace-sentinel charter patch from a dispatch Debug Report (issue #2): a latest-tag pick that disagrees with the top patchnotes entry is re-verified against the entry's version line before reporting, because a retagged catch-up tag carries a newer tag-object date than a later release and can win the creatordate sort; and tag findings are reconciled at sweep end so a tag minted mid-sweep is never reported missing.
 - **11-13 · opends darkfix-ds1 0.2.0-beta.1** · `darkfix-ds1` v0.2.0-beta.1
 - **11-13 · opends darkfix-ds1 0.1.4** · `darkfix-ds1` v0.1.4
-- **11-11 · dragon-agents 1.3.0** · Every agent now closes every dispatch with a structured debug report, and the dispatcher files actionable findings as GitHub issues in this repo.
-- **11-11 · dragon-agents 1.2.0** · Thirtieth agent: **schedule-analyst**, the school-and-schedule lane, promoted from the watch list by the suite-completion gap survey.
-- **11-11 · dragon-agents 1.1.0** · Twenty-ninth agent: **imprint**, the GitHub-metadata seat (Brandon's request).
-- **11-11 · dragon-agents 1.0.0** · The first drop of purpose-built write agents (Brandon's request; the web-researcher watch-list condition fired): two new write seats under purpose-built fences, roster twenty-eight.
-- **11-11 · dragon-agents 0.9.0** · The second founding-rule amendment (Brandon's write-forward pass): five audit-and-fix seats gain chartered write lanes under the fence model.
-- **11-11 · dragon-agents 0.8.2** · workspace-sentinel learns the release-census check: pushed tags with no GitHub Release now rank as findings, alongside entry-without-tag.
-- **11-10 · dragon-agents 0.8.1** · Charter hardening before activation (Brandon's pre-install check), both acquisition-pipeline agents.
-- **11-10 · dragon-agents 0.8.0** · Twenty-fifth and twenty-sixth agents: **claw**, the roster's first gated execution seat (import runner), and **shadow**, its read-only phase gate (import auditor).
 - **11-09 · CalibreQuarry 3.86.0** · The cquarry 1.29.1 floor: author_sort flip assembly reaches the import path (issue #52)
 - **11-09 · CalibreQuarry 3.85.0** · The duplicate screen judges the placeholder pair instead of refusing it (issue #50)
 - **11-09 · bindery-cli 1.1.0** · The delimiter-damage repair (issue #26)
@@ -413,8 +388,6 @@ Package downloads from PyPI and crates.io, without mirrors, as of 2026-12-03. Th
 - **10-31 · CalibreQuarry 3.79.0** · stamp_pdf self-heals the refused-predictor write class (issue #44)
 - **10-31 · annals 0.5.0** · The Stacks rides the publish: athenaeum's library page joins the daily loop.
 - **10-30 · CalibreQuarry 3.78.0** · the printed-ISBN scan batch: bare numbers, typographic dashes, and the mid-book copyright page (issue #43)
-- **10-30 · dragon-agents 0.7.1** · Portability hardening of the two collection seats; roster unchanged at twenty-four.
-- **10-30 · dragon-agents 0.7.0** · Twenty-fourth agent: **music-archivist**, the librarian pattern applied to the music collection: lattice's read-only audit surface over /mnt/SharedData/Music in place of cquarry over metadata.db.
 - **10-29 · CalibreQuarry 3.77.0** · the cquarry 1.28.2 floor: the format-row setters refuse extension-carrying names (issue #42)
 - **10-29 · CalibreQuarry 3.76.0** · screen + evidence extractor: the parenthetical series annotation joins the strip list, and the copyright page's tail reaches the evidence row (issues #40, #41)
 - **10-29 · annals 0.4.0** · The audited record and the feed: the record now checks its own completeness against git, publishes as Atom, and its headlines stopped quoting whole paragraphs.
@@ -566,10 +539,6 @@ Package downloads from PyPI and crates.io, without mirrors, as of 2026-12-03. Th
 - **10-06 · opends ovr-map 0.3.5** · ovr-map 0.3.5
 - **10-06 · vir-gtk 1.4.3** · A presented Alert keeps answering after the caller drops the Alert value; Quire's discard guard died of exactly this.
 - **10-05 · crash-course 0.15.0** · Phase 12: the humor layer.
-- **10-05 · dragon-agents 0.6.0** · Twenty-third agent: **syshealth-auditor**, the machine lane from the roadmap's v0.5+ candidates, drafted by charter-architect on its first live dispatch.
-- **10-05 · dragon-agents 0.5.0** · Twenty-second agent: **charter-architect**, the roster's meta lane.
-- **10-05 · dragon-agents 0.4.0** · Four domain-research agents; the roster grows from seventeen to twenty-one.
-- **10-05 · dragon-agents 0.3.0** · Seventeenth agent: **stock-broker**, the roster's first non-repo researcher.
 - **10-05 · lattice-music 6.0.0** · The 2026-10-05 expansion program in one release: the four companion folds (A1-A4) and the four capability phases (B1-B4) that the atuin-history comparison against CalibreQuarry called for.
 - **10-04 · crash-course 0.14.0** · Flight-feel pass (v0.14.0): the research pass's low-cost, high-feel upgrades land in the flight model.
 - **10-04 · crash-course 0.13.0** · Phase 11: the Logbook - achievements and missions.
@@ -613,8 +582,6 @@ Package downloads from PyPI and crates.io, without mirrors, as of 2026-12-03. Th
 - **09-21 · CalibreQuarry 3.51.0** · The bindery structured-fix records adoption: lossy consent reads data, with a version gate on the PATH binary
 - **09-21 · CalibreQuarry 3.50.0** · The calibre-touched PDF fix: stamp_pdf erases the stale author_sort that failed verify and would have poisoned imports
 - **09-21 · bindery-cli 0.45.0** · The structured fix breakdown in the JSON records
-- **09-20 · dragon-agents 0.2.1** · Maintenance release from the 2026-09-20 setup audit (ci-posture-auditor, doc-drift-auditor, and claim-verifier findings, independently verified). No roster or charter changes.
-- **09-20 · dragon-agents 0.2.0** · Ten new read-only research agents; the roster grows from six to sixteen.
 - **09-19 · lattice-music 5.7.0** · Contract amendment: the package now touches the network in exactly one place.
 - **09-18 · CalibreQuarry 3.49.0** · The roadmap findings batch: honest DJVU coverage, embedded-metadata stamp seeds, an in-batch cc6 check, and a lossy consent that only gates real strips
 - **09-18 · Catagotchi 4.51.0** · No More Milestone Replay
@@ -1621,7 +1588,7 @@ commits that are not this workspace's work.
 | AudiobookTools | 6 | 6 | 0 | 0 | 0 | 0 | 0 |
 | CalibreQuarry | 168 | 168 | 0 | 0 | 0 | 0 | 0 |
 | Carrel | 20 | 20 | 0 | 0 | 0 | 0 | 0 |
-| Carrel-calibre-web | 24 | 23 | 0 | 1 | 0 | 0 | 26 |
+| Carrel-calibre-web | 25 | 24 | 0 | 1 | 0 | 0 | 26 |
 | Catagotchi | 106 | 106 | 0 | 0 | 0 | 0 | 0 |
 | Colophon | 35 | 35 | 0 | 0 | 0 | 0 | 0 |
 | Commonplace | 9 | 9 | 0 | 0 | 0 | 0 | 0 |
@@ -1633,7 +1600,7 @@ commits that are not this workspace's work.
 | Haveli | 28 | 0 | 4 | 0 | 24 | 0 | 0 |
 | Hearth | 103 | 0 | 49 | 0 | 54 | 0 | 0 |
 | Hearthfall | 35 | 35 | 0 | 0 | 0 | 0 | 0 |
-| Hermitage | 46 | 46 | 0 | 0 | 0 | 0 | 0 |
+| Hermitage | 47 | 47 | 0 | 0 | 0 | 0 | 0 |
 | Quire | 26 | 26 | 0 | 0 | 0 | 0 | 2 |
 | Topograph | 11 | 11 | 0 | 0 | 0 | 0 | 0 |
 | Vestibule | 12 | 12 | 0 | 0 | 0 | 0 | 0 |
@@ -1652,7 +1619,6 @@ commits that are not this workspace's work.
 | dead-reckoning-bookend-preset | 0 | 0 | 0 | 0 | 0 | 0 | - |
 | deadbeef-cui | 43 | 0 | 10 | 0 | 33 | 0 | 0 |
 | docket-windows | 1 | 0 | 0 | 0 | 1 | 0 | 0 |
-| dragon-agents | 34 | 34 | 0 | 0 | 0 | 0 | 3 |
 | hex | 35 | 35 | 0 | 0 | 0 | 0 | 0 |
 | kanagawa-dragon-nvim-emacs | 7 | 7 | 0 | 0 | 0 | 0 | 0 |
 | lattice-music | 119 | 119 | 0 | 0 | 0 | 0 | 0 |
@@ -2150,12 +2116,6 @@ disagree.
 - v1.5.9 (2026-12-02)
 - v1.5.8 (2026-12-02)
 
-#### dragon-agents
-
-- codex-v0.1.0 (2026-12-04)
-- v0.1.1 (2026-09-03)
-- v0.1.0 (2026-09-03)
-
 #### opends
 
 - gpl-text-v0.1.0 (2026-11-17)
@@ -2168,6 +2128,6 @@ disagree.
 
 No `patchnotes.md`, not in `stats_only`, not excluded by name:
 
-`ARTEX`, `DarkSunTools`, `calibre_plugins`, `pka2xml`, `playDB-CNT`, `pt-pc`, `rea`, `tt_dw`, `unhingedbot`, `yt-dlp`, `yuan-ti`
+`ARTEX`, `DarkSunTools`, `calibre_plugins`, `dragon-agents`, `pka2xml`, `playDB-CNT`, `pt-pc`, `rea`, `tt_dw`, `unhingedbot`, `yt-dlp`, `yuan-ti`
 
 Owned ones belong in `stats_only`; everything else in `exclude`.
