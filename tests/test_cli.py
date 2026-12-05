@@ -325,3 +325,174 @@ def test_config_rejects_non_table_feed(tmp_path: Path) -> None:
     cfg.write_text('feed = 50\n[workspace]\nroot = "."\n', encoding="utf-8")
     with pytest.raises(ValueError, match="feed"):
         load_config(cfg)
+
+
+def test_config_rejects_bad_exclude_messages(tmp_path: Path) -> None:
+    ws = tmp_path / "ws"
+    ws.mkdir()
+    bad_type = tmp_path / "bad_type.toml"
+    bad_type.write_text(
+        f'[workspace]\nroot = "{ws}"\n[stats]\nexclude_messages = "oops"\n',
+        encoding="utf-8",
+    )
+    with pytest.raises(ConfigError, match="exclude_messages"):
+        load_config(bad_type)
+
+    bad_regex = tmp_path / "bad_regex.toml"
+    bad_regex.write_text(
+        f'[workspace]\nroot = "{ws}"\n[stats]\nexclude_messages = ["["]\n',
+        encoding="utf-8",
+    )
+    with pytest.raises(ConfigError, match="exclude_messages"):
+        load_config(bad_regex)
+
+
+def test_config_rejects_bad_patchnotes_paths(tmp_path: Path) -> None:
+    ws = tmp_path / "ws"
+    ws.mkdir()
+    cases = [
+        "patchnotes = true\n",
+        '[patchnotes]\n"r" = "zcode/patchnotes.md"\n',
+        '[patchnotes]\n"r" = []\n',
+        '[patchnotes]\n"r" = ["/etc/passwd"]\n',
+        '[patchnotes]\n"r" = ["../escape.md"]\n',
+    ]
+    for i, body in enumerate(cases):
+        cfg = tmp_path / f"bad_{i}.toml"
+        cfg.write_text(f'{body}[workspace]\nroot = "{ws}"\n', encoding="utf-8")
+        with pytest.raises(ConfigError):
+            load_config(cfg)
+
+
+def test_cli_missing_configured_patchnotes_file_is_config_error(
+    tmp_path: Path, capsys
+) -> None:
+    ws = tmp_path / "ws"
+    repo = ws / "multi"
+    _init_repo(repo)
+    _commit(repo, "work", "2026-12-05T00:00:00")
+    cfg = tmp_path / "annals.toml"
+    cfg.write_text(
+        f'[workspace]\nroot = "{ws}"\n[patchnotes]\n"multi" = ["missing/patchnotes.md"]\n',
+        encoding="utf-8",
+    )
+    assert main(["--config", str(cfg), "--stdout"]) == 2
+    assert "missing/patchnotes.md" in capsys.readouterr().err
+
+
+def test_cli_exclude_messages_keeps_publish_loop_stable(tmp_path: Path) -> None:
+    ws = tmp_path / "ws"
+    annals_repo = ws / "annals"
+    _init_repo(annals_repo)
+    (annals_repo / "patchnotes.md").write_text(
+        "## v0.7.0 (2026-12-01)\n\n### Adoption\n", encoding="utf-8"
+    )
+    _commit(annals_repo, "release", "2026-12-01T00:00:00")
+
+    site_repo = ws / "site"
+    _init_repo(site_repo)
+    _commit(site_repo, "site init", "2026-12-01T00:00:00")
+
+    output = annals_repo / "ANNALS.md"
+    site_out = site_repo / "patchnotes.md"
+    cfg = tmp_path / "annals.toml"
+    cfg.write_text(
+        f'[workspace]\nroot = "{ws}"\nstats_only = ["site"]\n'
+        f'[run]\noutput = "{output}"\n'
+        '[stats]\nauthors = ["test@example.com"]\n'
+        'exclude_messages = ["^annals: daily refresh,", "^docs: annals refresh,"]\n'
+        f'[site]\npath = "{site_out}"\nfront_matter = "---\\ntitle: P\\n---"\n',
+        encoding="utf-8",
+    )
+
+    assert main(["--config", str(cfg)]) == 0
+    _git(annals_repo, "add", "ANNALS.md")
+    _commit(annals_repo, "annals: daily refresh, 2026-12-02", "2026-12-02T00:00:00")
+    _git(site_repo, "add", "patchnotes.md")
+    _commit(site_repo, "docs: annals refresh, 2026-12-02", "2026-12-02T00:00:00")
+
+    # Excluded refresh commits leave ANNALS.md current (byte-identical).
+    assert main(["--config", str(cfg), "--check"]) == 0
+
+    # Ordinary authored commits still count and mark the record stale.
+    _commit(annals_repo, "feat: real work", "2026-12-03T00:00:00")
+    assert main(["--config", str(cfg), "--check"]) == 1
+
+
+def test_cli_subdirectory_release_logs_and_shared_versions(
+    tmp_path: Path, capsys
+) -> None:
+    ws = tmp_path / "ws"
+    multi = ws / "dragon-agents"
+    _init_repo(multi)
+    (multi / "zcode").mkdir()
+    (multi / "codex").mkdir()
+    (multi / "zcode" / "patchnotes.md").write_text(
+        "## v1.8.0 (2026-12-05)\n\n### ZCode split\n\n## v0.3.0\n\n### ZCode early\n",
+        encoding="utf-8",
+    )
+    (multi / "codex" / "patchnotes.md").write_text(
+        "## codex-v0.3.0 (2026-12-05)\n\n### Codex roster\n",
+        encoding="utf-8",
+    )
+    _commit(multi, "split logs", "2026-12-05T00:00:00")
+    env = os.environ | {
+        "GIT_COMMITTER_DATE": "2026-11-01T08:00:00",
+        "GIT_AUTHOR_DATE": "2026-11-01T08:00:00",
+    }
+    subprocess.run(
+        ("git", "-C", str(multi), "tag", "-a", "v0.3.0", "-m", "v0.3.0"),
+        check=True,
+        capture_output=True,
+        text=True,
+        env=env,
+    )
+    subprocess.run(
+        ("git", "-C", str(multi), "tag", "-a", "v1.8.0", "-m", "v1.8.0"),
+        check=True,
+        capture_output=True,
+        text=True,
+        env=env,
+    )
+
+    # Second repo with two component-less logs sharing v1.0.0 and separate
+    # neighbor carry-over chains.
+    twin = ws / "twin-logs"
+    _init_repo(twin)
+    (twin / "a").mkdir()
+    (twin / "b").mkdir()
+    (twin / "a" / "patchnotes.md").write_text(
+        "## v1.0.0\n\n### A undated\n\n## v0.9.0 (2026-01-10)\n\n### A base\n",
+        encoding="utf-8",
+    )
+    (twin / "b" / "patchnotes.md").write_text(
+        "## v1.0.0 (2026-02-20)\n\n### B dated\n",
+        encoding="utf-8",
+    )
+    _commit(twin, "twin", "2026-02-20T00:00:00")
+
+    cfg = tmp_path / "annals.toml"
+    cfg.write_text(
+        f'[workspace]\nroot = "{ws}"\n'
+        "[patchnotes]\n"
+        '"dragon-agents" = ["zcode/patchnotes.md", "codex/patchnotes.md"]\n'
+        '"twin-logs" = ["a/patchnotes.md", "b/patchnotes.md"]\n',
+        encoding="utf-8",
+    )
+
+    assert main(["--config", str(cfg), "--stdout"]) == 0
+    captured = capsys.readouterr()
+    out, summary = captured.out, captured.err
+
+    assert "Ignored directories" not in out
+    assert "ignored" not in summary
+    # dragon-agents: 3 releases (v1.8.0, v0.3.0, codex 0.3.0), 1 commit, 0 unlogged tags.
+    assert "| dragon-agents |  | 3 | 1.8.0 | 2026-12-05 | 1 | 2026-12-05 |" in out
+    assert "| dragon-agents | 3 | 2 | 1 | 0 | 0 | 0 | 0 |" in out
+    assert "- **12-05 · dragon-agents 1.8.0** · ZCode split" in out
+    assert "- **12-05 · dragon-agents codex 0.3.0** · Codex roster" in out
+    assert "- **11-01 · dragon-agents 0.3.0** · ZCode early" in out
+    # twin-logs: both v1.0.0 entries survive (0 dupes), Latest picks newer b (2026-02-20),
+    # and a/ v1.0.0 keeps its own neighbor anchor (2026-01-10), not b's.
+    assert "| twin-logs |  | 3 | 1.0.0 | 2026-02-20 | 1 | 2026-02-20 |" in out
+    assert "| twin-logs | 3 | 2 | 0 | 1 | 0 | 0 | 0 |" in out

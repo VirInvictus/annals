@@ -30,3 +30,6 @@
   one networked piece, the committed `adoption.json` cache with pypistats
   daily histories and crates.io cumulative snapshots, degrade-to-note like
   tokei)
+- [x] Phase 12: multi-log repositories and publish-commit exclusion
+  (`[patchnotes]` per-repo release-log paths, hyphenated component-version
+  headings, `[stats] exclude_messages` subject filtering)

@@ -1,5 +1,34 @@
 # Patchnotes
 
+## v0.8.0 (2026-12-05)
+
+Multi-log repositories and publish-commit exclusion: repositories with
+subdirectory release logs stay tracked, and automated publish commits stop
+churning commit totals on quiet days.
+
+- **Subdirectory release logs (`[patchnotes]`)**: map a repository directory
+  name to a non-empty list of relative release-log paths within that
+  checkout (defaulting to root `patchnotes.md` when unconfigured). Missing
+  or path-escaping entries fail configuration loudly (exit 2). Each log is
+  parsed and date-resolved independently before combining newest-first,
+  keeping component identities distinct across logs while counting Git
+  activity and languages once per repository (closes #2).
+- **Hyphenated component headings**: `_VERSION_LED` now accepts `-` as well
+  as whitespace between a component name and version (such as
+  `## codex-v0.3.0 (2026-12-05)`), keeping the component identity instead
+  of falling through to prose-paren batch matching; Atom feed entry IDs
+  include the component when present so same-day, same-version releases
+  across components stay distinct.
+- **Publish-commit exclusion (`[stats] exclude_messages`)**: an opt-in list
+  of Python regex patterns matched via `re.search` against commit subjects
+  (`%s`), defaulting to empty so existing installations keep exact counts.
+  Invalid types, empty strings, or malformed regexes exit 2 at config load
+  (closes #1).
+- **Docs and starter config**: `spec.md`, `README.md`, `roadmap.md`, and
+  `annals init` updated for `[patchnotes]` and `[stats] exclude_messages`;
+  version carriers bumped to `0.8.0`.
+- 132 tests green (up from 121), ruff clean.
+
 ## v0.7.0 (2026-11-18)
 
 The Adoption section: package download totals in the record, so the work

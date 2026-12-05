@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import os
+import re
 import tomllib
 from dataclasses import dataclass, field
 from pathlib import Path
@@ -60,7 +61,9 @@ class Config:
     output: Path
     exclude: frozenset[str] = frozenset()
     stats_only: frozenset[str] = frozenset()
+    patchnotes: dict[str, tuple[str, ...]] = field(default_factory=dict)
     authors: tuple[str, ...] = ()
+    exclude_messages: tuple[str, ...] = ()
     authors_display: str = ""
     # None -> the generic masthead paragraph built at render time.
     # "{generator}" in the text becomes the generator string ("annals X.Y.Z"),
@@ -134,6 +137,40 @@ def load_config(path: Path | None = None) -> Config:
     ledger = _table(data, "ledger")
     feed = _table(data, "feed")
     adoption = _table(data, "adoption")
+    raw_patchnotes = _table(data, "patchnotes") or {}
+
+    raw_exclude_messages = stats.get("exclude_messages", [])
+    if not isinstance(raw_exclude_messages, list) or not all(
+        isinstance(p, str) and p for p in raw_exclude_messages
+    ):
+        raise ConfigError(
+            "[stats] exclude_messages must be a list of non-empty regex strings"
+        )
+    for pattern in raw_exclude_messages:
+        try:
+            re.compile(pattern)
+        except re.error as exc:
+            raise ConfigError(
+                f"[stats] exclude_messages invalid regex {pattern!r}: {exc}"
+            ) from exc
+
+    patchnotes: dict[str, tuple[str, ...]] = {}
+    for repo_name, value in raw_patchnotes.items():
+        if (
+            not isinstance(value, list)
+            or not value
+            or not all(isinstance(p, str) and p for p in value)
+        ):
+            raise ConfigError(
+                f"[patchnotes] {repo_name!r} must be a non-empty list of relative path strings"
+            )
+        for rel in value:
+            rel_path = Path(rel)
+            if rel_path.is_absolute() or ".." in rel_path.parts:
+                raise ConfigError(
+                    f"[patchnotes] {repo_name!r} path must stay inside the repo: {rel}"
+                )
+        patchnotes[repo_name] = tuple(dict.fromkeys(value))
 
     root = ws.get("root")
     if not root:
@@ -184,7 +221,9 @@ def load_config(path: Path | None = None) -> Config:
         output=out if out.is_absolute() else resolved.parent / out,
         exclude=frozenset(ws.get("exclude", ())),
         stats_only=frozenset(ws.get("stats_only", ())),
+        patchnotes=patchnotes,
         authors=tuple(stats.get("authors", ())),
+        exclude_messages=tuple(raw_exclude_messages),
         authors_display=stats.get("authors_display", ""),
         intro=run.get("intro"),
         site=(

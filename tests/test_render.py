@@ -331,3 +331,26 @@ def test_render_ledger_tolerates_a_default_record() -> None:
     # No link_url: plain text, no markdown link.
     assert "lands in the patchnotes," in line
     assert "[the patchnotes]" not in line
+
+
+def test_render_feed_separates_component_ids_on_same_date_and_version() -> None:
+    zcode = entry("multi", "0.3.0", "2026-12-05", headline="ZCode", index=0)
+    codex = Entry(
+        repo="multi",
+        kind="release",
+        version="0.3.0",
+        component="codex",
+        headline="Codex",
+        resolved="2026-12-05",
+        source="inline",
+        index=1,
+    )
+    repo = RepoRecord(
+        name="multi",
+        entries=[zcode, codex],
+        stats=stats("2026-12-01", "2026-12-05", {"2026-12": 2}, 2),
+    )
+    record = Record(repos=[repo], latest="2026-12-05", generator="annals 0.8.0")
+    feed = render_feed(record, feed_target(limit=10))
+    assert "<id>tag:example.com,2026:2026-12-05/multi/0.3.0</id>" in feed
+    assert "<id>tag:example.com,2026:2026-12-05/multi/codex/0.3.0</id>" in feed

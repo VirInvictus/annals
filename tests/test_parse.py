@@ -50,6 +50,35 @@ def test_component_prefix_opends() -> None:
     assert entry.headline == ""
 
 
+def test_component_hyphen_prefix_codex() -> None:
+    entry = one(
+        "## codex-v0.3.0 (2026-12-05)\n\n### Route the complete 40-seat roster in Codex\n"
+    )
+    assert entry.kind == "release"
+    assert entry.component == "codex"
+    assert entry.version == "0.3.0"
+    assert entry.date == "2026-12-05"
+    assert entry.headline == "Route the complete 40-seat roster in Codex"
+
+
+def test_component_hyphen_prefix_without_v() -> None:
+    entry = one("## codex-0.2.0 (2026-12-05)\n")
+    assert entry.kind == "release"
+    assert entry.component == "codex"
+    assert entry.version == "0.2.0"
+    assert entry.date == "2026-12-05"
+
+
+def test_single_v_dash_does_not_eat_v_as_component() -> None:
+    entry = one("## v-1.0.0 (2026-12-05)\n")
+    assert entry.component is None
+
+    two_char = one("## ui-v1.0.0 (2026-12-05)\n")
+    assert two_char.kind == "release"
+    assert two_char.component == "ui"
+    assert two_char.version == "1.0.0"
+
+
 def test_trailing_date_em_dash() -> None:
     entry = one("## v0.1.4 — 2026-08-09\n")
     assert entry.version == "0.1.4"

@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import re
 import subprocess
 from dataclasses import dataclass
 from pathlib import Path
@@ -25,23 +26,37 @@ def _git(path: Path, *args: str) -> str:
     return result.stdout
 
 
-def repo_stats(path: Path, authors: tuple[str, ...] = ()) -> RepoStats | None:
+def repo_stats(
+    path: Path,
+    authors: tuple[str, ...] = (),
+    exclude_messages: tuple[str, ...] = (),
+) -> RepoStats | None:
     """Commit counts and author-date histogram from git log.
 
     None when the path is not a git repo or has no matching commits. Author
     date (%as) on purpose: it reflects when the work was written, not when a
     rebase landed it. `authors` is a set of git --author patterns (OR); the
     filter keeps fork histories from counting upstream commits. An empty
-    tuple counts every commit on HEAD.
+    tuple counts every commit on HEAD. `exclude_messages` drops commits
+    whose subject (%s) matches any regex pattern.
     """
     try:
-        args = ["log", "--format=%as"]
+        fmt = "%as%x1f%s" if exclude_messages else "%as"
+        args = ["log", f"--format={fmt}"]
         for author in authors:
             args += ["--author", author]
         out = _git(path, *args)
     except subprocess.CalledProcessError, FileNotFoundError:
         return None
-    dates = out.split()
+    if exclude_messages:
+        patterns = tuple(re.compile(p) for p in exclude_messages)
+        dates: list[str] = []
+        for line in out.splitlines():
+            day, sep, subject = line.partition("\x1f")
+            if sep and not any(p.search(subject) for p in patterns):
+                dates.append(day)
+    else:
+        dates = out.split()
     if not dates:
         return None
     monthly: dict[str, int] = {}

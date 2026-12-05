@@ -147,7 +147,8 @@ def render_feed(record: Record, feed: FeedTarget) -> str:
                 :12
             ]
         )
-        ident = f"tag:{host},{e.resolved[:4]}:{e.resolved}/{e.repo}/{key}"
+        component = f"{e.component}/" if e.component else ""
+        ident = f"tag:{host},{e.resolved[:4]}:{e.resolved}/{e.repo}/{component}{key}"
         out += [
             "  <entry>",
             f"    <id>{_xml_text(ident)}</id>",

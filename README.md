@@ -65,9 +65,11 @@ at `annals init`, never a silent default.
 | `[workspace]` | `root` (required) | The directory containing your repos |
 | `[workspace]` | `exclude` | Directory names never read (reference clones, forks) |
 | `[workspace]` | `stats_only` | Owned repos without a `patchnotes.md`: commits count, no releases |
+| `[patchnotes]` | per repo | List of relative release-log paths inside a repo (default: `patchnotes.md`) |
 | `[run]` | `output` | Record path; relative resolves against the config file's directory |
 | `[run]` | `intro` | Masthead paragraph, verbatim; `{generator}` becomes the version string |
 | `[stats]` | `authors` | git `--author` patterns (OR); empty counts every commit |
+| `[stats]` | `exclude_messages` | Regex patterns matched against commit subject (`%s`) to exclude from counts |
 | `[stats]` | `authors_display` | The attribution line the record prints |
 | `[languages]` | `exclude` | Repos omitted from the language distribution only |
 | `[adoption]` | `pypi`, `crates` | Package names for the download table (at least one entry; a present but empty section renders nothing) |

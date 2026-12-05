@@ -14,7 +14,7 @@ from dataclasses import dataclass
 # entries minted phantom releases).
 _VERSION_LED = re.compile(
     r"^#{1,2}\s+"
-    r"(?:(?P<component>[A-Za-z][A-Za-z0-9_-]+)\s+)?"
+    r"(?:(?P<component>[A-Za-z][A-Za-z0-9_-]+?)(?:\s+|-))?"
     r"v?(?P<version>\d+(?:\.\d+)+(?:-[0-9A-Za-z.]+)?)"
     r"(?P<rest>.*)$"
 )

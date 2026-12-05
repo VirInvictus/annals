@@ -29,14 +29,25 @@ def build(config: Config) -> Record:
     repos, ignored = discover(config)
     records: list[RepoRecord] = []
     for repo in repos:
-        stats = repo_stats(repo.path, config.authors)
+        stats = repo_stats(repo.path, config.authors, config.exclude_messages)
         tags = tag_dates(repo.path)
         entries: list[Entry] = []
         dupes = 0
         if repo.has_patchnotes:
-            text = (repo.path / "patchnotes.md").read_text(encoding="utf-8")
-            entries, dupes = parse_patchnotes(repo.name, text)
-            resolve_dates(entries, tags, stats.first if stats else None)
+            paths = repo.patchnotes_paths or (repo.path / "patchnotes.md",)
+            for log_path in paths:
+                text = log_path.read_text(encoding="utf-8")
+                parsed, file_dupes = parse_patchnotes(repo.name, text)
+                resolve_dates(parsed, tags, stats.first if stats else None)
+                entries.extend(parsed)
+                dupes += file_dupes
+            if len(paths) > 1:
+                # Multiple logs per repo: sort newest-first by resolved date so
+                # entries[0] stays the repo's latest release, and renumber index
+                # sequentially so timeline ordering never collides across logs.
+                entries.sort(key=lambda e: e.resolved or "", reverse=True)
+                for i, e in enumerate(entries):
+                    e.index = i
         languages = (
             None if repo.name in config.language_exclude else repo_languages(repo.path)
         )
@@ -118,10 +129,10 @@ def main(argv: list[str] | None = None) -> int:
 
     try:
         config = load_config(args.config)
+        record = build(config)
     except ConfigError as exc:
         print(f"annals: {exc}", file=sys.stderr)
         return 2
-    record = build(config)
     text = render(record)
 
     if args.check:

@@ -125,3 +125,34 @@ def test_tag_dates_empty_for_untagged_repo(tmp_path: Path) -> None:
     _init_repo(repo)
     _commit(repo, "first", "2026-05-01T12:00:00")
     assert tag_dates(repo) == {}
+
+
+def test_repo_stats_exclude_messages(tmp_path: Path) -> None:
+    repo = tmp_path / "publish-loop"
+    _init_repo(repo)
+    _commit(repo, "feat: initial work", "2026-05-01T12:00:00")
+    _commit(repo, "annals: daily refresh, 2026-05-02", "2026-05-02T12:00:00")
+    _commit(repo, "docs: annals refresh, 2026-06-01", "2026-06-01T12:00:00")
+
+    unfiltered = repo_stats(repo, ("test@example.com",))
+    assert unfiltered is not None
+    assert unfiltered.commits == 3
+    assert unfiltered.last == "2026-06-01"
+
+    filtered = repo_stats(
+        repo,
+        ("test@example.com",),
+        exclude_messages=(r"^annals: daily refresh,", r"^docs: annals refresh,"),
+    )
+    assert filtered is not None
+    assert filtered.commits == 1
+    assert filtered.first == "2026-05-01"
+    assert filtered.last == "2026-05-01"
+    assert filtered.monthly == {"2026-05": 1}
+
+
+def test_repo_stats_all_excluded_returns_none(tmp_path: Path) -> None:
+    repo = tmp_path / "only-refresh"
+    _init_repo(repo)
+    _commit(repo, "annals: daily refresh, 2026-05-02", "2026-05-02T12:00:00")
+    assert repo_stats(repo, exclude_messages=(r"^annals: daily refresh,",)) is None

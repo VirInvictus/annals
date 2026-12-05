@@ -27,9 +27,10 @@ default. Configuration problems exit 2.
 
 `[workspace] root` is the one required key and must exist on disk. The
 machine-specific content is entirely the file's: exclusions, stats-only
-names, author identities, descriptions, links, and the optional `[site]`,
-`[ledger]`, `[feed]`, and `[adoption]` sections. The code carries no
-personal defaults. A
+names, per-repo `[patchnotes]` log paths, author identities,
+`exclude_messages` commit-subject regexes, descriptions, links, and the
+optional `[site]`, `[ledger]`, `[feed]`, and `[adoption]` sections. The
+code carries no personal defaults. A
 `[run] intro` replaces the masthead paragraph verbatim (`{generator}`
 becomes the generator string); absent, a generic paragraph renders. The
 `[feed]` keys `title` (default `The Annals`), `subtitle` (a generic
@@ -42,11 +43,16 @@ file's directory.
 
 ### Discovery
 
-Walk the `[workspace]` root one level deep. A directory carrying a
-`patchnotes.md` is a **release repo**. A directory named in `stats_only` is
-tracked for commit statistics only. A directory in `exclude` is never read.
-Anything else is reported in the run summary as ignored, never silently
-dropped.
+Walk the `[workspace]` root one level deep. A directory in `exclude` is
+never read. A directory in `stats_only` is tracked for commit statistics
+only. A directory configured under `[patchnotes]` (mapping a repo name
+to a non-empty list of relative paths inside that checkout; missing or
+escaping paths exit 2) or carrying a root `patchnotes.md` is a **release
+repo**. Anything else is reported in the run summary as ignored, never
+silently dropped. When multiple release logs are configured for one
+repository, each file is parsed and date-resolved independently before
+combining entries newest-first, keeping component identities distinct
+across logs while counting the repository's git activity once.
 
 ### Entry shapes
 
@@ -58,16 +64,18 @@ rode `###` headings has left the tracked set; treating level 3 as entries
 minted phantom releases). A line is an entry when it matches one of these
 shapes (all verified against the workspace corpus):
 
-1. **Version-led**: optional component word, optional `v`, dotted version with
-   optional pre-release suffix. The component must be two or more characters
-   starting with a letter, so a leading `v` is never consumed as one. After
-   the version, in any order: a parenthesized ISO date, a trailing separator
-   date (`—`, `–`, or `-` before `YYYY-MM-DD`), and/or a headline after `:`,
-   a dash separator, or a range arrow (`→`, `->`).
+1. **Version-led**: optional component word (followed by whitespace or `-`),
+   optional `v`, dotted version with optional pre-release suffix. The
+   component must be two or more characters starting with a letter, so a
+   leading `v` is never consumed as one. After the version, in any order:
+   a parenthesized ISO date, a trailing separator date (`—`, `–`, or `-`
+   before `YYYY-MM-DD`), and/or a headline after `:`, a dash separator, or
+   a range arrow (`→`, `->`).
    Examples: `## v1.26.2 (2026-10-09)`, `# 3.61.0 (2026-10-09)`,
    `## 0.9.10 (2026-09-15)`, `## darkfix-ds1 v0.1.3 (2026-10-07)`,
-   `## v0.1.4 — 2026-08-09`, `## v3.2.1: headline`,
-   `## v1.0.0 (Stable Release)`, `## v0.1.10 → v0.1.16 — headline`.
+   `## codex-v0.3.0 (2026-12-05)`, `## v0.1.4 — 2026-08-09`,
+   `## v3.2.1: headline`, `## v1.0.0 (Stable Release)`,
+   `## v0.1.10 → v0.1.16 — headline`.
 2. **Date-led**: a leading ISO date (optionally a `/NN` day range), optional
    separator, then prose. These are batch entries (`kind = batch`) and carry
    no version. Examples: `## 2026-09-06 hardening batch: ...`,
@@ -121,10 +129,10 @@ is their true relative order.
 
 ### Duplicates
 
-Within one repo, the key `(component, version)` must be unique. The first
-occurrence wins (files are newest-first); later occurrences are counted as
-duplicates in the coverage appendix and dropped. Batch entries are never
-deduplicated.
+Within one release log, the key `(component, version)` must be unique. The
+first occurrence wins (files are newest-first); later occurrences are
+counted as duplicates in the coverage appendix and dropped. Batch entries
+are never deduplicated.
 
 ### Statistics
 
@@ -132,7 +140,9 @@ Per repo, from `git`: total commits on `HEAD`, author dates of the first and
 last commit, and a per-month commit histogram (author date, `%as`). Commit
 counts are filtered to the configured author identities (`[stats] authors`,
 git `--author` patterns, OR) so fork histories count only this workspace's
-work; an empty list counts every commit. A repo with no matching commits
+work; an empty list counts every commit. Optional `[stats] exclude_messages`
+regexes filter out matching commit subjects (`%s`), allowing automated
+publishing commits to stay out of activity totals. A repo with no matching commits
 contributes nothing. The attribution line the record prints comes from
 `[stats] authors_display` when set (a display name, so the raw filter
 identities stay machine-side and out of the published page).
@@ -254,8 +264,8 @@ page URL and the newest activity year and should be pinned once published,
 since readers treat a changed id as a new feed. `updated` anchors to the
 newest activity date at a fixed midnight UTC, never the generation time,
 so a quiet workspace regenerates byte-identical XML; entry ids are `tag:`
-URIs keyed on date, repo, and version (a headline digest when the entry
-carries no version). The file belongs to the same write family as the
+URIs keyed on date, repo, optional component, and version (a headline digest
+when the entry carries no version). The file belongs to the same write family as the
 site copy and the ledger.
 
 ## CLI
