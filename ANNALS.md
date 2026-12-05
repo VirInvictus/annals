@@ -8,9 +8,9 @@ remain canonical; this file is a projection, reproducible with
 
 ## The shape of the work
 
-- **51 repositories tracked · 1,831 releases recorded · 5,696 commits, authored by Brandon LaRocque**
+- **51 repositories tracked · 1,833 releases recorded · 5,702 commits, authored by Brandon LaRocque**
 - Span: 2025-08-10 to 2026-12-05
-- This month (2026-12): 89 releases across 14 repos · 168 commits
+- This month (2026-12): 92 releases across 15 repos · 174 commits
 
 | Repository | What it is | Releases | Latest | Last release | Commits | Active since |
 |---|---|---:|---|---|---:|---|
@@ -32,7 +32,7 @@ remain canonical; this file is a projection, reproducible with
 | [Hearthfall](https://github.com/VirInvictus/Hearthfall) | Grimdark clan-survival terminal game: stdlib-only engine, single seeded RNG, Textual TUI. | 35 | 0.28.0 | 2026-09-15 | 91 | 2026-07-19 |
 | hex |  | 35 | 0.23.0 | 2026-11-09 | 106 | 2026-11-04 |
 | Haveli | Two-player LAN digital build of Jaipur on a content-agnostic deterministic engine (private: the faithful dataset is git-ignored). | 28 | 1.2.0 | 2026-09-15 | 66 | 2026-06-15 |
-| [Quire](https://github.com/VirInvictus/Quire) | Soulver-style notepad calculator for Linux: plain-text sheets where prose and expressions share the page and answers fill a results column. | 26 | 1.5.7 | 2026-11-20 | 119 | 2026-10-05 |
+| [Quire](https://github.com/VirInvictus/Quire) | Soulver-style notepad calculator for Linux: plain-text sheets where prose and expressions share the page and answers fill a results column. | 28 | 1.5.9 | 2026-12-02 | 122 | 2026-10-05 |
 | [Carrel-calibre-web](https://github.com/VirInvictus/Carrel-calibre-web) | Fork of calibre-web carrying Carrel's code: single-user, database attached read-only, reads through cquarry. | 25 | 0.6.50 | 2026-12-05 | 131 | 2026-06-11 |
 | [Carrel](https://github.com/VirInvictus/Carrel) | Contract and theme for a single-user Calibre reading room (CSS + docs; the code lives in the calibre-web fork). | 20 | 0.9.10 | 2026-09-15 | 75 | 2026-06-11 |
 | cquarry-plugins |  | 19 | 0.13.0 | 2026-12-04 | 21 | 2026-11-23 |
@@ -53,15 +53,15 @@ remain canonical; this file is a projection, reproducible with
 | [AudiobookTools](https://github.com/VirInvictus/AudiobookTools) | Declarative tag-and-folder normalizer for the audiobook library; dry-run default, reversible --apply, never re-encodes. | 6 | 0.3.0 | 2026-09-15 | 37 | 2026-05-28 |
 | Foyer | Shared front door to Hearth and Haveli: game launcher plus LAN lobby; holds no game rules. | 6 | 0.2.0 | 2026-09-15 | 32 | 2026-07-17 |
 | Greyfall |  | 1 | 0.1.0 | 2026-11-20 | 1 | 2026-11-20 |
-| bindery-web |  | 1 | 0.1.0 | ≈2026-12-03 | 1 | 2026-12-03 |
+| bindery-web |  | 1 | 0.1.0 | ≈2026-12-03 | 2 | 2026-12-03 |
 | bindery-windows |  | 1 | 0.1.0 | ≈2026-11-20 | 1 | 2026-11-20 |
 | calibrequarry-windows |  | 1 | 0.1.0 | ≈2026-11-20 | 1 | 2026-11-20 |
 | commonplace-windows |  | 1 | 0.1.0 | ≈2026-11-20 | 1 | 2026-11-20 |
 | docket-windows |  | 1 | 0.1.0 | ≈2026-11-20 | 1 | 2026-11-20 |
 | quire-windows |  | 1 | 0.1.0 | ≈2026-11-20 | 1 | 2026-11-20 |
 | [1-timezone](https://github.com/VirInvictus/1-timezone) | KOReader user patch forcing a correct POSIX TZ inside the process. | 0 | - | - | 7 | 2026-07-05 |
-| [VirInvictus](https://github.com/VirInvictus/VirInvictus) | The GitHub profile README repo: one line and a shipping status per project. | 0 | - | - | 155 | 2026-06-22 |
-| [VirInvictus.github.io](https://github.com/VirInvictus/VirInvictus.github.io) | This site: static Jekyll on GitHub Pages; /patchnotes/ serves the annals record. | 0 | - | - | 251 | 2026-04-16 |
+| [VirInvictus](https://github.com/VirInvictus/VirInvictus) | The GitHub profile README repo: one line and a shipping status per project. | 0 | - | - | 156 | 2026-06-22 |
+| [VirInvictus.github.io](https://github.com/VirInvictus/VirInvictus.github.io) | This site: static Jekyll on GitHub Pages; /patchnotes/ serves the annals record. | 0 | - | - | 252 | 2026-04-16 |
 | [dead-reckoning-bookend-preset](https://github.com/VirInvictus/dead-reckoning-bookend-preset) | One-file KOReader preset: session pace, chapter ETA, projected finish. | 0 | - | - | 15 | 2026-07-03 |
 | project-void | Party-based isometric CRPG in the Dark Sun / Fallout 2 lineage on lethal Cairn combat math (pre-development). | 0 | - | - | 16 | 2026-04-17 |
 | project-yeschef | Grand-strategy restaurant sim in the CK3 / Victoria 3 lineage; you play the General Manager (pre-development). | 0 | - | - | 6 | 2026-05-23 |
@@ -82,12 +82,12 @@ remain canonical; this file is a projection, reproducible with
 | 2026-08 | ▇▇▇▇▇▇▇▇▇▇▇▇▇ 164 | ▇▇▇▇▇▇▇▇▇▇▇▇▇ 766 |
 | 2026-09 | ▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇ 349 | ▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇ 1,712 |
 | 2026-10 | ▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇ 194 | ▇▇▇▇▇▇▇▇▇▇▇▇▇▇ 826 |
-| 2026-11 | ▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇ 193 | ▇▇▇▇▇▇▇▇▇ 575 |
-| 2026-12 | ▇▇▇▇▇▇▇ 89 | ▇▇▇ 168 |
+| 2026-11 | ▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇ 192 | ▇▇▇▇▇▇▇▇▇ 575 |
+| 2026-12 | ▇▇▇▇▇▇▇ 92 | ▇▇▇ 174 |
 
 ## The languages
 
-537,275 lines of code · 27 languages · 50 repos
+537,488 lines of code · 27 languages · 50 repos
 
 Code lines measured by `tokei` over each tracked repo's tree: reference clones and fork checkouts (the `[languages]` exclude) never count, and neither do lockfiles or data formats. A snapshot of the trees as they stand, not a measure of authorship pace.
 
@@ -99,9 +99,9 @@ Code lines measured by `tokei` over each tracked repo's tree: reference clones a
 | Language | Share | Code lines | Repos |
 |---|---|---:|---:|
 | Python | ▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇ 41.4% | 222,632 | 25 |
-| Rust | ▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇ 35.1% | 188,692 | 13 |
+| Rust | ▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇ 35.1% | 188,905 | 13 |
 | GDScript | ▇▇▇▇▇ 9.2% | 49,568 | 6 |
-| Lua | ▇▇▇ 5.3% | 28,208 | 6 |
+| Lua | ▇▇▇ 5.2% | 28,208 | 6 |
 | C | ▇▇▇ 5.1% | 27,205 | 2 |
 | CSS | ▇ 1.1% | 6,122 | 6 |
 | Autoconf | ▇ 0.6% | 3,361 | 4 |
@@ -169,6 +169,9 @@ Package downloads from PyPI and crates.io, without mirrors, as of 2026-12-04. Th
 - **12-02 · CalibreQuarry 3.98.5** · The run path recovers instead of stranding: an interrupted phase 2 resumes from a journal, phase 3's answer file validates before it writes, and the bindery re-drive is scoped to the manifest's own files (issues #91, #98, #108)
 - **12-02 · Docket 1.1.5** · New from Template opens the chosen template in an untitled window.
 - **12-02 · Docket 1.1.4** · Autosave and Save As finish writing a replacement before committing it to disk.
+- **12-02 · Quire 1.5.9** · Fixed (#13): `quire-cli` exits quietly when a downstream command closes its output pipe.
+- **12-02 · Quire 1.5.8** · Fixed (#12): unit-engine functions such as `sqrt(-1)` now show "result out of range" when they produce infinity or NaN.
+- **12-02 · Quire 1.5.7** · Updated vir-gtk from 1.4.3 to 1.5.0 (`d37ef6e`).
 - **12-02 · bindery-cli 1.6.0** · The OPF-hygiene flags, an advisory accessibility lens, and a window into the diff
 - **12-02 · bindery-cli 1.5.0** · The resource graph sees the whole book, and a renamed id stops stranding its accessibility references
 - **12-02 · bindery-cli 1.4.0** · The sweep folds into the tool, the styling gets one surface, and the hot loops stop rescanning
@@ -272,7 +275,6 @@ Package downloads from PyPI and crates.io, without mirrors, as of 2026-12-04. Th
 - **11-20 · Commonplace 0.4.0** · The render boundary and export core, Phases 6-7 of the roadmap: with this release the engine is feature-complete (it loads, searches, sorts, filters, writes, tags, links, renders, and exports a notes folder, all headless), and the CLI and GUI arcs are next.
 - **11-20 · Docket 1.1.3** · vir-gtk lock moved 1.4.3 → 1.5.0 (`d37ef6e`): the shared base sheet's checked/active default went quiet (upstream issue #1; state display stops spending the accent).
 - **11-20 · Greyfall 0.1.0** · Project Seeded
-- **11-20 · Quire 1.5.7** · vir-gtk lock moved 1.4.3 → 1.5.0 (`d37ef6e`): the shared base sheet's checked/active default went quiet (upstream issue #1; state display stops spending the accent).
 - **11-20 · bindery-cli 1.2.4** · The cover analyzer resolves hrefs against the OPF (issue #36)
 - **11-20 · bindery-cli 1.2.3** · The census cap fix: observe against epubcheck 5.4.0
 - **11-20 · dragon-agents 1.6.2** · One charter patch from the standing debug-report duty (issue #12): the pixel-judge Bash allowlist gains `magick` (`convert` as the ImageMagick 6 name) so a dispatch can crop a capture region and print channel statistics instead of eyeballing a low-amplitude artifact (recorded live on a phase-10 window acceptance, where the seat could not quantify a faint ghost region because only full-file `identify` was allowlisted).
@@ -1641,7 +1643,7 @@ commits that are not this workspace's work.
 | Hearth | 103 | 0 | 49 | 0 | 54 | 0 | 0 |
 | Hearthfall | 35 | 35 | 0 | 0 | 0 | 0 | 0 |
 | Hermitage | 47 | 47 | 0 | 0 | 0 | 0 | 0 |
-| Quire | 26 | 26 | 0 | 0 | 0 | 0 | 2 |
+| Quire | 28 | 28 | 0 | 0 | 0 | 0 | 0 |
 | Topograph | 11 | 11 | 0 | 0 | 0 | 0 | 0 |
 | Vestibule | 12 | 12 | 0 | 0 | 0 | 0 | 0 |
 | Viaduct | 132 | 33 | 1 | 53 | 45 | 1 | 0 |
@@ -2151,11 +2153,6 @@ disagree.
 - 0.6.11 (2026-11-05)
 - 0.6.10 (2026-11-05)
 - 0.6.0 (2026-11-05)
-
-#### Quire
-
-- v1.5.9 (2026-12-02)
-- v1.5.8 (2026-12-02)
 
 #### dragon-agents
 
