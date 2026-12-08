@@ -114,14 +114,14 @@ Code lines measured by `tokei` over each tracked repo's tree: reference clones a
 
 ## Adoption
 
-Package downloads from PyPI and crates.io, without mirrors, as of 2026-12-05. The cache refreshes nightly via `scripts/fetch-adoption`.
+Package downloads from PyPI and crates.io, without mirrors, as of 2026-12-07. The cache refreshes nightly via `scripts/fetch-adoption`.
 
 | Package | Registry | 7 days | 30 days | 3 months | Lifetime |
 |---|---|---:|---:|---:|---:|
-| [bindery-cli](https://pypi.org/project/bindery-cli/) | PyPI | 2,503 | 4,408 | 10,245 | 10,459 |
-| [lattice-music](https://pypi.org/project/lattice-music/) | PyPI | 632 | 1,137 | 2,903 | 3,007 |
-| [calibrequarry](https://pypi.org/project/calibrequarry/) | PyPI | 2,611 | 5,435 | 13,607 | 14,018 |
-| [cquarry](https://pypi.org/project/cquarry/) | PyPI | 1,445 | 2,137 | 5,827 | 6,504 |
+| [bindery-cli](https://pypi.org/project/bindery-cli/) | PyPI | 2,537 | 4,409 | 10,143 | 10,546 |
+| [lattice-music](https://pypi.org/project/lattice-music/) | PyPI | 658 | 1,166 | 2,926 | 3,036 |
+| [calibrequarry](https://pypi.org/project/calibrequarry/) | PyPI | 2,607 | 5,308 | 13,630 | 14,090 |
+| [cquarry](https://pypi.org/project/cquarry/) | PyPI | 1,461 | 2,069 | 5,825 | 6,548 |
 
 ## The record
 
@@ -1634,7 +1634,7 @@ commits that are not this workspace's work.
 | Catagotchi | 106 | 106 | 0 | 0 | 0 | 0 | 0 |
 | Colophon | 35 | 35 | 0 | 0 | 0 | 0 | 0 |
 | Commonplace | 9 | 9 | 0 | 0 | 0 | 0 | 0 |
-| Conservatory | 163 | 16 | 2 | 54 | 91 | 0 | 0 |
+| Conservatory | 163 | 16 | 2 | 54 | 91 | 0 | 1 |
 | Docket | 10 | 10 | 0 | 0 | 0 | 0 | 0 |
 | Foyer | 6 | 3 | 0 | 0 | 3 | 0 | 0 |
 | Framework | 98 | 98 | 0 | 0 | 0 | 2 | 0 |
@@ -2153,6 +2153,10 @@ disagree.
 - 0.6.11 (2026-11-05)
 - 0.6.10 (2026-11-05)
 - 0.6.0 (2026-11-05)
+
+#### Conservatory
+
+- v0.10.2 (2026-12-07)
 
 #### dragon-agents
 
