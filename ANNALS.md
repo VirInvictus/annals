@@ -8,9 +8,9 @@ remain canonical; this file is a projection, reproducible with
 
 ## The shape of the work
 
-- **51 repositories tracked · 1,833 releases recorded · 5,704 commits, authored by Brandon LaRocque**
-- Span: 2025-08-10 to 2026-12-05
-- This month (2026-12): 92 releases across 15 repos · 176 commits
+- **51 repositories tracked · 1,833 releases recorded · 5,706 commits, authored by Brandon LaRocque**
+- Span: 2025-08-10 to 2026-12-07
+- This month (2026-12): 92 releases across 15 repos · 178 commits
 
 | Repository | What it is | Releases | Latest | Last release | Commits | Active since |
 |---|---|---:|---|---|---:|---|
@@ -61,7 +61,7 @@ remain canonical; this file is a projection, reproducible with
 | quire-windows |  | 1 | 0.1.0 | ≈2026-11-20 | 1 | 2026-11-20 |
 | [1-timezone](https://github.com/VirInvictus/1-timezone) | KOReader user patch forcing a correct POSIX TZ inside the process. | 0 | - | - | 7 | 2026-07-05 |
 | [VirInvictus](https://github.com/VirInvictus/VirInvictus) | The GitHub profile README repo: one line and a shipping status per project. | 0 | - | - | 156 | 2026-06-22 |
-| [VirInvictus.github.io](https://github.com/VirInvictus/VirInvictus.github.io) | This site: static Jekyll on GitHub Pages; /patchnotes/ serves the annals record. | 0 | - | - | 254 | 2026-04-16 |
+| [VirInvictus.github.io](https://github.com/VirInvictus/VirInvictus.github.io) | This site: static Jekyll on GitHub Pages; /patchnotes/ serves the annals record. | 0 | - | - | 256 | 2026-04-16 |
 | [dead-reckoning-bookend-preset](https://github.com/VirInvictus/dead-reckoning-bookend-preset) | One-file KOReader preset: session pace, chapter ETA, projected finish. | 0 | - | - | 15 | 2026-07-03 |
 | project-void | Party-based isometric CRPG in the Dark Sun / Fallout 2 lineage on lethal Cairn combat math (pre-development). | 0 | - | - | 16 | 2026-04-17 |
 | project-yeschef | Grand-strategy restaurant sim in the CK3 / Victoria 3 lineage; you play the General Manager (pre-development). | 0 | - | - | 6 | 2026-05-23 |
@@ -83,7 +83,7 @@ remain canonical; this file is a projection, reproducible with
 | 2026-09 | ▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇ 349 | ▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇ 1,712 |
 | 2026-10 | ▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇ 194 | ▇▇▇▇▇▇▇▇▇▇▇▇▇▇ 826 |
 | 2026-11 | ▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇ 192 | ▇▇▇▇▇▇▇▇▇ 575 |
-| 2026-12 | ▇▇▇▇▇▇▇ 92 | ▇▇▇ 176 |
+| 2026-12 | ▇▇▇▇▇▇▇ 92 | ▇▇▇ 178 |
 
 ## The languages
 
@@ -114,14 +114,14 @@ Code lines measured by `tokei` over each tracked repo's tree: reference clones a
 
 ## Adoption
 
-Package downloads from PyPI and crates.io, without mirrors, as of 2026-12-07. The cache refreshes nightly via `scripts/fetch-adoption`.
+Package downloads from PyPI and crates.io, without mirrors, as of 2026-12-08. The cache refreshes nightly via `scripts/fetch-adoption`.
 
 | Package | Registry | 7 days | 30 days | 3 months | Lifetime |
 |---|---|---:|---:|---:|---:|
-| [bindery-cli](https://pypi.org/project/bindery-cli/) | PyPI | 2,537 | 4,409 | 10,143 | 10,546 |
-| [lattice-music](https://pypi.org/project/lattice-music/) | PyPI | 658 | 1,166 | 2,926 | 3,036 |
-| [calibrequarry](https://pypi.org/project/calibrequarry/) | PyPI | 2,607 | 5,308 | 13,630 | 14,090 |
-| [cquarry](https://pypi.org/project/cquarry/) | PyPI | 1,461 | 2,069 | 5,825 | 6,548 |
+| [bindery-cli](https://pypi.org/project/bindery-cli/) | PyPI | 1,806 | 4,408 | 10,076 | 10,556 |
+| [lattice-music](https://pypi.org/project/lattice-music/) | PyPI | 235 | 1,165 | 2,930 | 3,044 |
+| [calibrequarry](https://pypi.org/project/calibrequarry/) | PyPI | 1,994 | 5,303 | 13,479 | 14,106 |
+| [cquarry](https://pypi.org/project/cquarry/) | PyPI | 733 | 2,069 | 5,469 | 6,555 |
 
 ## The record
 
