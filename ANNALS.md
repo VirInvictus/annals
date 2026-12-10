@@ -8,9 +8,9 @@ remain canonical; this file is a projection, reproducible with
 
 ## The shape of the work
 
-- **51 repositories tracked · 1,833 releases recorded · 5,706 commits, authored by Brandon LaRocque**
-- Span: 2025-08-10 to 2026-12-07
-- This month (2026-12): 92 releases across 15 repos · 178 commits
+- **51 repositories tracked · 1,833 releases recorded · 5,711 commits, authored by Brandon LaRocque**
+- Span: 2025-08-10 to 2026-12-09
+- This month (2026-12): 92 releases across 15 repos · 183 commits
 
 | Repository | What it is | Releases | Latest | Last release | Commits | Active since |
 |---|---|---:|---|---|---:|---|
@@ -23,7 +23,7 @@ remain canonical; this file is a projection, reproducible with
 | Catagotchi | Cozy cat tamagotchi wrapped around an idle empire; everything on screen is generated in code (Godot). | 106 | 4.51.2 | 2026-11-17 | 169 | 2026-07-10 |
 | Hearth | Two-player LAN digital build of A Feast for Odin on the same engine shape (private: the faithful dataset is git-ignored). | 103 | 0.13.70 | 2026-11-17 | 132 | 2026-06-14 |
 | [Framework](https://github.com/VirInvictus/Framework) | Native GTK4 document viewer for PDF, DjVu, comics, and EPUB-class ebooks, on twin render pipelines. | 98 | 1.0.3 | 2026-11-17 | 175 | 2026-04-06 |
-| [cquarry](https://github.com/VirInvictus/cquarry) | Canonical read-only Calibre database layer with a faithful port of Calibre's search grammar; the opt-in write module is the one sanctioned mutation path. | 62 | 1.34.0 | 2026-12-04 | 349 | 2026-08-23 |
+| [cquarry](https://github.com/VirInvictus/cquarry) | Canonical read-only Calibre database layer with a faithful port of Calibre's search grammar; the opt-in write module is the one sanctioned mutation path. | 62 | 1.34.0 | 2026-12-04 | 354 | 2026-08-23 |
 | [opends](https://github.com/VirInvictus/opends) | Open toolkit and bugfix patches for SSI's Dark Sun CRPGs: save inspectors, format extractors, disassemblers, darkfixes. | 51 | - | 2026-12-02 | 497 | 2026-05-03 |
 | [Hermitage](https://github.com/VirInvictus/Hermitage) | Visually immersive GTK4 gallery browser for Calibre libraries, reading metadata.db read-only; ships a Flatpak. | 47 | 1.8.10 | 2026-12-05 | 125 | 2026-04-10 |
 | [deadbeef-cui](https://github.com/VirInvictus/deadbeef-cui) | Faceted library-browser plugin for DeaDBeeF in the Columns UI style, on medialib and scriptable presets. | 43 | 2.2.1 | 2026-10-22 | 198 | 2026-04-09 |
@@ -83,7 +83,7 @@ remain canonical; this file is a projection, reproducible with
 | 2026-09 | ▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇ 349 | ▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇ 1,712 |
 | 2026-10 | ▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇ 194 | ▇▇▇▇▇▇▇▇▇▇▇▇▇▇ 826 |
 | 2026-11 | ▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇ 192 | ▇▇▇▇▇▇▇▇▇ 575 |
-| 2026-12 | ▇▇▇▇▇▇▇ 92 | ▇▇▇ 178 |
+| 2026-12 | ▇▇▇▇▇▇▇ 92 | ▇▇▇ 183 |
 
 ## The languages
 
@@ -114,14 +114,14 @@ Code lines measured by `tokei` over each tracked repo's tree: reference clones a
 
 ## Adoption
 
-Package downloads from PyPI and crates.io, without mirrors, as of 2026-12-08. The cache refreshes nightly via `scripts/fetch-adoption`.
+Package downloads from PyPI and crates.io, without mirrors, as of 2026-12-09. The cache refreshes nightly via `scripts/fetch-adoption`.
 
 | Package | Registry | 7 days | 30 days | 3 months | Lifetime |
 |---|---|---:|---:|---:|---:|
-| [bindery-cli](https://pypi.org/project/bindery-cli/) | PyPI | 1,806 | 4,408 | 10,076 | 10,556 |
-| [lattice-music](https://pypi.org/project/lattice-music/) | PyPI | 235 | 1,165 | 2,930 | 3,044 |
-| [calibrequarry](https://pypi.org/project/calibrequarry/) | PyPI | 1,994 | 5,303 | 13,479 | 14,106 |
-| [cquarry](https://pypi.org/project/cquarry/) | PyPI | 733 | 2,069 | 5,469 | 6,555 |
+| [bindery-cli](https://pypi.org/project/bindery-cli/) | PyPI | 1,302 | 4,371 | 9,956 | 10,602 |
+| [lattice-music](https://pypi.org/project/lattice-music/) | PyPI | 191 | 1,176 | 2,939 | 3,055 |
+| [calibrequarry](https://pypi.org/project/calibrequarry/) | PyPI | 1,182 | 5,259 | 13,128 | 14,146 |
+| [cquarry](https://pypi.org/project/cquarry/) | PyPI | 597 | 2,117 | 5,439 | 6,624 |
 
 ## The record
 
