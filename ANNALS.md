@@ -8,9 +8,9 @@ remain canonical; this file is a projection, reproducible with
 
 ## The shape of the work
 
-- **51 repositories tracked · 1,839 releases recorded · 5,794 commits, authored by Brandon LaRocque**
+- **51 repositories tracked · 1,839 releases recorded · 5,795 commits, authored by Brandon LaRocque**
 - Span: 2025-08-10 to 2026-12-10
-- This month (2026-12): 98 releases across 16 repos · 266 commits
+- This month (2026-12): 98 releases across 16 repos · 267 commits
 
 | Repository | What it is | Releases | Latest | Last release | Commits | Active since |
 |---|---|---:|---|---|---:|---|
@@ -23,7 +23,7 @@ remain canonical; this file is a projection, reproducible with
 | Catagotchi | Cozy cat tamagotchi wrapped around an idle empire; everything on screen is generated in code (Godot). | 106 | 4.51.2 | 2026-11-17 | 169 | 2026-07-10 |
 | Hearth | Two-player LAN digital build of A Feast for Odin on the same engine shape (private: the faithful dataset is git-ignored). | 103 | 0.13.70 | 2026-11-17 | 132 | 2026-06-14 |
 | [Framework](https://github.com/VirInvictus/Framework) | Native GTK4 document viewer for PDF, DjVu, comics, and EPUB-class ebooks, on twin render pipelines. | 98 | 1.0.3 | 2026-11-17 | 177 | 2026-04-06 |
-| [cquarry](https://github.com/VirInvictus/cquarry) | Canonical read-only Calibre database layer with a faithful port of Calibre's search grammar; the opt-in write module is the one sanctioned mutation path. | 66 | 2.0.0 | 2026-12-10 | 358 | 2026-08-23 |
+| [cquarry](https://github.com/VirInvictus/cquarry) | Canonical read-only Calibre database layer with a faithful port of Calibre's search grammar; the opt-in write module is the one sanctioned mutation path. | 66 | 2.0.0 | 2026-12-10 | 359 | 2026-08-23 |
 | [opends](https://github.com/VirInvictus/opends) | Open toolkit and bugfix patches for SSI's Dark Sun CRPGs: save inspectors, format extractors, disassemblers, darkfixes. | 51 | - | 2026-12-02 | 498 | 2026-05-03 |
 | [Hermitage](https://github.com/VirInvictus/Hermitage) | Visually immersive GTK4 gallery browser for Calibre libraries, reading metadata.db read-only; ships a Flatpak. | 47 | 1.8.10 | 2026-12-05 | 128 | 2026-04-10 |
 | [deadbeef-cui](https://github.com/VirInvictus/deadbeef-cui) | Faceted library-browser plugin for DeaDBeeF in the Columns UI style, on medialib and scriptable presets. | 43 | 2.2.1 | 2026-10-22 | 201 | 2026-04-09 |
@@ -83,7 +83,7 @@ remain canonical; this file is a projection, reproducible with
 | 2026-09 | ▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇ 349 | ▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇ 1,712 |
 | 2026-10 | ▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇ 194 | ▇▇▇▇▇▇▇▇▇▇▇▇▇▇ 826 |
 | 2026-11 | ▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇ 192 | ▇▇▇▇▇▇▇▇▇ 575 |
-| 2026-12 | ▇▇▇▇▇▇▇▇ 98 | ▇▇▇▇ 266 |
+| 2026-12 | ▇▇▇▇▇▇▇▇ 98 | ▇▇▇▇ 267 |
 
 ## The languages
 
@@ -130,10 +130,10 @@ Package downloads from PyPI and crates.io, without mirrors, as of 2026-12-09. Th
 #### December 2026
 
 - **12-10 · CalibreQuarry 4.1.1** · Refuse protected custom-column labels consistently across schema edits, single-book edits, set edits, and acquisition answers (#119).
-- **12-10 · cquarry 2.0.0** · Make `rename_entity(..., restrict_to_book_ids=...)` update only the selected books when the scope is partial.
-- **12-10 · cquarry 1.34.3** · Remove empty author directories after path repair and place or remove queued covers in the repaired directory.
-- **12-10 · cquarry 1.34.2** · Validate trash entry IDs and format codes before resolving paths.
-- **12-10 · cquarry 1.34.1** · Keep book files in place if a standalone removal fails to commit (#42).
+- **12-10 · cquarry 2.0.0** · Restrict entity renames to selected books
+- **12-10 · cquarry 1.34.3** · Keep book paths and format writes consistent
+- **12-10 · cquarry 1.34.2** · Harden trash restores and extra-file handling
+- **12-10 · cquarry 1.34.1** · Protect book files and backups during failed writes
 - **12-07 · Conservatory 0.10.2** · enforce the scrobble duration floor
 - **12-05 · Carrel-calibre-web 0.6.50** · The cquarry 1.32.0 CI pin
 - **12-05 · Hermitage 1.8.10** · cquarry 1.32.0 minimum for pip installs
@@ -1634,7 +1634,7 @@ commits that are not this workspace's work.
 | 2-kobo-style-sleepscreen-banner-prettified | 8 | 0 | 2 | 0 | 6 | 0 | 1 |
 | Atrium | 173 | 164 | 0 | 1 | 8 | 0 | 0 |
 | AudiobookTools | 6 | 6 | 0 | 0 | 0 | 0 | 0 |
-| CalibreQuarry | 169 | 169 | 0 | 0 | 0 | 0 | 1 |
+| CalibreQuarry | 169 | 169 | 0 | 0 | 0 | 0 | 2 |
 | Carrel | 20 | 20 | 0 | 0 | 0 | 0 | 0 |
 | Carrel-calibre-web | 25 | 24 | 0 | 1 | 0 | 0 | 26 |
 | Catagotchi | 106 | 106 | 0 | 0 | 0 | 0 | 0 |
@@ -2133,6 +2133,7 @@ disagree.
 
 #### CalibreQuarry
 
+- v4.1.3 (2026-12-10)
 - v4.1.2 (2026-12-10)
 
 #### Carrel-calibre-web
