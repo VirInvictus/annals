@@ -1655,7 +1655,7 @@ commits that are not this workspace's work.
 | bindery-windows | 1 | 0 | 0 | 0 | 1 | 0 | 0 |
 | calibrequarry-windows | 1 | 0 | 0 | 0 | 1 | 0 | 0 |
 | commonplace-windows | 1 | 0 | 0 | 0 | 1 | 0 | 0 |
-| cquarry | 62 | 62 | 0 | 0 | 0 | 0 | 0 |
+| cquarry | 62 | 62 | 0 | 0 | 0 | 0 | 4 |
 | cquarry-plugins | 19 | 0 | 18 | 0 | 1 | 0 | 0 |
 | crash-course | 19 | 19 | 0 | 0 | 0 | 0 | 0 |
 | dead-reckoning-bookend-preset | 0 | 0 | 0 | 0 | 0 | 0 | - |
@@ -2157,6 +2157,13 @@ disagree.
 #### Conservatory
 
 - v0.10.2 (2026-12-07)
+
+#### cquarry
+
+- v2.0.0 (2026-12-10)
+- v1.34.3 (2026-12-10)
+- v1.34.2 (2026-12-10)
+- v1.34.1 (2026-12-10)
 
 #### dragon-agents
 
