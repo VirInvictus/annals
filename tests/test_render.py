@@ -354,3 +354,62 @@ def test_render_feed_separates_component_ids_on_same_date_and_version() -> None:
     feed = render_feed(record, feed_target(limit=10))
     assert "<id>tag:example.com,2026:2026-12-05/multi/0.3.0</id>" in feed
     assert "<id>tag:example.com,2026:2026-12-05/multi/codex/0.3.0</id>" in feed
+
+
+def test_site_release_impressions_uses_anchored_records_without_touching_archive() -> (
+    None
+):
+    current = "2026-12-10"
+    records = [
+        RepoRecord(
+            "CalibreQuarry",
+            [
+                entry("CalibreQuarry", "4.1.4", current, headline="Fix & recover"),
+                entry("CalibreQuarry", "4.1.3", current, headline="Second", index=1),
+                entry("CalibreQuarry", "4.1.2", "2026-11-27", source="tag", index=2),
+                entry("CalibreQuarry", "4.0.0", "2026-11-26", index=3),
+                entry(
+                    "CalibreQuarry",
+                    "0.1.0",
+                    current,
+                    source="neighbor",
+                    approx=True,
+                    index=4,
+                ),
+            ],
+        ),
+        *[
+            RepoRecord(f"project-{i}", [entry(f"project-{i}", "1.0", current)])
+            for i in range(5)
+        ],
+    ]
+    record = Record(records, latest=current)
+    site = render_site(record, "---\nlayout: default\n---")
+    chart = site.split('<section class="annals-impressions"', 1)[1].split("\n", 1)[0]
+    assert "Nov 27–Dec 10, 2026 · 8 dated records · 6 repos" in chart
+    assert chart.count('type="radio"') == 14
+    assert 'id="imp-day-13" aria-label="Dec 10: 7 records" checked' in chart
+    assert "Other repos" in chart
+    assert "CalibreQuarry 4.1.2" in chart
+    assert "CalibreQuarry 4.0.0" not in chart
+    assert "CalibreQuarry 0.1.0" not in chart
+    assert "Fix &amp; recover" in chart
+    assert site.index("Release impressions") < site.index("## The shape of the work")
+    md = render(record)
+    assert "Release impressions" not in md
+    assert (
+        site[site.index("## The shape of the work") :].removesuffix("{% endraw %}\n")
+        == md[md.index("## The shape of the work") :]
+    )
+    assert site == render_site(record, "---\nlayout: default\n---")
+
+
+def test_site_impressions_skips_empty_window_and_selects_latest_active_date() -> None:
+    old = RepoRecord("old", [entry("old", "1.0", "2025-12-12")])
+    unseen = Record([old], latest="2026-01-05")
+    assert "Release impressions" not in render_site(unseen, "---\n---")
+    active = RepoRecord("active", [entry("active", "1.0", "2026-01-03")])
+    site = render_site(Record([old, active], latest="2026-01-05"), "---\n---")
+    assert "Dec 23, 2025–Jan 5, 2026" in site
+    assert 'id="imp-day-11" aria-label="Jan 3: 1 record" checked' in site
+    assert 'id="imp-day-13" aria-label="Jan 5: 0 records">' in site

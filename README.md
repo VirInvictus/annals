@@ -101,7 +101,9 @@ The three artifacts are optional; configure the sections you want and drop
 the rest:
 
 - `[site]`: the same record as a publishable page (front matter plus a
-  `{% raw %}` wrapper, so no headline can break a Jekyll build).
+  `{% raw %}` wrapper, so no headline can break a Jekyll build). The site copy also
+  shows Release impressions: a two-week view of exactly dated entries, with
+  selectable days, generated from the same records as the archive.
 - `[ledger]`: a single totals paragraph, written for an include (the link
   target can be a template snippet; it is copied verbatim).
 - `[feed]`: an Atom 1.0 document whose `updated` anchors to the newest

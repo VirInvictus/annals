@@ -12,6 +12,7 @@ from xml.sax.saxutils import escape as _xml_escape
 from .adoption import WINDOWS, AdoptionData
 from .config import FeedTarget, LedgerTarget
 from .gitstats import RepoStats
+from .impressions import render_impressions
 from .parse import Entry, unlogged_tags
 
 _MONTH_NAMES = [
@@ -91,21 +92,32 @@ class Record:
 
 
 def render(record: Record) -> str:
+    return _render_record(record)
+
+
+def _render_record(record: Record, *, impressions: str = "") -> str:
     parts = [
         _masthead(record),
+        [impressions.rstrip(), ""] if impressions else [],
         _dashboard(record),
         _languages(record),
         _adoption(record),
         _timeline(record),
         _coverage(record),
     ]
-    return "\n".join("\n".join(part) for part in parts).rstrip() + "\n"
+    return "\n".join("\n".join(part) for part in parts if part).rstrip() + "\n"
 
 
 def render_site(record: Record, front_matter: str) -> str:
     """The published variant: Jekyll front matter, then the record inside a
     Liquid raw block, so no future headline can break the site build."""
-    return f"{front_matter}\n\n{{% raw %}}\n{render(record)}{{% endraw %}}\n"
+    entries = _timeline_order(
+        [e for repo in record.repos for e in _anchored(repo.entries)]
+    )
+    content = _render_record(
+        record, impressions=render_impressions(entries, record.latest)
+    )
+    return f"{front_matter}\n\n{{% raw %}}\n{content}{{% endraw %}}\n"
 
 
 def render_feed(record: Record, feed: FeedTarget) -> str:
