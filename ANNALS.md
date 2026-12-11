@@ -1634,7 +1634,7 @@ commits that are not this workspace's work.
 | 2-kobo-style-sleepscreen-banner-prettified | 8 | 0 | 2 | 0 | 6 | 0 | 1 |
 | Atrium | 173 | 164 | 0 | 1 | 8 | 0 | 0 |
 | AudiobookTools | 6 | 6 | 0 | 0 | 0 | 0 | 0 |
-| CalibreQuarry | 169 | 169 | 0 | 0 | 0 | 0 | 2 |
+| CalibreQuarry | 169 | 169 | 0 | 0 | 0 | 0 | 3 |
 | Carrel | 20 | 20 | 0 | 0 | 0 | 0 | 0 |
 | Carrel-calibre-web | 25 | 24 | 0 | 1 | 0 | 0 | 26 |
 | Catagotchi | 106 | 106 | 0 | 0 | 0 | 0 | 0 |
@@ -2133,6 +2133,7 @@ disagree.
 
 #### CalibreQuarry
 
+- v4.1.4 (2026-12-10)
 - v4.1.3 (2026-12-10)
 - v4.1.2 (2026-12-10)
 
