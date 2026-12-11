@@ -8,14 +8,14 @@ remain canonical; this file is a projection, reproducible with
 
 ## The shape of the work
 
-- **51 repositories tracked · 1,839 releases recorded · 5,795 commits, authored by Brandon LaRocque**
+- **51 repositories tracked · 1,842 releases recorded · 5,799 commits, authored by Brandon LaRocque**
 - Span: 2025-08-10 to 2026-12-10
-- This month (2026-12): 98 releases across 16 repos · 267 commits
+- This month (2026-12): 101 releases across 16 repos · 271 commits
 
 | Repository | What it is | Releases | Latest | Last release | Commits | Active since |
 |---|---|---:|---|---|---:|---|
 | [Atrium](https://github.com/VirInvictus/Atrium) | Native Linux task manager: Org-mode internals, Things 3 / OmniFocus surface, local-first SQLite. | 173 | 0.77.0 | 2026-11-17 | 367 | 2026-05-05 |
-| [CalibreQuarry](https://github.com/VirInvictus/CalibreQuarry) | CLI toolkit over Calibre's metadata.db: catalogs, stats, audits, parity search, and a pre-import curation screen. | 169 | 4.1.1 | 2026-12-10 | 479 | 2026-03-27 |
+| [CalibreQuarry](https://github.com/VirInvictus/CalibreQuarry) | CLI toolkit over Calibre's metadata.db: catalogs, stats, audits, parity search, and a pre-import curation screen. | 172 | 4.1.4 | 2026-12-10 | 483 | 2026-03-27 |
 | [Conservatory](https://github.com/VirInvictus/Conservatory) | Calibre for audio: a native library manager that owns and moves music, podcasts, and audiobooks on disk, with a libmpv player. | 164 | 0.10.2 | 2026-12-07 | 307 | 2026-05-27 |
 | [Viaduct](https://github.com/VirInvictus/Viaduct) | Linux port of NetNewsWire: local-first RSS reader, single-writer SQLite, FTS5 search, Inoreader sync. | 132 | 4.4.4 | 2026-11-23 | 266 | 2026-04-19 |
 | [bindery-cli](https://github.com/VirInvictus/bindery-cli) | CLI that repairs broken EPUBs with deterministic, epubcheck-gated fixes, atomically and in place inside a Calibre library. | 128 | 1.9.0 | 2026-12-04 | 380 | 2026-06-09 |
@@ -83,11 +83,11 @@ remain canonical; this file is a projection, reproducible with
 | 2026-09 | ▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇ 349 | ▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇ 1,712 |
 | 2026-10 | ▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇ 194 | ▇▇▇▇▇▇▇▇▇▇▇▇▇▇ 826 |
 | 2026-11 | ▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇ 192 | ▇▇▇▇▇▇▇▇▇ 575 |
-| 2026-12 | ▇▇▇▇▇▇▇▇ 98 | ▇▇▇▇ 267 |
+| 2026-12 | ▇▇▇▇▇▇▇▇ 101 | ▇▇▇▇ 271 |
 
 ## The languages
 
-538,507 lines of code · 27 languages · 50 repos
+539,033 lines of code · 27 languages · 50 repos
 
 Code lines measured by `tokei` over each tracked repo's tree: reference clones and fork checkouts (the `[languages]` exclude) never count, and neither do lockfiles or data formats. A snapshot of the trees as they stand, not a measure of authorship pace.
 
@@ -98,11 +98,11 @@ Code lines measured by `tokei` over each tracked repo's tree: reference clones a
 
 | Language | Share | Code lines | Repos |
 |---|---|---:|---:|
-| Python | ▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇ 41.5% | 223,602 | 25 |
-| Rust | ▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇ 35.1% | 188,923 | 13 |
+| Python | ▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇ 41.6% | 224,128 | 25 |
+| Rust | ▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇ 35.0% | 188,923 | 13 |
 | GDScript | ▇▇▇▇▇ 9.2% | 49,568 | 6 |
 | Lua | ▇▇▇ 5.2% | 28,208 | 6 |
-| C | ▇▇▇ 5.1% | 27,205 | 2 |
+| C | ▇▇▇ 5.0% | 27,205 | 2 |
 | CSS | ▇ 1.1% | 6,122 | 6 |
 | Autoconf | ▇ 0.6% | 3,361 | 4 |
 | Emacs Lisp | ▇ 0.4% | 2,320 | 2 |
@@ -129,7 +129,10 @@ Package downloads from PyPI and crates.io, without mirrors, as of 2026-12-09. Th
 
 #### December 2026
 
-- **12-10 · CalibreQuarry 4.1.1** · Refuse protected custom-column labels consistently across schema edits, single-book edits, set edits, and acquisition answers (#119).
+- **12-10 · CalibreQuarry 4.1.4** · Fix CLI routing and database recovery
+- **12-10 · CalibreQuarry 4.1.3** · Protect acquisition repairs and provenance stamping
+- **12-10 · CalibreQuarry 4.1.2** · Harden plugin planning and source handling
+- **12-10 · CalibreQuarry 4.1.1** · Enforce write and plugin guards
 - **12-10 · cquarry 2.0.0** · Restrict entity renames to selected books
 - **12-10 · cquarry 1.34.3** · Keep book paths and format writes consistent
 - **12-10 · cquarry 1.34.2** · Harden trash restores and extra-file handling
@@ -1634,7 +1637,7 @@ commits that are not this workspace's work.
 | 2-kobo-style-sleepscreen-banner-prettified | 8 | 0 | 2 | 0 | 6 | 0 | 1 |
 | Atrium | 173 | 164 | 0 | 1 | 8 | 0 | 0 |
 | AudiobookTools | 6 | 6 | 0 | 0 | 0 | 0 | 0 |
-| CalibreQuarry | 169 | 169 | 0 | 0 | 0 | 0 | 3 |
+| CalibreQuarry | 172 | 172 | 0 | 0 | 0 | 0 | 0 |
 | Carrel | 20 | 20 | 0 | 0 | 0 | 0 | 0 |
 | Carrel-calibre-web | 25 | 24 | 0 | 1 | 0 | 0 | 26 |
 | Catagotchi | 106 | 106 | 0 | 0 | 0 | 0 | 0 |
@@ -2130,12 +2133,6 @@ disagree.
 #### 2-kobo-style-sleepscreen-banner-prettified
 
 - v2.0.2-vir.1 (2026-07-11)
-
-#### CalibreQuarry
-
-- v4.1.4 (2026-12-10)
-- v4.1.3 (2026-12-10)
-- v4.1.2 (2026-12-10)
 
 #### Carrel-calibre-web
 
