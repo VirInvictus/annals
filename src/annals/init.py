@@ -8,11 +8,13 @@ import tomllib
 from collections.abc import Callable
 from pathlib import Path
 
+from .config import DEFAULT_SITE_FRONT_MATTER
+
 Prompt = Callable[[str], str]
 
 # Written through _toml_line, so the \n sequences below stay escape
 # sequences in the file and TOML turns them into real newlines.
-_FRONT_MATTER_SAMPLE = "---\\nlayout: default\\ntitle: Patchnotes\\n---"
+_FRONT_MATTER_SAMPLE = DEFAULT_SITE_FRONT_MATTER.replace("\n", "\\n")
 
 
 def _toml_str(value: str) -> str:

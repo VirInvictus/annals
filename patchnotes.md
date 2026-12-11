@@ -1,5 +1,11 @@
 # Patchnotes
 
+## v0.9.0 (2026-12-11) — Descriptive site metadata and release impressions
+
+- A path-only `[site]` target and new `annals init` configurations now give the generated page a title and search description. Explicit front matter still passes through unchanged.
+- For an existing site, put its own title and description in `[site].front_matter`. Annals keeps them on every publish without editing the site's generated Markdown by hand.
+- The published page also includes Release Impressions, a 14-day view of dated releases by repository. Select a day to see its entries; the full archive remains below it. The view uses the same release records as the archive and does not change the Atom or ledger format.
+
 ## v0.8.0 (2026-12-05)
 
 Multi-log repositories and publish-commit exclusion: repositories with

@@ -236,9 +236,18 @@ output and `--check` compares the whole file with no stamp exceptions.
 ### Site copy
 
 When `[site]` is configured, the same record is also written to the target
-path, wrapped in the configured front matter and a Liquid `{% raw %}`
-block, so no future headline can break the site build. The site copy is a
-pure projection: identical body, different wrapper.
+path, wrapped in Jekyll front matter and a Liquid `{% raw %}` block, so no
+future headline can break the site build. Without an explicit
+`[site].front_matter`, the wrapper supplies the default layout, The Annals
+as the title, and a generic description of the release record. An
+explicit value is copied intact, including an empty string; no YAML
+fields are merged. To give an existing site its own metadata, change the
+config, not the generated file.
+
+The site copy adds Release Impressions ahead of the archive: its 14 days
+end on the newest dated activity, and its entries use the same resolved
+release records as the archive. It does not change the canonical Markdown
+record, ledger or Atom formats.
 
 ### The ledger line
 

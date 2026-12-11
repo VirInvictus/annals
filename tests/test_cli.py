@@ -496,3 +496,33 @@ def test_cli_subdirectory_release_logs_and_shared_versions(
     # and a/ v1.0.0 keeps its own neighbor anchor (2026-01-10), not b's.
     assert "| twin-logs |  | 3 | 1.0.0 | 2026-02-20 | 1 | 2026-02-20 |" in out
     assert "| twin-logs | 3 | 2 | 0 | 1 | 0 | 0 | 0 |" in out
+
+
+def test_site_default_front_matter_reaches_generated_page(tmp_path: Path) -> None:
+    ws = make_workspace(tmp_path)
+    cfg = make_config(ws, tmp_path / "record.md")
+    cfg.write_text(
+        "".join(
+            line
+            for line in cfg.read_text().splitlines(keepends=True)
+            if not line.startswith("front_matter =")
+        )
+    )
+    assert main(["--config", str(cfg)]) == 0
+    site_text = (tmp_path / "site" / "patchnotes.md").read_text()
+    front_matter, body = site_text.removeprefix("---\n").split("\n---\n", 1)
+    assert "layout: default" in front_matter
+    assert "title: The Annals" in front_matter
+    assert "description: Release notes" in front_matter
+    assert body.lstrip().startswith("{% raw %}")
+
+
+def test_site_explicit_empty_front_matter_is_preserved(tmp_path: Path) -> None:
+    cfg = tmp_path / "annals.toml"
+    cfg.write_text(
+        f'[workspace]\nroot = "{tmp_path}"\n'
+        '[site]\npath = "site/patchnotes.md"\nfront_matter = ""\n'
+    )
+    site = load_config(cfg).site
+    assert site is not None
+    assert site.front_matter == ""

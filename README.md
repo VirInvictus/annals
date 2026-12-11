@@ -77,7 +77,7 @@ at `annals init`, never a silent default.
 | `[adoption]` | `cache` | Stats cache path (default `adoption.json`; written by `scripts/fetch-adoption`) |
 | `[descriptions]` | per repo | One-line dashboard descriptions |
 | `[links]` | per repo | Public repos only: the dashboard links these names |
-| `[site]` | `path`, `front_matter` | Page copy: the record wrapped in your front matter and a Liquid raw block |
+| `[site]` | `path`, `front_matter` | Page copy: a Liquid raw block with default Jekyll metadata; optional front matter replaces the default |
 | `[ledger]` | `path`, `link_url` | One stat paragraph include; `link_url` is the "the patchnotes" link target |
 | `[feed]` | `path`, `site_url`, `limit` | Atom feed: newest `limit` entries; links derive from `site_url` |
 | `[feed]` | `title`, `subtitle`, `page_url`, `id` | Optional overrides; defaults derive from `site_url` and the newest activity year |
@@ -109,6 +109,27 @@ the rest:
 - `[feed]`: an Atom 1.0 document whose `updated` anchors to the newest
   activity date, so a quiet workspace regenerates byte-identical XML. Pin
   `id` once published: feed readers treat a changed id as a new feed.
+
+For Jekyll, a path-only `[site]` uses the default layout, title (The Annals),
+and a description of the release record. To set the page's canonical route in
+Jekyll or give it a more specific search description, supply the whole front
+matter block. Existing overrides are preserved verbatim, including an explicit
+empty string; Annals does not merge YAML fields or rewrite other pages.
+
+```toml
+[site]
+path = "site/patchnotes.md"
+front_matter = """---
+layout: default
+title: The Annals
+description: Release notes and development history for my open-source projects.
+permalink: /patchnotes/
+---"""
+```
+
+Change the configuration, not the generated page, so the metadata survives
+the next publish. Preview with a config whose artifact paths point to a
+temporary directory before updating a live site.
 
 ## The adoption section
 

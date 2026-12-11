@@ -8,6 +8,14 @@ import tomllib
 from dataclasses import dataclass, field
 from pathlib import Path
 
+DEFAULT_SITE_FRONT_MATTER = (
+    "---\n"
+    "layout: default\n"
+    "title: The Annals\n"
+    "description: Release notes and development history for the software in this workspace.\n"
+    "---"
+)
+
 
 class ConfigError(ValueError):
     """A configuration problem the user can fix: a missing file, a missing
@@ -229,7 +237,7 @@ def load_config(path: Path | None = None) -> Config:
         site=(
             SiteTarget(
                 path=Path(site_path).expanduser(),
-                front_matter=str(site.get("front_matter", "")),
+                front_matter=str(site.get("front_matter", DEFAULT_SITE_FRONT_MATTER)),
             )
             if site_path
             else None

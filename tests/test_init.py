@@ -83,7 +83,11 @@ def test_init_site_artifacts(tmp_path: Path) -> None:
     assert config.site.path == Path("site/patchnotes.md")
     # The default sample is a single line with \n sequences, which TOML
     # turns into real newlines.
-    assert config.site.front_matter == ("---\nlayout: default\ntitle: Patchnotes\n---")
+    assert config.site.front_matter == (
+        "---\nlayout: default\ntitle: The Annals\n"
+        "description: Release notes and development history for the software in this workspace.\n"
+        "---"
+    )
     assert config.ledger is not None
     assert config.ledger.path == Path("site/_includes/ledger.md")
     assert config.feed is not None
