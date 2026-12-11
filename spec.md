@@ -244,10 +244,13 @@ explicit value is copied intact, including an empty string; no YAML
 fields are merged. To give an existing site its own metadata, change the
 config, not the generated file.
 
-The site copy adds Release Impressions ahead of the archive: its 14 days
-end on the newest dated activity, and its entries use the same resolved
-release records as the archive. It does not change the canonical Markdown
-record, ledger or Atom formats.
+The site copy inserts Release impressions between the masthead and the
+dashboard. Its 14-day window ends on the record's newest activity date.
+The chart uses only the timeline's exactly dated releases (inline or tag);
+approximate dates do not enter the grid. If the window contains no exactly
+dated releases, the chart is omitted. The rest of the record is unchanged,
+and the chart never appears in canonical Markdown, the ledger, or the Atom
+feed.
 
 ### The ledger line
 
