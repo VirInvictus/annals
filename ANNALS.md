@@ -8,13 +8,13 @@ remain canonical; this file is a projection, reproducible with
 
 ## The shape of the work
 
-- **51 repositories tracked · 1,882 releases recorded · 5,861 commits, authored by Brandon LaRocque**
+- **51 repositories tracked · 1,883 releases recorded · 5,862 commits, authored by Brandon LaRocque**
 - Span: 2025-08-10 to 2026-12-12
-- This month (2026-12): 141 releases across 17 repos · 333 commits
+- This month (2026-12): 142 releases across 17 repos · 334 commits
 
 | Repository | What it is | Releases | Latest | Last release | Commits | Active since |
 |---|---|---:|---|---|---:|---|
-| [CalibreQuarry](https://github.com/VirInvictus/CalibreQuarry) | CLI toolkit over Calibre's metadata.db: catalogs, stats, audits, parity search, and a pre-import curation screen. | 182 | 4.2.5 | 2026-12-12 | 496 | 2026-03-27 |
+| [CalibreQuarry](https://github.com/VirInvictus/CalibreQuarry) | CLI toolkit over Calibre's metadata.db: catalogs, stats, audits, parity search, and a pre-import curation screen. | 183 | 4.3.0 | 2026-12-12 | 497 | 2026-03-27 |
 | [Atrium](https://github.com/VirInvictus/Atrium) | Native Linux task manager: Org-mode internals, Things 3 / OmniFocus surface, local-first SQLite. | 173 | 0.77.0 | 2026-11-17 | 367 | 2026-05-05 |
 | [Conservatory](https://github.com/VirInvictus/Conservatory) | Calibre for audio: a native library manager that owns and moves music, podcasts, and audiobooks on disk, with a libmpv player. | 170 | 0.10.8 | 2026-12-11 | 313 | 2026-05-27 |
 | [bindery-cli](https://github.com/VirInvictus/bindery-cli) | CLI that repairs broken EPUBs with deterministic, epubcheck-gated fixes, atomically and in place inside a Calibre library. | 136 | 1.9.8 | 2026-12-12 | 391 | 2026-06-09 |
@@ -83,11 +83,11 @@ remain canonical; this file is a projection, reproducible with
 | 2026-09 | ▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇ 349 | ▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇ 1,712 |
 | 2026-10 | ▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇ 194 | ▇▇▇▇▇▇▇▇▇▇▇▇▇▇ 826 |
 | 2026-11 | ▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇ 192 | ▇▇▇▇▇▇▇▇▇ 575 |
-| 2026-12 | ▇▇▇▇▇▇▇▇▇▇▇ 141 | ▇▇▇▇▇ 333 |
+| 2026-12 | ▇▇▇▇▇▇▇▇▇▇▇ 142 | ▇▇▇▇▇ 334 |
 
 ## The languages
 
-546,447 lines of code · 27 languages · 50 repos
+546,612 lines of code · 27 languages · 50 repos
 
 Code lines measured by `tokei` over each tracked repo's tree: reference clones and fork checkouts (the `[languages]` exclude) never count, and neither do lockfiles or data formats. A snapshot of the trees as they stand, not a measure of authorship pace.
 
@@ -98,7 +98,7 @@ Code lines measured by `tokei` over each tracked repo's tree: reference clones a
 
 | Language | Share | Code lines | Repos |
 |---|---|---:|---:|
-| Python | ▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇ 41.9% | 229,105 | 25 |
+| Python | ▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇ 41.9% | 229,270 | 25 |
 | Rust | ▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇ 34.9% | 190,691 | 13 |
 | GDScript | ▇▇▇▇▇ 9.1% | 49,568 | 6 |
 | Lua | ▇▇▇ 5.2% | 28,208 | 6 |
@@ -129,6 +129,7 @@ Package downloads from PyPI and crates.io, without mirrors, as of 2026-12-12. Th
 
 #### December 2026
 
+- **12-12 · CalibreQuarry 4.3.0** · Allow repeatable set edits and expose plugin arguments
 - **12-12 · CalibreQuarry 4.2.5** · Fix interactive reports and headless command recovery
 - **12-12 · CalibreQuarry 4.2.4** · Handle plugin failures and clean up verification files
 - **12-12 · CalibreQuarry 4.2.3** · Handle EPUB package variants and intake file arguments
@@ -1677,7 +1678,7 @@ commits that are not this workspace's work.
 | 2-kobo-style-sleepscreen-banner-prettified | 8 | 0 | 2 | 0 | 6 | 0 | 1 |
 | Atrium | 173 | 164 | 0 | 1 | 8 | 0 | 0 |
 | AudiobookTools | 6 | 6 | 0 | 0 | 0 | 0 | 0 |
-| CalibreQuarry | 182 | 182 | 0 | 0 | 0 | 0 | 1 |
+| CalibreQuarry | 183 | 183 | 0 | 0 | 0 | 0 | 0 |
 | Carrel | 20 | 20 | 0 | 0 | 0 | 0 | 0 |
 | Carrel-calibre-web | 25 | 24 | 0 | 1 | 0 | 0 | 26 |
 | Catagotchi | 106 | 106 | 0 | 0 | 0 | 0 | 0 |
@@ -2173,10 +2174,6 @@ disagree.
 #### 2-kobo-style-sleepscreen-banner-prettified
 
 - v2.0.2-vir.1 (2026-07-11)
-
-#### CalibreQuarry
-
-- v4.3.0 (2026-12-12)
 
 #### Carrel-calibre-web
 
