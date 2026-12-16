@@ -8,13 +8,13 @@ remain canonical; this file is a projection, reproducible with
 
 ## The shape of the work
 
-- **51 repositories tracked · 1,934 releases recorded · 5,916 commits, authored by Brandon LaRocque**
+- **51 repositories tracked · 1,942 releases recorded · 5,924 commits, authored by Brandon LaRocque**
 - Span: 2025-08-10 to 2026-12-16
-- This month (2026-12): 193 releases across 17 repos · 388 commits
+- This month (2026-12): 201 releases across 17 repos · 396 commits
 
 | Repository | What it is | Releases | Latest | Last release | Commits | Active since |
 |---|---|---:|---|---|---:|---|
-| [CalibreQuarry](https://github.com/VirInvictus/CalibreQuarry) | CLI toolkit over Calibre's metadata.db: catalogs, stats, audits, parity search, and a pre-import curation screen. | 186 | 4.4.2 | 2026-12-15 | 500 | 2026-03-27 |
+| [CalibreQuarry](https://github.com/VirInvictus/CalibreQuarry) | CLI toolkit over Calibre's metadata.db: catalogs, stats, audits, parity search, and a pre-import curation screen. | 193 | 4.4.9 | 2026-12-16 | 507 | 2026-03-27 |
 | [Atrium](https://github.com/VirInvictus/Atrium) | Native Linux task manager: Org-mode internals, Things 3 / OmniFocus surface, local-first SQLite. | 173 | 0.77.0 | 2026-11-17 | 367 | 2026-05-05 |
 | [Conservatory](https://github.com/VirInvictus/Conservatory) | Calibre for audio: a native library manager that owns and moves music, podcasts, and audiobooks on disk, with a libmpv player. | 170 | 0.10.8 | 2026-12-11 | 313 | 2026-05-27 |
 | [bindery-cli](https://github.com/VirInvictus/bindery-cli) | CLI that repairs broken EPUBs with deterministic, epubcheck-gated fixes, atomically and in place inside a Calibre library. | 155 | 1.20.0 | 2026-12-15 | 410 | 2026-06-09 |
@@ -23,7 +23,7 @@ remain canonical; this file is a projection, reproducible with
 | Catagotchi | Cozy cat tamagotchi wrapped around an idle empire; everything on screen is generated in code (Godot). | 106 | 4.51.2 | 2026-11-17 | 169 | 2026-07-10 |
 | Hearth | Two-player LAN digital build of A Feast for Odin on the same engine shape (private: the faithful dataset is git-ignored). | 103 | 0.13.70 | 2026-11-17 | 132 | 2026-06-14 |
 | [Framework](https://github.com/VirInvictus/Framework) | Native GTK4 document viewer for PDF, DjVu, comics, and EPUB-class ebooks, on twin render pipelines. | 100 | 1.0.5 | 2026-12-12 | 179 | 2026-04-06 |
-| [cquarry](https://github.com/VirInvictus/cquarry) | Canonical read-only Calibre database layer with a faithful port of Calibre's search grammar; the opt-in write module is the one sanctioned mutation path. | 86 | 2.9.0 | 2026-12-16 | 382 | 2026-08-23 |
+| [cquarry](https://github.com/VirInvictus/cquarry) | Canonical read-only Calibre database layer with a faithful port of Calibre's search grammar; the opt-in write module is the one sanctioned mutation path. | 87 | 2.9.1 | 2026-12-16 | 383 | 2026-08-23 |
 | [opends](https://github.com/VirInvictus/opends) | Open toolkit and bugfix patches for SSI's Dark Sun CRPGs: save inspectors, format extractors, disassemblers, darkfixes. | 51 | - | 2026-12-02 | 499 | 2026-05-03 |
 | [Hermitage](https://github.com/VirInvictus/Hermitage) | Visually immersive GTK4 gallery browser for Calibre libraries, reading metadata.db read-only; ships a Flatpak. | 47 | 1.8.10 | 2026-12-05 | 128 | 2026-04-10 |
 | [deadbeef-cui](https://github.com/VirInvictus/deadbeef-cui) | Faceted library-browser plugin for DeaDBeeF in the Columns UI style, on medialib and scriptable presets. | 43 | 2.2.1 | 2026-10-22 | 201 | 2026-04-09 |
@@ -83,23 +83,23 @@ remain canonical; this file is a projection, reproducible with
 | 2026-09 | ▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇ 349 | ▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇ 1,712 |
 | 2026-10 | ▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇ 194 | ▇▇▇▇▇▇▇▇▇▇▇▇▇▇ 826 |
 | 2026-11 | ▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇ 192 | ▇▇▇▇▇▇▇▇▇ 575 |
-| 2026-12 | ▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇ 193 | ▇▇▇▇▇▇ 388 |
+| 2026-12 | ▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇ 201 | ▇▇▇▇▇▇ 396 |
 
 ## The languages
 
-561,008 lines of code · 27 languages · 50 repos
+562,978 lines of code · 27 languages · 50 repos
 
 Code lines measured by `tokei` over each tracked repo's tree: reference clones and fork checkouts (the `[languages]` exclude) never count, and neither do lockfiles or data formats. A snapshot of the trees as they stand, not a measure of authorship pace.
 
 ```
 █████████████████▓▓▓▓▓▓▓▓▓▓▓▓▓▓▒▒▒▒░░···
-█ Python 43%  ▓ Rust 34%  ▒ GDScript 9%  ░ Lua 5%  · other 9%
+█ Python 44%  ▓ Rust 34%  ▒ GDScript 9%  ░ Lua 5%  · other 9%
 ```
 
 | Language | Share | Code lines | Repos |
 |---|---|---:|---:|
-| Python | ▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇ 43.4% | 243,666 | 25 |
-| Rust | ▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇ 34.0% | 190,691 | 13 |
+| Python | ▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇ 43.6% | 245,636 | 25 |
+| Rust | ▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇ 33.9% | 190,691 | 13 |
 | GDScript | ▇▇▇▇ 8.8% | 49,568 | 6 |
 | Lua | ▇▇▇ 5.0% | 28,208 | 6 |
 | C | ▇▇ 4.9% | 27,456 | 2 |
@@ -129,6 +129,14 @@ Package downloads from PyPI and crates.io, without mirrors, as of 2026-12-15. Th
 
 #### December 2026
 
+- **12-16 · CalibreQuarry 4.4.9** · Keep intake checks and metadata writes reliable
+- **12-16 · CalibreQuarry 4.4.8** · Scope acquisition scans and resume committed imports
+- **12-16 · CalibreQuarry 4.4.7** · Keep plugin manifests and write checks reliable
+- **12-16 · CalibreQuarry 4.4.6** · Guard empty reports and terminal command errors
+- **12-16 · CalibreQuarry 4.4.5** · Keep plugin verification and updates consistent
+- **12-16 · CalibreQuarry 4.4.4** · Preserve EPUB metadata during normalization
+- **12-16 · CalibreQuarry 4.4.3** · Guard Calibre command arguments and library destinations
+- **12-16 · cquarry 2.9.1** · Keep annotation reads and disk checks compatible with scoped catalogues
 - **12-16 · cquarry 2.9.0** · Preview batch writes with structured change plans
 - **12-16 · cquarry 2.8.0** · Add native library creation, recovery, and diagnostics
 - **12-16 · cquarry 2.7.0** · Add OPF round-trips, metadata backup, and safe export
@@ -1729,7 +1737,7 @@ commits that are not this workspace's work.
 | 2-kobo-style-sleepscreen-banner-prettified | 8 | 0 | 2 | 0 | 6 | 0 | 1 |
 | Atrium | 173 | 164 | 0 | 1 | 8 | 0 | 0 |
 | AudiobookTools | 6 | 6 | 0 | 0 | 0 | 0 | 0 |
-| CalibreQuarry | 186 | 186 | 0 | 0 | 0 | 0 | 0 |
+| CalibreQuarry | 193 | 193 | 0 | 0 | 0 | 0 | 0 |
 | Carrel | 20 | 20 | 0 | 0 | 0 | 0 | 0 |
 | Carrel-calibre-web | 25 | 24 | 0 | 1 | 0 | 0 | 26 |
 | Catagotchi | 106 | 106 | 0 | 0 | 0 | 0 | 0 |
@@ -1756,7 +1764,7 @@ commits that are not this workspace's work.
 | bindery-windows | 1 | 0 | 0 | 0 | 1 | 0 | 0 |
 | calibrequarry-windows | 1 | 0 | 0 | 0 | 1 | 0 | 0 |
 | commonplace-windows | 1 | 0 | 0 | 0 | 1 | 0 | 0 |
-| cquarry | 86 | 86 | 0 | 0 | 0 | 0 | 0 |
+| cquarry | 87 | 87 | 0 | 0 | 0 | 0 | 0 |
 | cquarry-plugins | 35 | 16 | 18 | 0 | 1 | 0 | 0 |
 | crash-course | 19 | 19 | 0 | 0 | 0 | 0 | 0 |
 | dead-reckoning-bookend-preset | 0 | 0 | 0 | 0 | 0 | 0 | - |
