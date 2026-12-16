@@ -8,9 +8,9 @@ remain canonical; this file is a projection, reproducible with
 
 ## The shape of the work
 
-- **51 repositories tracked · 1,928 releases recorded · 5,910 commits, authored by Brandon LaRocque**
-- Span: 2025-08-10 to 2026-12-15
-- This month (2026-12): 187 releases across 17 repos · 382 commits
+- **51 repositories tracked · 1,934 releases recorded · 5,916 commits, authored by Brandon LaRocque**
+- Span: 2025-08-10 to 2026-12-16
+- This month (2026-12): 193 releases across 17 repos · 388 commits
 
 | Repository | What it is | Releases | Latest | Last release | Commits | Active since |
 |---|---|---:|---|---|---:|---|
@@ -23,7 +23,7 @@ remain canonical; this file is a projection, reproducible with
 | Catagotchi | Cozy cat tamagotchi wrapped around an idle empire; everything on screen is generated in code (Godot). | 106 | 4.51.2 | 2026-11-17 | 169 | 2026-07-10 |
 | Hearth | Two-player LAN digital build of A Feast for Odin on the same engine shape (private: the faithful dataset is git-ignored). | 103 | 0.13.70 | 2026-11-17 | 132 | 2026-06-14 |
 | [Framework](https://github.com/VirInvictus/Framework) | Native GTK4 document viewer for PDF, DjVu, comics, and EPUB-class ebooks, on twin render pipelines. | 100 | 1.0.5 | 2026-12-12 | 179 | 2026-04-06 |
-| [cquarry](https://github.com/VirInvictus/cquarry) | Canonical read-only Calibre database layer with a faithful port of Calibre's search grammar; the opt-in write module is the one sanctioned mutation path. | 80 | 2.3.0 | 2026-12-15 | 376 | 2026-08-23 |
+| [cquarry](https://github.com/VirInvictus/cquarry) | Canonical read-only Calibre database layer with a faithful port of Calibre's search grammar; the opt-in write module is the one sanctioned mutation path. | 86 | 2.9.0 | 2026-12-16 | 382 | 2026-08-23 |
 | [opends](https://github.com/VirInvictus/opends) | Open toolkit and bugfix patches for SSI's Dark Sun CRPGs: save inspectors, format extractors, disassemblers, darkfixes. | 51 | - | 2026-12-02 | 499 | 2026-05-03 |
 | [Hermitage](https://github.com/VirInvictus/Hermitage) | Visually immersive GTK4 gallery browser for Calibre libraries, reading metadata.db read-only; ships a Flatpak. | 47 | 1.8.10 | 2026-12-05 | 128 | 2026-04-10 |
 | [deadbeef-cui](https://github.com/VirInvictus/deadbeef-cui) | Faceted library-browser plugin for DeaDBeeF in the Columns UI style, on medialib and scriptable presets. | 43 | 2.2.1 | 2026-10-22 | 201 | 2026-04-09 |
@@ -83,11 +83,11 @@ remain canonical; this file is a projection, reproducible with
 | 2026-09 | ▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇ 349 | ▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇ 1,712 |
 | 2026-10 | ▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇ 194 | ▇▇▇▇▇▇▇▇▇▇▇▇▇▇ 826 |
 | 2026-11 | ▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇ 192 | ▇▇▇▇▇▇▇▇▇ 575 |
-| 2026-12 | ▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇ 187 | ▇▇▇▇▇▇ 382 |
+| 2026-12 | ▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇ 193 | ▇▇▇▇▇▇ 388 |
 
 ## The languages
 
-557,354 lines of code · 27 languages · 50 repos
+561,008 lines of code · 27 languages · 50 repos
 
 Code lines measured by `tokei` over each tracked repo's tree: reference clones and fork checkouts (the `[languages]` exclude) never count, and neither do lockfiles or data formats. A snapshot of the trees as they stand, not a measure of authorship pace.
 
@@ -98,11 +98,11 @@ Code lines measured by `tokei` over each tracked repo's tree: reference clones a
 
 | Language | Share | Code lines | Repos |
 |---|---|---:|---:|
-| Python | ▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇ 43.1% | 240,012 | 25 |
-| Rust | ▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇ 34.2% | 190,691 | 13 |
-| GDScript | ▇▇▇▇▇ 8.9% | 49,568 | 6 |
-| Lua | ▇▇▇ 5.1% | 28,208 | 6 |
-| C | ▇▇▇ 4.9% | 27,456 | 2 |
+| Python | ▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇ 43.4% | 243,666 | 25 |
+| Rust | ▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇ 34.0% | 190,691 | 13 |
+| GDScript | ▇▇▇▇ 8.8% | 49,568 | 6 |
+| Lua | ▇▇▇ 5.0% | 28,208 | 6 |
+| C | ▇▇ 4.9% | 27,456 | 2 |
 | CSS | ▇ 1.1% | 6,122 | 6 |
 | Autoconf | ▇ 0.6% | 3,371 | 4 |
 | Emacs Lisp | ▇ 0.4% | 2,320 | 2 |
@@ -129,6 +129,12 @@ Package downloads from PyPI and crates.io, without mirrors, as of 2026-12-15. Th
 
 #### December 2026
 
+- **12-16 · cquarry 2.9.0** · Preview batch writes with structured change plans
+- **12-16 · cquarry 2.8.0** · Add native library creation, recovery, and diagnostics
+- **12-16 · cquarry 2.7.0** · Add OPF round-trips, metadata backup, and safe export
+- **12-16 · cquarry 2.6.0** · Add annotation collection import, search, and export
+- **12-16 · cquarry 2.5.0** · Extend scoped item edits to custom columns
+- **12-16 · cquarry 2.4.0** · Add atomic format imports and expand book creation
 - **12-15 · CalibreQuarry 4.4.2** · Report empty plugin updates and keep PDF page counts
 - **12-15 · bindery-cli 1.20.0** · Retry rejected single-book repairs with fewer flags
 - **12-15 · bindery-cli 1.19.1** · Share validator discovery and census code
@@ -1750,7 +1756,7 @@ commits that are not this workspace's work.
 | bindery-windows | 1 | 0 | 0 | 0 | 1 | 0 | 0 |
 | calibrequarry-windows | 1 | 0 | 0 | 0 | 1 | 0 | 0 |
 | commonplace-windows | 1 | 0 | 0 | 0 | 1 | 0 | 0 |
-| cquarry | 80 | 80 | 0 | 0 | 0 | 0 | 0 |
+| cquarry | 86 | 86 | 0 | 0 | 0 | 0 | 0 |
 | cquarry-plugins | 35 | 16 | 18 | 0 | 1 | 0 | 0 |
 | crash-course | 19 | 19 | 0 | 0 | 0 | 0 | 0 |
 | dead-reckoning-bookend-preset | 0 | 0 | 0 | 0 | 0 | 0 | - |
