@@ -8,13 +8,13 @@ remain canonical; this file is a projection, reproducible with
 
 ## The shape of the work
 
-- **51 repositories tracked · 1,942 releases recorded · 5,924 commits, authored by Brandon LaRocque**
-- Span: 2025-08-10 to 2026-12-16
-- This month (2026-12): 201 releases across 17 repos · 396 commits
+- **51 repositories tracked · 1,949 releases recorded · 5,931 commits, authored by Brandon LaRocque**
+- Span: 2025-08-10 to 2026-12-17
+- This month (2026-12): 208 releases across 17 repos · 403 commits
 
 | Repository | What it is | Releases | Latest | Last release | Commits | Active since |
 |---|---|---:|---|---|---:|---|
-| [CalibreQuarry](https://github.com/VirInvictus/CalibreQuarry) | CLI toolkit over Calibre's metadata.db: catalogs, stats, audits, parity search, and a pre-import curation screen. | 193 | 4.4.9 | 2026-12-16 | 507 | 2026-03-27 |
+| [CalibreQuarry](https://github.com/VirInvictus/CalibreQuarry) | CLI toolkit over Calibre's metadata.db: catalogs, stats, audits, parity search, and a pre-import curation screen. | 200 | 4.9.0 | 2026-12-17 | 514 | 2026-03-27 |
 | [Atrium](https://github.com/VirInvictus/Atrium) | Native Linux task manager: Org-mode internals, Things 3 / OmniFocus surface, local-first SQLite. | 173 | 0.77.0 | 2026-11-17 | 367 | 2026-05-05 |
 | [Conservatory](https://github.com/VirInvictus/Conservatory) | Calibre for audio: a native library manager that owns and moves music, podcasts, and audiobooks on disk, with a libmpv player. | 170 | 0.10.8 | 2026-12-11 | 313 | 2026-05-27 |
 | [bindery-cli](https://github.com/VirInvictus/bindery-cli) | CLI that repairs broken EPUBs with deterministic, epubcheck-gated fixes, atomically and in place inside a Calibre library. | 155 | 1.20.0 | 2026-12-15 | 410 | 2026-06-09 |
@@ -83,23 +83,23 @@ remain canonical; this file is a projection, reproducible with
 | 2026-09 | ▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇ 349 | ▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇ 1,712 |
 | 2026-10 | ▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇ 194 | ▇▇▇▇▇▇▇▇▇▇▇▇▇▇ 826 |
 | 2026-11 | ▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇ 192 | ▇▇▇▇▇▇▇▇▇ 575 |
-| 2026-12 | ▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇ 201 | ▇▇▇▇▇▇ 396 |
+| 2026-12 | ▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇ 208 | ▇▇▇▇▇▇▇ 403 |
 
 ## The languages
 
-562,978 lines of code · 27 languages · 50 repos
+564,744 lines of code · 27 languages · 50 repos
 
 Code lines measured by `tokei` over each tracked repo's tree: reference clones and fork checkouts (the `[languages]` exclude) never count, and neither do lockfiles or data formats. A snapshot of the trees as they stand, not a measure of authorship pace.
 
 ```
-█████████████████▓▓▓▓▓▓▓▓▓▓▓▓▓▓▒▒▒▒░░···
+██████████████████▓▓▓▓▓▓▓▓▓▓▓▓▓▒▒▒▒░░···
 █ Python 44%  ▓ Rust 34%  ▒ GDScript 9%  ░ Lua 5%  · other 9%
 ```
 
 | Language | Share | Code lines | Repos |
 |---|---|---:|---:|
-| Python | ▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇ 43.6% | 245,636 | 25 |
-| Rust | ▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇ 33.9% | 190,691 | 13 |
+| Python | ▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇ 43.8% | 247,402 | 25 |
+| Rust | ▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇ 33.8% | 190,691 | 13 |
 | GDScript | ▇▇▇▇ 8.8% | 49,568 | 6 |
 | Lua | ▇▇▇ 5.0% | 28,208 | 6 |
 | C | ▇▇ 4.9% | 27,456 | 2 |
@@ -114,14 +114,14 @@ Code lines measured by `tokei` over each tracked repo's tree: reference clones a
 
 ## Adoption
 
-Package downloads from PyPI and crates.io, without mirrors, as of 2026-12-15. The cache refreshes nightly via `scripts/fetch-adoption`.
+Package downloads from PyPI and crates.io, without mirrors, as of 2026-12-16. The cache refreshes nightly via `scripts/fetch-adoption`.
 
 | Package | Registry | 7 days | 30 days | 3 months | Lifetime |
 |---|---|---:|---:|---:|---:|
-| [bindery-cli](https://pypi.org/project/bindery-cli/) | PyPI | 2,083 | 6,032 | 10,928 | 12,639 |
-| [lattice-music](https://pypi.org/project/lattice-music/) | PyPI | 546 | 1,662 | 2,844 | 3,590 |
-| [calibrequarry](https://pypi.org/project/calibrequarry/) | PyPI | 1,898 | 6,434 | 13,833 | 16,004 |
-| [cquarry](https://pypi.org/project/cquarry/) | PyPI | 1,861 | 3,698 | 6,169 | 8,416 |
+| [bindery-cli](https://pypi.org/project/bindery-cli/) | PyPI | 2,558 | 6,548 | 11,216 | 13,160 |
+| [lattice-music](https://pypi.org/project/lattice-music/) | PyPI | 541 | 1,668 | 2,818 | 3,596 |
+| [calibrequarry](https://pypi.org/project/calibrequarry/) | PyPI | 2,390 | 6,953 | 14,112 | 16,536 |
+| [cquarry](https://pypi.org/project/cquarry/) | PyPI | 2,557 | 4,437 | 6,879 | 9,181 |
 
 ## The record
 
@@ -129,6 +129,13 @@ Package downloads from PyPI and crates.io, without mirrors, as of 2026-12-15. Th
 
 #### December 2026
 
+- **12-17 · CalibreQuarry 4.9.0** · Expand library browsing and file recovery
+- **12-17 · CalibreQuarry 4.8.0** · Use native library maintenance and exports
+- **12-16 · CalibreQuarry 4.7.0** · Pick books in the terminal and page reports
+- **12-16 · CalibreQuarry 4.6.0** · Make validation and health findings actionable
+- **12-16 · CalibreQuarry 4.5.1** · Batch library reads and consolidate intake helpers
+- **12-16 · CalibreQuarry 4.5.0** · Compile searches early and add audit duplicate rules
+- **12-16 · CalibreQuarry 4.4.10** · Refresh the intake and maintenance documentation
 - **12-16 · CalibreQuarry 4.4.9** · Keep intake checks and metadata writes reliable
 - **12-16 · CalibreQuarry 4.4.8** · Scope acquisition scans and resume committed imports
 - **12-16 · CalibreQuarry 4.4.7** · Keep plugin manifests and write checks reliable
@@ -1737,7 +1744,7 @@ commits that are not this workspace's work.
 | 2-kobo-style-sleepscreen-banner-prettified | 8 | 0 | 2 | 0 | 6 | 0 | 1 |
 | Atrium | 173 | 164 | 0 | 1 | 8 | 0 | 0 |
 | AudiobookTools | 6 | 6 | 0 | 0 | 0 | 0 | 0 |
-| CalibreQuarry | 193 | 193 | 0 | 0 | 0 | 0 | 0 |
+| CalibreQuarry | 200 | 200 | 0 | 0 | 0 | 0 | 0 |
 | Carrel | 20 | 20 | 0 | 0 | 0 | 0 | 0 |
 | Carrel-calibre-web | 25 | 24 | 0 | 1 | 0 | 0 | 26 |
 | Catagotchi | 106 | 106 | 0 | 0 | 0 | 0 | 0 |
