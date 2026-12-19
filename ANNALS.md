@@ -87,7 +87,7 @@ remain canonical; this file is a projection, reproducible with
 
 ## The languages
 
-583,420 lines of code · 27 languages · 50 repos
+583,481 lines of code · 27 languages · 50 repos
 
 Code lines measured by `tokei` over each tracked repo's tree: reference clones and fork checkouts (the `[languages]` exclude) never count, and neither do lockfiles or data formats. A snapshot of the trees as they stand, not a measure of authorship pace.
 
@@ -98,8 +98,8 @@ Code lines measured by `tokei` over each tracked repo's tree: reference clones a
 
 | Language | Share | Code lines | Repos |
 |---|---|---:|---:|
-| Python | ▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇ 44.6% | 259,915 | 25 |
-| Rust | ▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇ 33.4% | 194,955 | 13 |
+| Python | ▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇ 44.6% | 259,976 | 25 |
+| Rust | ▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇ 33.4% | 194,955 | 13 |
 | GDScript | ▇▇▇▇ 8.5% | 49,568 | 6 |
 | C | ▇▇ 5.0% | 29,194 | 2 |
 | Lua | ▇▇ 4.8% | 28,208 | 6 |
