@@ -8,24 +8,24 @@ remain canonical; this file is a projection, reproducible with
 
 ## The shape of the work
 
-- **51 repositories tracked · 2,030 releases recorded · 6,052 commits, authored by Brandon LaRocque**
-- Span: 2025-08-10 to 2026-12-19
-- This month (2026-12): 289 releases across 18 repos · 524 commits
+- **51 repositories tracked · 2,040 releases recorded · 6,073 commits, authored by Brandon LaRocque**
+- Span: 2025-08-10 to 2026-12-20
+- This month (2026-12): 299 releases across 18 repos · 545 commits
 
 | Repository | What it is | Releases | Latest | Last release | Commits | Active since |
 |---|---|---:|---|---|---:|---|
 | [CalibreQuarry](https://github.com/VirInvictus/CalibreQuarry) | CLI toolkit over Calibre's metadata.db: catalogs, stats, audits, parity search, and a pre-import curation screen. | 215 | 4.22.0 | 2026-12-19 | 533 | 2026-03-27 |
 | [Atrium](https://github.com/VirInvictus/Atrium) | Native Linux task manager: Org-mode internals, Things 3 / OmniFocus surface, local-first SQLite. | 173 | 0.77.0 | 2026-11-17 | 368 | 2026-05-05 |
 | [Conservatory](https://github.com/VirInvictus/Conservatory) | Calibre for audio: a native library manager that owns and moves music, podcasts, and audiobooks on disk, with a libmpv player. | 170 | 0.10.8 | 2026-12-11 | 313 | 2026-05-27 |
-| [bindery-cli](https://github.com/VirInvictus/bindery-cli) | CLI that repairs broken EPUBs with deterministic, epubcheck-gated fixes, atomically and in place inside a Calibre library. | 161 | 1.22.1 | 2026-12-19 | 420 | 2026-06-09 |
+| [bindery-cli](https://github.com/VirInvictus/bindery-cli) | CLI that repairs broken EPUBs with deterministic, epubcheck-gated fixes, atomically and in place inside a Calibre library. | 166 | 1.24.1 | 2026-12-20 | 426 | 2026-06-09 |
 | [Viaduct](https://github.com/VirInvictus/Viaduct) | Linux port of NetNewsWire: local-first RSS reader, single-writer SQLite, FTS5 search, Inoreader sync. | 133 | 4.5.0 | 2026-12-17 | 275 | 2026-04-19 |
 | [lattice-music](https://github.com/VirInvictus/lattice-music) | CLI/TUI for music collections: ~30 read-only audit and visualization modes with the filesystem as source of truth; writes are explicit and opt-in. | 133 | 6.12.0 | 2026-12-18 | 378 | 2025-08-10 |
 | Catagotchi | Cozy cat tamagotchi wrapped around an idle empire; everything on screen is generated in code (Godot). | 106 | 4.51.2 | 2026-11-17 | 169 | 2026-07-10 |
 | [Framework](https://github.com/VirInvictus/Framework) | Native GTK4 document viewer for PDF, DjVu, comics, and EPUB-class ebooks, on twin render pipelines. | 106 | 1.0.11 | 2026-12-18 | 185 | 2026-04-06 |
 | Hearth | Two-player LAN digital build of A Feast for Odin on the same engine shape (private: the faithful dataset is git-ignored). | 103 | 0.13.70 | 2026-11-17 | 132 | 2026-06-14 |
-| [cquarry](https://github.com/VirInvictus/cquarry) | Canonical read-only Calibre database layer with a faithful port of Calibre's search grammar; the opt-in write module is the one sanctioned mutation path. | 97 | 2.17.0 | 2026-12-19 | 396 | 2026-08-23 |
+| [cquarry](https://github.com/VirInvictus/cquarry) | Canonical read-only Calibre database layer with a faithful port of Calibre's search grammar; the opt-in write module is the one sanctioned mutation path. | 100 | 2.18.0 | 2026-12-20 | 399 | 2026-08-23 |
 | [opends](https://github.com/VirInvictus/opends) | Open toolkit and bugfix patches for SSI's Dark Sun CRPGs: save inspectors, format extractors, disassemblers, darkfixes. | 59 | - | 2026-12-19 | 512 | 2026-05-03 |
-| [dragon-agents](https://github.com/VirInvictus/dragon-agents) | Local ZCode plugin of twenty-three read-only research subagents: repo mapping, release audits, CI triage, markets and finance briefs. | 49 | 1.10.0 | 2026-12-19 | 78 | 2026-09-03 |
+| [dragon-agents](https://github.com/VirInvictus/dragon-agents) | Local ZCode plugin of twenty-three read-only research subagents: repo mapping, release audits, CI triage, markets and finance briefs. | 51 | 1.10.1 | 2026-12-20 | 90 | 2026-09-03 |
 | [Hermitage](https://github.com/VirInvictus/Hermitage) | Visually immersive GTK4 gallery browser for Calibre libraries, reading metadata.db read-only; ships a Flatpak. | 47 | 1.8.10 | 2026-12-05 | 128 | 2026-04-10 |
 | [deadbeef-cui](https://github.com/VirInvictus/deadbeef-cui) | Faceted library-browser plugin for DeaDBeeF in the Columns UI style, on medialib and scriptable presets. | 43 | 2.2.1 | 2026-10-22 | 201 | 2026-04-09 |
 | cquarry-plugins |  | 40 | 0.21.0 | 2026-12-19 | 48 | 2026-11-23 |
@@ -83,11 +83,11 @@ remain canonical; this file is a projection, reproducible with
 | 2026-09 | ▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇ 349 | ▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇ 1,712 |
 | 2026-10 | ▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇ 194 | ▇▇▇▇▇▇▇▇▇▇▇▇▇▇ 826 |
 | 2026-11 | ▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇ 192 | ▇▇▇▇▇▇▇▇▇ 575 |
-| 2026-12 | ▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇ 289 | ▇▇▇▇▇▇▇▇▇ 524 |
+| 2026-12 | ▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇ 299 | ▇▇▇▇▇▇▇▇▇ 545 |
 
 ## The languages
 
-588,559 lines of code · 27 languages · 50 repos
+591,681 lines of code · 27 languages · 50 repos
 
 Code lines measured by `tokei` over each tracked repo's tree: reference clones and fork checkouts (the `[languages]` exclude) never count, and neither do lockfiles or data formats. A snapshot of the trees as they stand, not a measure of authorship pace.
 
@@ -98,10 +98,10 @@ Code lines measured by `tokei` over each tracked repo's tree: reference clones a
 
 | Language | Share | Code lines | Repos |
 |---|---|---:|---:|
-| Python | ▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇ 45.0% | 264,679 | 25 |
-| Rust | ▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇ 33.2% | 195,330 | 13 |
+| Python | ▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇ 45.3% | 267,801 | 25 |
+| Rust | ▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇ 33.0% | 195,330 | 13 |
 | GDScript | ▇▇▇▇ 8.4% | 49,568 | 6 |
-| C | ▇▇ 5.0% | 29,194 | 2 |
+| C | ▇▇ 4.9% | 29,194 | 2 |
 | Lua | ▇▇ 4.8% | 28,208 | 6 |
 | CSS | ▇ 1.1% | 6,255 | 6 |
 | Autoconf | ▇ 0.6% | 3,400 | 4 |
@@ -129,9 +129,19 @@ Package downloads from PyPI and crates.io, without mirrors, as of 2026-12-19. Th
 
 #### December 2026
 
+- **12-20 · bindery-cli 1.24.1** · Rebuild the plugin ZIP byte-identically
+- **12-20 · bindery-cli 1.24.0** · Doctor diagnoses undiscoverable EPUBCheck JARs; the ZIP setup route documented
+- **12-20 · bindery-cli 1.23.2** · Share the measured-residual rule and document equal residuals
+- **12-20 · bindery-cli 1.23.1** · Quote fast-sweep CSV paths and report unreadable audit files
+- **12-20 · bindery-cli 1.23.0** · Refuse report collisions and stage forced repair copies
+- **12-20 · cquarry 2.18.0** · Audit enhancements, split test suites, and package metadata
+- **12-20 · cquarry 2.17.2** · Write, read, and docs fix sweep
+- **12-20 · dragon-agents 1.10.1** · The 2026-12-20 debug wave: lead discipline, the claw lossy two-step, and the web-doctrine line
+- **12-20 · dragon-agents codex 0.3.4** · Profile propagation wave: seven seats carry the 2026-12-20 charter amendments
 - **12-19 · CalibreQuarry 4.22.0** · Native annotations and notes surfaces on the shipped engine tiers (issue #188
 - **12-19 · CalibreQuarry 4.21.0** · The notes.db write seam behind the write rails (issue #113 seam 3
 - **12-19 · bindery-cli 1.22.1** · Extend the #62 residual rule to equal repair records
+- **12-19 · cquarry 2.17.1** · Trash containment, batch rollback, and recovery-integrity hotfixes
 - **12-19 · cquarry 2.17.0** · Real book scoping for the annotation reindex
 - **12-19 · cquarry 2.16.0** · Public book-directory reader on the write handle
 - **12-19 · cquarry-plugins 0.21.0** · Adopt scoped custom-column renames
@@ -1847,18 +1857,18 @@ commits that are not this workspace's work.
 | VirInvictus | 0 | 0 | 0 | 0 | 0 | 0 | - |
 | VirInvictus.github.io | 0 | 0 | 0 | 0 | 0 | 0 | - |
 | annals | 12 | 12 | 0 | 0 | 0 | 0 | 0 |
-| bindery-cli | 161 | 161 | 0 | 0 | 0 | 0 | 0 |
+| bindery-cli | 166 | 166 | 0 | 0 | 0 | 0 | 0 |
 | bindery-web | 1 | 0 | 0 | 0 | 1 | 0 | 0 |
 | bindery-windows | 1 | 0 | 0 | 0 | 1 | 0 | 0 |
 | calibrequarry-windows | 1 | 0 | 0 | 0 | 1 | 0 | 0 |
 | commonplace-windows | 1 | 0 | 0 | 0 | 1 | 0 | 0 |
-| cquarry | 97 | 97 | 0 | 0 | 0 | 0 | 0 |
+| cquarry | 100 | 100 | 0 | 0 | 0 | 0 | 0 |
 | cquarry-plugins | 40 | 21 | 18 | 0 | 1 | 0 | 0 |
 | crash-course | 19 | 19 | 0 | 0 | 0 | 0 | 0 |
 | dead-reckoning-bookend-preset | 0 | 0 | 0 | 0 | 0 | 0 | - |
 | deadbeef-cui | 43 | 0 | 10 | 0 | 33 | 0 | 0 |
 | docket-windows | 1 | 0 | 0 | 0 | 1 | 0 | 0 |
-| dragon-agents | 49 | 49 | 0 | 0 | 0 | 0 | 1 |
+| dragon-agents | 51 | 51 | 0 | 0 | 0 | 0 | 1 |
 | hex | 35 | 35 | 0 | 0 | 0 | 0 | 0 |
 | kanagawa-dragon-nvim-emacs | 7 | 7 | 0 | 0 | 0 | 0 | 0 |
 | lattice-music | 133 | 133 | 0 | 0 | 0 | 0 | 0 |
