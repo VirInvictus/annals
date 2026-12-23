@@ -8,9 +8,9 @@ remain canonical; this file is a projection, reproducible with
 
 ## The shape of the work
 
-- **51 repositories tracked · 2,105 releases recorded · 6,186 commits, authored by Brandon LaRocque**
-- Span: 2025-08-10 to 2026-12-22
-- This month (2026-12): 364 releases across 19 repos · 658 commits
+- **51 repositories tracked · 2,106 releases recorded · 6,188 commits, authored by Brandon LaRocque**
+- Span: 2025-08-10 to 2026-12-23
+- This month (2026-12): 365 releases across 19 repos · 660 commits
 
 | Repository | What it is | Releases | Latest | Last release | Commits | Active since |
 |---|---|---:|---|---|---:|---|
@@ -24,7 +24,7 @@ remain canonical; this file is a projection, reproducible with
 | Catagotchi | Cozy cat tamagotchi wrapped around an idle empire; everything on screen is generated in code (Godot). | 106 | 4.51.2 | 2026-11-17 | 169 | 2026-07-10 |
 | [cquarry](https://github.com/VirInvictus/cquarry) | Canonical read-only Calibre database layer with a faithful port of Calibre's search grammar; the opt-in write module is the one sanctioned mutation path. | 106 | 2.20.0 | 2026-12-22 | 407 | 2026-08-23 |
 | Hearth | Two-player LAN digital build of A Feast for Odin on the same engine shape (private: the faithful dataset is git-ignored). | 103 | 0.13.70 | 2026-11-17 | 132 | 2026-06-14 |
-| [opends](https://github.com/VirInvictus/opends) | Open toolkit and bugfix patches for SSI's Dark Sun CRPGs: save inspectors, format extractors, disassemblers, darkfixes. | 63 | - | 2026-12-22 | 523 | 2026-05-03 |
+| [opends](https://github.com/VirInvictus/opends) | Open toolkit and bugfix patches for SSI's Dark Sun CRPGs: save inspectors, format extractors, disassemblers, darkfixes. | 64 | xmi2mid 0.1.2 | 2026-12-23 | 525 | 2026-05-03 |
 | [dragon-agents](https://github.com/VirInvictus/dragon-agents) | Local ZCode plugin of twenty-three read-only research subagents: repo mapping, release audits, CI triage, markets and finance briefs. | 59 | 1.10.6 | 2026-12-22 | 100 | 2026-09-03 |
 | [Hermitage](https://github.com/VirInvictus/Hermitage) | Visually immersive GTK4 gallery browser for Calibre libraries, reading metadata.db read-only; ships a Flatpak. | 47 | 1.8.10 | 2026-12-05 | 129 | 2026-04-10 |
 | cquarry-plugins |  | 45 | 0.23.0 | 2026-12-21 | 53 | 2026-11-23 |
@@ -83,11 +83,11 @@ remain canonical; this file is a projection, reproducible with
 | 2026-09 | ▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇ 349 | ▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇ 1,712 |
 | 2026-10 | ▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇ 194 | ▇▇▇▇▇▇▇▇▇▇▇▇▇▇ 826 |
 | 2026-11 | ▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇ 192 | ▇▇▇▇▇▇▇▇▇ 575 |
-| 2026-12 | ▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇ 364 | ▇▇▇▇▇▇▇▇▇▇▇ 658 |
+| 2026-12 | ▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇ 365 | ▇▇▇▇▇▇▇▇▇▇▇ 660 |
 
 ## The languages
 
-609,672 lines of code · 27 languages · 50 repos
+609,727 lines of code · 27 languages · 50 repos
 
 Code lines measured by `tokei` over each tracked repo's tree: reference clones and fork checkouts (the `[languages]` exclude) never count, and neither do lockfiles or data formats. A snapshot of the trees as they stand, not a measure of authorship pace.
 
@@ -98,7 +98,7 @@ Code lines measured by `tokei` over each tracked repo's tree: reference clones a
 
 | Language | Share | Code lines | Repos |
 |---|---|---:|---:|
-| Python | ▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇ 46.0% | 280,414 | 25 |
+| Python | ▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇ 46.0% | 280,469 | 25 |
 | Rust | ▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇ 32.5% | 198,381 | 13 |
 | GDScript | ▇▇▇▇ 8.1% | 49,568 | 6 |
 | C | ▇▇ 5.0% | 30,541 | 2 |
@@ -129,6 +129,7 @@ Package downloads from PyPI and crates.io, without mirrors, as of 2026-12-22. Th
 
 #### December 2026
 
+- **12-23 · opends xmi2mid 0.1.2** · Raise `XmiError` with the offset for truncated `TIMB`, `RBRN`, meta, SysEx, and channel events instead of a raw `struct.error`, an `IndexError`, or a corrupt SMF track whose meta length exceeds its data (#88).
 - **12-22 · 2-kobo-style-sleepscreen-banner-prettified 2.3.0** · Add live banner preview and dark-card night-mode polarity
 - **12-22 · 2-kobo-style-sleepscreen-banner-prettified 2.2.0** · Move Banner style into Sleep screen and polish font picker and margins
 - **12-22 · 2-kobo-style-sleepscreen-banner-prettified 2.1.6** · Decompose show(), cut dead style flags, and prune stale records
@@ -1937,7 +1938,7 @@ commits that are not this workspace's work.
 | hex | 35 | 35 | 0 | 0 | 0 | 0 | 0 |
 | kanagawa-dragon-nvim-emacs | 7 | 7 | 0 | 0 | 0 | 0 | 0 |
 | lattice-music | 133 | 133 | 0 | 0 | 0 | 0 | 0 |
-| opends | 63 | 62 | 1 | 0 | 0 | 0 | 5 |
+| opends | 64 | 63 | 1 | 0 | 0 | 0 | 5 |
 | project-void | 0 | 0 | 0 | 0 | 0 | 0 | - |
 | project-yeschef | 0 | 0 | 0 | 0 | 0 | 0 | - |
 | quire-windows | 1 | 0 | 0 | 0 | 1 | 0 | 0 |
