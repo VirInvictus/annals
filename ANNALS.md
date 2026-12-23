@@ -8,9 +8,9 @@ remain canonical; this file is a projection, reproducible with
 
 ## The shape of the work
 
-- **51 repositories tracked · 2,106 releases recorded · 6,188 commits, authored by Brandon LaRocque**
+- **51 repositories tracked · 2,107 releases recorded · 6,189 commits, authored by Brandon LaRocque**
 - Span: 2025-08-10 to 2026-12-23
-- This month (2026-12): 365 releases across 19 repos · 660 commits
+- This month (2026-12): 366 releases across 19 repos · 661 commits
 
 | Repository | What it is | Releases | Latest | Last release | Commits | Active since |
 |---|---|---:|---|---|---:|---|
@@ -21,8 +21,8 @@ remain canonical; this file is a projection, reproducible with
 | [Viaduct](https://github.com/VirInvictus/Viaduct) | Linux port of NetNewsWire: local-first RSS reader, single-writer SQLite, FTS5 search, Inoreader sync. | 135 | 4.6.1 | 2026-12-20 | 300 | 2026-04-19 |
 | [lattice-music](https://github.com/VirInvictus/lattice-music) | CLI/TUI for music collections: ~30 read-only audit and visualization modes with the filesystem as source of truth; writes are explicit and opt-in. | 133 | 6.12.0 | 2026-12-18 | 378 | 2025-08-10 |
 | [Framework](https://github.com/VirInvictus/Framework) | Native GTK4 document viewer for PDF, DjVu, comics, and EPUB-class ebooks, on twin render pipelines. | 110 | 1.0.15 | 2026-12-20 | 189 | 2026-04-06 |
+| [cquarry](https://github.com/VirInvictus/cquarry) | Canonical read-only Calibre database layer with a faithful port of Calibre's search grammar; the opt-in write module is the one sanctioned mutation path. | 107 | 2.20.1 | 2026-12-23 | 408 | 2026-08-23 |
 | Catagotchi | Cozy cat tamagotchi wrapped around an idle empire; everything on screen is generated in code (Godot). | 106 | 4.51.2 | 2026-11-17 | 169 | 2026-07-10 |
-| [cquarry](https://github.com/VirInvictus/cquarry) | Canonical read-only Calibre database layer with a faithful port of Calibre's search grammar; the opt-in write module is the one sanctioned mutation path. | 106 | 2.20.0 | 2026-12-22 | 407 | 2026-08-23 |
 | Hearth | Two-player LAN digital build of A Feast for Odin on the same engine shape (private: the faithful dataset is git-ignored). | 103 | 0.13.70 | 2026-11-17 | 132 | 2026-06-14 |
 | [opends](https://github.com/VirInvictus/opends) | Open toolkit and bugfix patches for SSI's Dark Sun CRPGs: save inspectors, format extractors, disassemblers, darkfixes. | 64 | xmi2mid 0.1.2 | 2026-12-23 | 525 | 2026-05-03 |
 | [dragon-agents](https://github.com/VirInvictus/dragon-agents) | Local ZCode plugin of twenty-three read-only research subagents: repo mapping, release audits, CI triage, markets and finance briefs. | 59 | 1.10.6 | 2026-12-22 | 100 | 2026-09-03 |
@@ -83,11 +83,11 @@ remain canonical; this file is a projection, reproducible with
 | 2026-09 | ▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇ 349 | ▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇ 1,712 |
 | 2026-10 | ▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇ 194 | ▇▇▇▇▇▇▇▇▇▇▇▇▇▇ 826 |
 | 2026-11 | ▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇ 192 | ▇▇▇▇▇▇▇▇▇ 575 |
-| 2026-12 | ▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇ 365 | ▇▇▇▇▇▇▇▇▇▇▇ 660 |
+| 2026-12 | ▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇ 366 | ▇▇▇▇▇▇▇▇▇▇▇ 661 |
 
 ## The languages
 
-609,727 lines of code · 27 languages · 50 repos
+609,794 lines of code · 27 languages · 50 repos
 
 Code lines measured by `tokei` over each tracked repo's tree: reference clones and fork checkouts (the `[languages]` exclude) never count, and neither do lockfiles or data formats. A snapshot of the trees as they stand, not a measure of authorship pace.
 
@@ -98,7 +98,7 @@ Code lines measured by `tokei` over each tracked repo's tree: reference clones a
 
 | Language | Share | Code lines | Repos |
 |---|---|---:|---:|
-| Python | ▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇ 46.0% | 280,469 | 25 |
+| Python | ▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇ 46.0% | 280,536 | 25 |
 | Rust | ▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇ 32.5% | 198,381 | 13 |
 | GDScript | ▇▇▇▇ 8.1% | 49,568 | 6 |
 | C | ▇▇ 5.0% | 30,541 | 2 |
@@ -129,6 +129,7 @@ Package downloads from PyPI and crates.io, without mirrors, as of 2026-12-22. Th
 
 #### December 2026
 
+- **12-23 · cquarry 2.20.1** · Safe list_union template evaluation
 - **12-23 · opends xmi2mid 0.1.2** · Raise `XmiError` with the offset for truncated `TIMB`, `RBRN`, meta, SysEx, and channel events instead of a raw `struct.error`, an `IndexError`, or a corrupt SMF track whose meta length exceeds its data (#88).
 - **12-22 · 2-kobo-style-sleepscreen-banner-prettified 2.3.0** · Add live banner preview and dark-card night-mode polarity
 - **12-22 · 2-kobo-style-sleepscreen-banner-prettified 2.2.0** · Move Banner style into Sleep screen and polish font picker and margins
@@ -1928,7 +1929,7 @@ commits that are not this workspace's work.
 | bindery-windows | 1 | 0 | 0 | 0 | 1 | 0 | 0 |
 | calibrequarry-windows | 1 | 0 | 0 | 0 | 1 | 0 | 0 |
 | commonplace-windows | 1 | 0 | 0 | 0 | 1 | 0 | 0 |
-| cquarry | 106 | 106 | 0 | 0 | 0 | 0 | 0 |
+| cquarry | 107 | 107 | 0 | 0 | 0 | 0 | 0 |
 | cquarry-plugins | 45 | 26 | 18 | 0 | 1 | 0 | 0 |
 | crash-course | 19 | 19 | 0 | 0 | 0 | 0 | 0 |
 | dead-reckoning-bookend-preset | 0 | 0 | 0 | 0 | 0 | 0 | - |
