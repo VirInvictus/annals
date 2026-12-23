@@ -8,9 +8,9 @@ remain canonical; this file is a projection, reproducible with
 
 ## The shape of the work
 
-- **51 repositories tracked · 2,104 releases recorded · 6,184 commits, authored by Brandon LaRocque**
+- **51 repositories tracked · 2,105 releases recorded · 6,186 commits, authored by Brandon LaRocque**
 - Span: 2025-08-10 to 2026-12-22
-- This month (2026-12): 363 releases across 19 repos · 656 commits
+- This month (2026-12): 364 releases across 19 repos · 658 commits
 
 | Repository | What it is | Releases | Latest | Last release | Commits | Active since |
 |---|---|---:|---|---|---:|---|
@@ -25,7 +25,7 @@ remain canonical; this file is a projection, reproducible with
 | [cquarry](https://github.com/VirInvictus/cquarry) | Canonical read-only Calibre database layer with a faithful port of Calibre's search grammar; the opt-in write module is the one sanctioned mutation path. | 106 | 2.20.0 | 2026-12-22 | 407 | 2026-08-23 |
 | Hearth | Two-player LAN digital build of A Feast for Odin on the same engine shape (private: the faithful dataset is git-ignored). | 103 | 0.13.70 | 2026-11-17 | 132 | 2026-06-14 |
 | [opends](https://github.com/VirInvictus/opends) | Open toolkit and bugfix patches for SSI's Dark Sun CRPGs: save inspectors, format extractors, disassemblers, darkfixes. | 63 | - | 2026-12-22 | 523 | 2026-05-03 |
-| [dragon-agents](https://github.com/VirInvictus/dragon-agents) | Local ZCode plugin of twenty-three read-only research subagents: repo mapping, release audits, CI triage, markets and finance briefs. | 58 | 1.10.5 | 2026-12-22 | 98 | 2026-09-03 |
+| [dragon-agents](https://github.com/VirInvictus/dragon-agents) | Local ZCode plugin of twenty-three read-only research subagents: repo mapping, release audits, CI triage, markets and finance briefs. | 59 | 1.10.6 | 2026-12-22 | 100 | 2026-09-03 |
 | [Hermitage](https://github.com/VirInvictus/Hermitage) | Visually immersive GTK4 gallery browser for Calibre libraries, reading metadata.db read-only; ships a Flatpak. | 47 | 1.8.10 | 2026-12-05 | 129 | 2026-04-10 |
 | cquarry-plugins |  | 45 | 0.23.0 | 2026-12-21 | 53 | 2026-11-23 |
 | [deadbeef-cui](https://github.com/VirInvictus/deadbeef-cui) | Faceted library-browser plugin for DeaDBeeF in the Columns UI style, on medialib and scriptable presets. | 43 | 2.2.1 | 2026-10-22 | 201 | 2026-04-09 |
@@ -83,7 +83,7 @@ remain canonical; this file is a projection, reproducible with
 | 2026-09 | ▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇ 349 | ▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇ 1,712 |
 | 2026-10 | ▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇ 194 | ▇▇▇▇▇▇▇▇▇▇▇▇▇▇ 826 |
 | 2026-11 | ▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇ 192 | ▇▇▇▇▇▇▇▇▇ 575 |
-| 2026-12 | ▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇ 363 | ▇▇▇▇▇▇▇▇▇▇▇ 656 |
+| 2026-12 | ▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇ 364 | ▇▇▇▇▇▇▇▇▇▇▇ 658 |
 
 ## The languages
 
@@ -114,14 +114,14 @@ Code lines measured by `tokei` over each tracked repo's tree: reference clones a
 
 ## Adoption
 
-Package downloads from PyPI and crates.io, without mirrors, as of 2026-12-21. The cache refreshes nightly via `scripts/fetch-adoption`.
+Package downloads from PyPI and crates.io, without mirrors, as of 2026-12-22. The cache refreshes nightly via `scripts/fetch-adoption`.
 
 | Package | Registry | 7 days | 30 days | 3 months | Lifetime |
 |---|---|---:|---:|---:|---:|
-| [bindery-cli](https://pypi.org/project/bindery-cli/) | PyPI | 2,704 | 7,874 | 12,899 | 15,251 |
-| [lattice-music](https://pypi.org/project/lattice-music/) | PyPI | 649 | 2,001 | 3,253 | 4,213 |
-| [calibrequarry](https://pypi.org/project/calibrequarry/) | PyPI | 3,595 | 9,066 | 16,417 | 19,497 |
-| [cquarry](https://pypi.org/project/cquarry/) | PyPI | 3,176 | 6,406 | 8,842 | 11,341 |
+| [bindery-cli](https://pypi.org/project/bindery-cli/) | PyPI | 2,847 | 8,040 | 13,130 | 15,486 |
+| [lattice-music](https://pypi.org/project/lattice-music/) | PyPI | 678 | 1,956 | 3,306 | 4,268 |
+| [calibrequarry](https://pypi.org/project/calibrequarry/) | PyPI | 3,812 | 9,373 | 16,726 | 19,816 |
+| [cquarry](https://pypi.org/project/cquarry/) | PyPI | 3,381 | 6,856 | 9,297 | 11,797 |
 
 ## The record
 
@@ -149,6 +149,7 @@ Package downloads from PyPI and crates.io, without mirrors, as of 2026-12-21. Th
 - **12-22 · cquarry 2.19.3** · OPF round-trip and recovery integrity
 - **12-22 · cquarry 2.19.2** · Read-path grammar and template fixes
 - **12-22 · cquarry 2.19.1** · Make notes snapshot and restore failures safe
+- **12-22 · dragon-agents 1.10.6** · The pipeline seats retarget at the library's cross-agent .agents tree
 - **12-22 · dragon-agents 1.10.5** · Set-diff discipline names fd's hidden-dir pruning; debug filings default to priority: low
 - **12-22 · opends** · Preserver round 4: the exit-preamble guards pinned
 - **12-22 · opends** · Preserver round 3: the record verdicts and the settled statics
@@ -1932,7 +1933,7 @@ commits that are not this workspace's work.
 | dead-reckoning-bookend-preset | 0 | 0 | 0 | 0 | 0 | 0 | - |
 | deadbeef-cui | 43 | 0 | 10 | 0 | 33 | 0 | 0 |
 | docket-windows | 1 | 0 | 0 | 0 | 1 | 0 | 0 |
-| dragon-agents | 58 | 58 | 0 | 0 | 0 | 0 | 1 |
+| dragon-agents | 59 | 59 | 0 | 0 | 0 | 0 | 1 |
 | hex | 35 | 35 | 0 | 0 | 0 | 0 | 0 |
 | kanagawa-dragon-nvim-emacs | 7 | 7 | 0 | 0 | 0 | 0 | 0 |
 | lattice-music | 133 | 133 | 0 | 0 | 0 | 0 | 0 |
