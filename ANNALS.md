@@ -114,14 +114,14 @@ Code lines measured by `tokei` over each tracked repo's tree: reference clones a
 
 ## Adoption
 
-Package downloads from PyPI and crates.io, without mirrors, as of 2026-12-22. The cache refreshes nightly via `scripts/fetch-adoption`.
+Package downloads from PyPI and crates.io, without mirrors, as of 2026-12-23. The cache refreshes nightly via `scripts/fetch-adoption`.
 
 | Package | Registry | 7 days | 30 days | 3 months | Lifetime |
 |---|---|---:|---:|---:|---:|
-| [bindery-cli](https://pypi.org/project/bindery-cli/) | PyPI | 2,847 | 8,040 | 13,130 | 15,486 |
-| [lattice-music](https://pypi.org/project/lattice-music/) | PyPI | 678 | 1,956 | 3,306 | 4,268 |
-| [calibrequarry](https://pypi.org/project/calibrequarry/) | PyPI | 3,812 | 9,373 | 16,726 | 19,816 |
-| [cquarry](https://pypi.org/project/cquarry/) | PyPI | 3,381 | 6,856 | 9,297 | 11,797 |
+| [bindery-cli](https://pypi.org/project/bindery-cli/) | PyPI | 2,641 | 8,327 | 13,435 | 15,801 |
+| [lattice-music](https://pypi.org/project/lattice-music/) | PyPI | 707 | 1,968 | 3,338 | 4,303 |
+| [calibrequarry](https://pypi.org/project/calibrequarry/) | PyPI | 3,527 | 9,574 | 16,951 | 20,063 |
+| [cquarry](https://pypi.org/project/cquarry/) | PyPI | 2,879 | 7,104 | 9,547 | 12,060 |
 
 ## The record
 
