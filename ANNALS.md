@@ -8,14 +8,14 @@ remain canonical; this file is a projection, reproducible with
 
 ## The shape of the work
 
-- **51 repositories tracked · 2,107 releases recorded · 6,189 commits, authored by Brandon LaRocque**
-- Span: 2025-08-10 to 2026-12-23
-- This month (2026-12): 366 releases across 19 repos · 661 commits
+- **51 repositories tracked · 2,108 releases recorded · 6,193 commits, authored by Brandon LaRocque**
+- Span: 2025-08-10 to 2026-12-24
+- This month (2026-12): 367 releases across 19 repos · 665 commits
 
 | Repository | What it is | Releases | Latest | Last release | Commits | Active since |
 |---|---|---:|---|---|---:|---|
 | [CalibreQuarry](https://github.com/VirInvictus/CalibreQuarry) | CLI toolkit over Calibre's metadata.db: catalogs, stats, audits, parity search, and a pre-import curation screen. | 227 | 4.31.1 | 2026-12-22 | 546 | 2026-03-27 |
-| [bindery-cli](https://github.com/VirInvictus/bindery-cli) | CLI that repairs broken EPUBs with deterministic, epubcheck-gated fixes, atomically and in place inside a Calibre library. | 177 | 1.25.6 | 2026-12-22 | 439 | 2026-06-09 |
+| [bindery-cli](https://github.com/VirInvictus/bindery-cli) | CLI that repairs broken EPUBs with deterministic, epubcheck-gated fixes, atomically and in place inside a Calibre library. | 178 | 1.25.7 | 2026-12-24 | 443 | 2026-06-09 |
 | [Atrium](https://github.com/VirInvictus/Atrium) | Native Linux task manager: Org-mode internals, Things 3 / OmniFocus surface, local-first SQLite. | 173 | 0.77.0 | 2026-11-17 | 368 | 2026-05-05 |
 | [Conservatory](https://github.com/VirInvictus/Conservatory) | Calibre for audio: a native library manager that owns and moves music, podcasts, and audiobooks on disk, with a libmpv player. | 173 | 0.10.11 | 2026-12-21 | 317 | 2026-05-27 |
 | [Viaduct](https://github.com/VirInvictus/Viaduct) | Linux port of NetNewsWire: local-first RSS reader, single-writer SQLite, FTS5 search, Inoreader sync. | 135 | 4.6.1 | 2026-12-20 | 300 | 2026-04-19 |
@@ -83,11 +83,11 @@ remain canonical; this file is a projection, reproducible with
 | 2026-09 | ▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇ 349 | ▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇ 1,712 |
 | 2026-10 | ▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇ 194 | ▇▇▇▇▇▇▇▇▇▇▇▇▇▇ 826 |
 | 2026-11 | ▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇ 192 | ▇▇▇▇▇▇▇▇▇ 575 |
-| 2026-12 | ▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇ 366 | ▇▇▇▇▇▇▇▇▇▇▇ 661 |
+| 2026-12 | ▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇ 367 | ▇▇▇▇▇▇▇▇▇▇▇ 665 |
 
 ## The languages
 
-609,794 lines of code · 27 languages · 50 repos
+609,852 lines of code · 27 languages · 50 repos
 
 Code lines measured by `tokei` over each tracked repo's tree: reference clones and fork checkouts (the `[languages]` exclude) never count, and neither do lockfiles or data formats. A snapshot of the trees as they stand, not a measure of authorship pace.
 
@@ -98,7 +98,7 @@ Code lines measured by `tokei` over each tracked repo's tree: reference clones a
 
 | Language | Share | Code lines | Repos |
 |---|---|---:|---:|
-| Python | ▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇ 46.0% | 280,536 | 25 |
+| Python | ▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇ 46.0% | 280,594 | 25 |
 | Rust | ▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇ 32.5% | 198,381 | 13 |
 | GDScript | ▇▇▇▇ 8.1% | 49,568 | 6 |
 | C | ▇▇ 5.0% | 30,541 | 2 |
@@ -129,6 +129,7 @@ Package downloads from PyPI and crates.io, without mirrors, as of 2026-12-23. Th
 
 #### December 2026
 
+- **12-24 · bindery-cli 1.25.7** · Fix atomic replacement of long filenames
 - **12-23 · cquarry 2.20.1** · Safe list_union template evaluation
 - **12-23 · opends xmi2mid 0.1.2** · Raise `XmiError` with the offset for truncated `TIMB`, `RBRN`, meta, SysEx, and channel events instead of a raw `struct.error`, an `IndexError`, or a corrupt SMF track whose meta length exceeds its data (#88).
 - **12-22 · 2-kobo-style-sleepscreen-banner-prettified 2.3.0** · Add live banner preview and dark-card night-mode polarity
@@ -1924,7 +1925,7 @@ commits that are not this workspace's work.
 | VirInvictus | 0 | 0 | 0 | 0 | 0 | 0 | - |
 | VirInvictus.github.io | 0 | 0 | 0 | 0 | 0 | 0 | - |
 | annals | 12 | 12 | 0 | 0 | 0 | 0 | 0 |
-| bindery-cli | 177 | 177 | 0 | 0 | 0 | 0 | 0 |
+| bindery-cli | 178 | 178 | 0 | 0 | 0 | 0 | 0 |
 | bindery-web | 1 | 0 | 0 | 0 | 1 | 0 | 0 |
 | bindery-windows | 1 | 0 | 0 | 0 | 1 | 0 | 0 |
 | calibrequarry-windows | 1 | 0 | 0 | 0 | 1 | 0 | 0 |
