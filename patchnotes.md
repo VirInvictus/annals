@@ -1,5 +1,11 @@
 # Patchnotes
 
+## v0.9.1 (2026-12-24) - Warn about stale local release logs
+
+- Warn on stderr when commits in a repository's locally known upstream tracking ref touch a configured release log that is not yet in the checked-out branch. The checked-out files remain canonical; the warning never fetches or changes member repositories (closes #7).
+- Treat a missing upstream or unavailable Git history as unknown, not proof of stale inputs; disable Git lazy fetching for local history reads.
+- Credit @jwalith4418-Mj for the fix and regression test in #8.
+
 ## v0.9.0 (2026-12-11) — Descriptive site metadata and release impressions
 
 - A path-only `[site]` target and new `annals init` configurations now give the generated page a title and search description. Explicit front matter still passes through unchanged.

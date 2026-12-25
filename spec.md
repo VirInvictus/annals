@@ -54,6 +54,12 @@ repository, each file is parsed and date-resolved independently before
 combining entries newest-first, keeping component identities distinct
 across logs while counting the repository's git activity once.
 
+If local upstream tracking history contains a commit outside `HEAD` that
+touches a configured release log, the generator warns on stderr by repo
+name. It continues to use checked-out logs, with no exit-status change.
+Missing or inaccessible tracking history does not establish staleness;
+Git history reads must not fetch objects from a remote.
+
 ### Entry shapes
 
 The parser reads headings of level 1-2 in `patchnotes.md`. A level-3
