@@ -11,7 +11,7 @@ from . import __version__
 from .adoption import load_adoption
 from .config import Config, ConfigError, load_config
 from .discover import discover
-from .gitstats import repo_stats, tag_dates
+from .gitstats import repo_stats, tag_dates, upstream_changed_logs
 from .init import run_init
 from .languages import repo_languages
 from .parse import Entry, parse_patchnotes, resolve_dates
@@ -35,6 +35,12 @@ def build(config: Config) -> Record:
         dupes = 0
         if repo.has_patchnotes:
             paths = repo.patchnotes_paths or (repo.path / "patchnotes.md",)
+            if upstream_changed_logs(repo.path, paths):
+                print(
+                    f"annals: warning: {repo.name} is behind its local upstream "
+                    "tracking ref on release notes. Using the checked-out files.",
+                    file=sys.stderr,
+                )
             for log_path in paths:
                 text = log_path.read_text(encoding="utf-8")
                 parsed, file_dupes = parse_patchnotes(repo.name, text)
