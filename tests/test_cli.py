@@ -526,3 +526,32 @@ def test_site_explicit_empty_front_matter_is_preserved(tmp_path: Path) -> None:
     site = load_config(cfg).site
     assert site is not None
     assert site.front_matter == ""
+
+
+def test_warns_for_known_upstream_release_without_changing_checkout(
+    tmp_path: Path, capsys: pytest.CaptureFixture[str]
+) -> None:
+    ws = make_workspace(tmp_path)
+    repo = ws / "repo-a"
+    cfg = make_config(ws, tmp_path / "record.md")
+    log = repo / "patchnotes.md"
+    original = log.read_text()
+    _git(repo, "switch", "-c", "published")
+    log.write_text("## v1.2.0 (2026-04-01)\n\n### Three\n\n" + original)
+    _commit(repo, "release", "2026-04-01T00:00:00")
+    _git(repo, "update-ref", "refs/remotes/origin/main", "HEAD")
+    _git(repo, "switch", "main")
+    _git(repo, "remote", "add", "origin", str(tmp_path / "unreachable"))
+    _git(repo, "branch", "--set-upstream-to=origin/main")
+    before = subprocess.check_output(["git", "-C", str(repo), "rev-parse", "HEAD"])
+    assert main(["--config", str(cfg), "--stdout"]) == 0
+    result = capsys.readouterr()
+    assert "repo-a" in result.err and "behind" in result.err
+    assert "1.1.0" in result.out and "1.2.0" not in result.out
+    assert log.read_text() == original
+    assert (
+        subprocess.check_output(["git", "-C", str(repo), "rev-parse", "HEAD"]) == before
+    )
+    _git(repo, "branch", "--unset-upstream")
+    assert main(["--config", str(cfg), "--stdout"]) == 0
+    assert "behind" not in capsys.readouterr().err

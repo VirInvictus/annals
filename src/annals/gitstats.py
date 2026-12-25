@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import os
 import re
 import subprocess
 from dataclasses import dataclass
@@ -22,8 +23,27 @@ def _git(path: Path, *args: str) -> str:
         check=True,
         capture_output=True,
         text=True,
+        env={**os.environ, "GIT_NO_LAZY_FETCH": "1"},
     )
     return result.stdout
+
+
+def upstream_changed_logs(path: Path, logs: tuple[Path, ...]) -> bool:
+    """Check local tracking refs only. Missing upstreams cannot prove staleness."""
+    try:
+        return bool(
+            _git(
+                path,
+                "log",
+                "-1",
+                "--format=%H",
+                "HEAD..@{upstream}",
+                "--",
+                *(str(log) for log in logs),
+            )
+        )
+    except OSError, subprocess.CalledProcessError:
+        return False
 
 
 def repo_stats(
