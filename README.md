@@ -33,6 +33,11 @@ is visible in one place.
 The per-repo `patchnotes.md` files remain canonical. annals only reads them;
 `ANNALS.md` is a projection, always reproducible with one command.
 
+Annals warns on stderr when local upstream tracking history contains changes
+to a configured release log that are not in the current branch. It still
+uses the checked-out files. Missing tracking history is not evidence of
+staleness; Annals never fetches or updates a member repository.
+
 ## Install
 
 Requires Python 3.14+. Standard library only; `tokei` is the one optional
