@@ -8,9 +8,9 @@ remain canonical; this file is a projection, reproducible with
 
 ## The shape of the work
 
-- **53 repositories tracked · 2,467 releases recorded · 7,088 commits, authored by Brandon LaRocque**
-- Span: 2025-08-10 to 2026-12-24
-- This month (2026-12): 504 releases across 21 repos · 860 commits
+- **53 repositories tracked · 2,471 releases recorded · 7,092 commits, authored by Brandon LaRocque**
+- Span: 2025-08-10 to 2026-12-25
+- This month (2026-12): 508 releases across 21 repos · 864 commits
 
 | Repository | What it is | Releases | Latest | Last release | Commits | Active since |
 |---|---|---:|---|---|---:|---|
@@ -22,8 +22,8 @@ remain canonical; this file is a projection, reproducible with
 | [Conservatory](https://github.com/VirInvictus/Conservatory) | Calibre for audio: a native library manager that owns and moves music, podcasts, and audiobooks on disk, with a libmpv player. | 173 | 0.10.11 | 2026-12-21 | 317 | 2026-05-27 |
 | [Viaduct](https://github.com/VirInvictus/Viaduct) | Linux port of NetNewsWire: local-first RSS reader, single-writer SQLite, FTS5 search, Inoreader sync. | 135 | 4.6.1 | 2026-12-20 | 300 | 2026-04-19 |
 | [lattice-music](https://github.com/VirInvictus/lattice-music) | CLI/TUI for music collections: ~30 read-only audit and visualization modes with the filesystem as source of truth; writes are explicit and opt-in. | 133 | 6.12.0 | 2026-12-18 | 378 | 2025-08-10 |
+| [cquarry](https://github.com/VirInvictus/cquarry) | Canonical read-only Calibre database layer with a faithful port of Calibre's search grammar; the opt-in write module is the one sanctioned mutation path. | 111 | 2.21.2 | 2026-12-25 | 412 | 2026-08-23 |
 | [Framework](https://github.com/VirInvictus/Framework) | Native GTK4 document viewer for PDF, DjVu, comics, and EPUB-class ebooks, on twin render pipelines. | 110 | 1.0.15 | 2026-12-20 | 189 | 2026-04-06 |
-| [cquarry](https://github.com/VirInvictus/cquarry) | Canonical read-only Calibre database layer with a faithful port of Calibre's search grammar; the opt-in write module is the one sanctioned mutation path. | 107 | 2.20.1 | 2026-12-23 | 408 | 2026-08-23 |
 | Catagotchi | Cozy cat tamagotchi wrapped around an idle empire; everything on screen is generated in code (Godot). | 106 | 4.51.2 | 2026-11-17 | 169 | 2026-07-10 |
 | Hearth | Two-player LAN digital build of A Feast for Odin on the same engine shape (private: the faithful dataset is git-ignored). | 103 | 0.13.70 | 2026-11-17 | 132 | 2026-06-14 |
 | [opends](https://github.com/VirInvictus/opends) | Open toolkit and bugfix patches for SSI's Dark Sun CRPGs: save inspectors, format extractors, disassemblers, darkfixes. | 64 | xmi2mid 0.1.2 | 2026-12-23 | 525 | 2026-05-03 |
@@ -85,11 +85,11 @@ remain canonical; this file is a projection, reproducible with
 | 2026-09 | ▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇ 399 | ▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇ 1,978 |
 | 2026-10 | ▇▇▇▇▇▇▇▇▇▇▇▇▇ 236 | ▇▇▇▇▇▇▇▇▇▇▇▇▇ 924 |
 | 2026-11 | ▇▇▇▇▇▇▇▇▇▇▇▇▇▇ 248 | ▇▇▇▇▇▇▇▇▇▇ 701 |
-| 2026-12 | ▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇ 504 | ▇▇▇▇▇▇▇▇▇▇▇▇ 860 |
+| 2026-12 | ▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇ 508 | ▇▇▇▇▇▇▇▇▇▇▇▇ 864 |
 
 ## The languages
 
-696,683 lines of code · 27 languages · 52 repos
+697,839 lines of code · 27 languages · 52 repos
 
 Code lines measured by `tokei` over each tracked repo's tree: reference clones and fork checkouts (the `[languages]` exclude) never count, and neither do lockfiles or data formats. A snapshot of the trees as they stand, not a measure of authorship pace.
 
@@ -100,8 +100,8 @@ Code lines measured by `tokei` over each tracked repo's tree: reference clones a
 
 | Language | Share | Code lines | Repos |
 |---|---|---:|---:|
-| Python | ▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇ 52.7% | 367,397 | 27 |
-| Rust | ▇▇▇▇▇▇▇▇▇▇▇▇ 28.5% | 198,381 | 13 |
+| Python | ▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇ 52.8% | 368,553 | 27 |
+| Rust | ▇▇▇▇▇▇▇▇▇▇▇▇ 28.4% | 198,381 | 13 |
 | GDScript | ▇▇▇ 7.1% | 49,568 | 6 |
 | C | ▇▇ 4.4% | 30,541 | 2 |
 | Lua | ▇▇ 4.2% | 29,023 | 6 |
@@ -116,14 +116,14 @@ Code lines measured by `tokei` over each tracked repo's tree: reference clones a
 
 ## Adoption
 
-Package downloads from PyPI and crates.io, without mirrors, as of 2026-12-24. The cache refreshes nightly via `scripts/fetch-adoption`.
+Package downloads from PyPI and crates.io, without mirrors, as of 2026-12-25. The cache refreshes nightly via `scripts/fetch-adoption`.
 
 | Package | Registry | 7 days | 30 days | 3 months | Lifetime |
 |---|---|---:|---:|---:|---:|
-| [bindery-cli](https://pypi.org/project/bindery-cli/) | PyPI | 2,835 | 8,334 | 13,691 | 16,092 |
-| [lattice-music](https://pypi.org/project/lattice-music/) | PyPI | 733 | 2,006 | 3,365 | 4,349 |
-| [calibrequarry](https://pypi.org/project/calibrequarry/) | PyPI | 3,073 | 8,993 | 17,048 | 20,205 |
-| [cquarry](https://pypi.org/project/cquarry/) | PyPI | 2,832 | 7,158 | 9,656 | 12,171 |
+| [bindery-cli](https://pypi.org/project/bindery-cli/) | PyPI | 2,608 | 8,354 | 13,767 | 16,173 |
+| [lattice-music](https://pypi.org/project/lattice-music/) | PyPI | 323 | 2,030 | 3,393 | 4,379 |
+| [calibrequarry](https://pypi.org/project/calibrequarry/) | PyPI | 2,544 | 8,985 | 17,109 | 20,278 |
+| [cquarry](https://pypi.org/project/cquarry/) | PyPI | 2,271 | 7,213 | 9,695 | 12,230 |
 
 ## The record
 
@@ -131,6 +131,10 @@ Package downloads from PyPI and crates.io, without mirrors, as of 2026-12-24. Th
 
 #### December 2026
 
+- **12-25 · cquarry 2.21.2** · Preserve OPF metadata and validate catalogue writes
+- **12-25 · cquarry 2.21.1** · Correct search matching and catalogue read edge cases
+- **12-25 · cquarry 2.21.0** · Verify format candidates and report write plans
+- **12-25 · cquarry 2.20.2** · Preserve book files across relayout and trash operations
 - **12-24 · annals 0.9.1** · Warn about stale local release logs
 - **12-24 · bindery-cli 1.26.0** · Structured doctor diagnostics and automation quickstart
 - **12-24 · bindery-cli 1.25.7** · Fix atomic replacement of long filenames
@@ -2293,7 +2297,7 @@ commits that are not this workspace's work.
 | bindery-windows | 1 | 0 | 0 | 0 | 1 | 0 | 0 |
 | calibrequarry-windows | 1 | 0 | 0 | 0 | 1 | 0 | 0 |
 | commonplace-windows | 1 | 0 | 0 | 0 | 1 | 0 | 0 |
-| cquarry | 107 | 107 | 0 | 0 | 0 | 0 | 0 |
+| cquarry | 111 | 111 | 0 | 0 | 0 | 0 | 0 |
 | cquarry-plugins | 45 | 26 | 18 | 0 | 1 | 0 | 0 |
 | crash-course | 19 | 19 | 0 | 0 | 0 | 0 | 0 |
 | dead-reckoning-bookend-preset | 0 | 0 | 0 | 0 | 0 | 0 | - |
