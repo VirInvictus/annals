@@ -8,16 +8,14 @@ remain canonical; this file is a projection, reproducible with
 
 ## The shape of the work
 
-- **53 repositories tracked · 2,513 releases recorded · 7,135 commits, authored by Brandon LaRocque**
+- **51 repositories tracked · 2,157 releases recorded · 6,246 commits, authored by Brandon LaRocque**
 - Span: 2025-08-10 to 2026-12-26
-- This month (2026-12): 550 releases across 21 repos · 907 commits
+- This month (2026-12): 416 releases across 19 repos · 718 commits
 
 | Repository | What it is | Releases | Latest | Last release | Commits | Active since |
 |---|---|---:|---|---|---:|---|
 | [CalibreQuarry](https://github.com/VirInvictus/CalibreQuarry) | CLI toolkit over Calibre's metadata.db: catalogs, stats, audits, parity search, and a pre-import curation screen. | 231 | 5.0.0 | 2026-12-26 | 550 | 2026-03-27 |
 | [bindery-cli](https://github.com/VirInvictus/bindery-cli) | CLI that repairs broken EPUBs with deterministic, epubcheck-gated fixes, atomically and in place inside a Calibre library. | 192 | 1.32.3 | 2026-12-26 | 473 | 2026-06-09 |
-| bindery-release-1.26.0 |  | 179 | 1.26.0 | 2026-12-24 | 446 | 2026-06-09 |
-| bindery-pr279-review |  | 178 | 1.25.7 | 2026-12-24 | 444 | 2026-06-09 |
 | [Atrium](https://github.com/VirInvictus/Atrium) | Native Linux task manager: Org-mode internals, Things 3 / OmniFocus surface, local-first SQLite. | 173 | 0.77.0 | 2026-11-17 | 368 | 2026-05-05 |
 | [Conservatory](https://github.com/VirInvictus/Conservatory) | Calibre for audio: a native library manager that owns and moves music, podcasts, and audiobooks on disk, with a libmpv player. | 173 | 0.10.11 | 2026-12-21 | 317 | 2026-05-27 |
 | [Viaduct](https://github.com/VirInvictus/Viaduct) | Linux port of NetNewsWire: local-first RSS reader, single-writer SQLite, FTS5 search, Inoreader sync. | 135 | 4.6.1 | 2026-12-20 | 300 | 2026-04-19 |
@@ -29,7 +27,7 @@ remain canonical; this file is a projection, reproducible with
 | [opends](https://github.com/VirInvictus/opends) | Open toolkit and bugfix patches for SSI's Dark Sun CRPGs: save inspectors, format extractors, disassemblers, darkfixes. | 85 | darkfix-ds1 0.2.0-beta.7 | 2026-12-26 | 535 | 2026-05-03 |
 | [dragon-agents](https://github.com/VirInvictus/dragon-agents) | Local ZCode plugin of twenty-three read-only research subagents: repo mapping, release audits, CI triage, markets and finance briefs. | 59 | 1.10.6 | 2026-12-22 | 100 | 2026-09-03 |
 | [Hermitage](https://github.com/VirInvictus/Hermitage) | Visually immersive GTK4 gallery browser for Calibre libraries, reading metadata.db read-only; ships a Flatpak. | 47 | 1.8.10 | 2026-12-05 | 129 | 2026-04-10 |
-| cquarry-plugins |  | 45 | 0.23.0 | 2026-12-21 | 53 | 2026-11-23 |
+| cquarry-plugins |  | 46 | 0.23.1 | 2026-12-26 | 54 | 2026-11-23 |
 | [deadbeef-cui](https://github.com/VirInvictus/deadbeef-cui) | Faceted library-browser plugin for DeaDBeeF in the Columns UI style, on medialib and scriptable presets. | 43 | 2.2.1 | 2026-10-22 | 201 | 2026-04-09 |
 | [Quire](https://github.com/VirInvictus/Quire) | Soulver-style notepad calculator for Linux: plain-text sheets where prose and expressions share the page and answers fill a results column. | 39 | 1.11.0 | 2026-12-18 | 140 | 2026-10-05 |
 | [Colophon](https://github.com/VirInvictus/Colophon) | GTK4 statistics viewer for KOReader reading logs; imports a copy of statistics.sqlite3, Cairo charts. | 35 | 2.6.2 | 2026-11-17 | 109 | 2026-07-03 |
@@ -77,42 +75,42 @@ remain canonical; this file is a projection, reproducible with
 | 2025-12 | · | ▇ 19 |
 | 2026-01 | · | ▇ 7 |
 | 2026-03 | ▇ 1 | ▇ 13 |
-| 2026-04 | ▇▇▇ 66 | ▇▇▇▇▇ 373 |
-| 2026-05 | ▇▇▇▇▇▇▇▇▇▇ 197 | ▇▇▇▇▇▇▇ 485 |
-| 2026-06 | ▇▇▇ 57 | ▇▇▇ 236 |
-| 2026-07 | ▇▇▇▇▇▇▇▇ 162 | ▇▇▇▇▇▇▇ 487 |
-| 2026-08 | ▇▇▇▇▇▇▇▇▇▇▇ 216 | ▇▇▇▇▇▇▇▇▇▇▇▇▇ 944 |
-| 2026-09 | ▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇ 399 | ▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇ 1,978 |
-| 2026-10 | ▇▇▇▇▇▇▇▇▇▇▇▇ 236 | ▇▇▇▇▇▇▇▇▇▇▇▇▇ 924 |
-| 2026-11 | ▇▇▇▇▇▇▇▇▇▇▇▇▇ 248 | ▇▇▇▇▇▇▇▇▇▇ 701 |
-| 2026-12 | ▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇ 550 | ▇▇▇▇▇▇▇▇▇▇▇▇▇ 907 |
+| 2026-04 | ▇▇▇▇ 66 | ▇▇▇▇▇▇ 373 |
+| 2026-05 | ▇▇▇▇▇▇▇▇▇▇▇▇▇ 197 | ▇▇▇▇▇▇▇▇ 485 |
+| 2026-06 | ▇▇▇ 43 | ▇▇▇▇ 216 |
+| 2026-07 | ▇▇▇▇▇▇▇▇▇▇ 154 | ▇▇▇▇▇▇▇▇ 475 |
+| 2026-08 | ▇▇▇▇▇▇▇▇▇▇▇ 164 | ▇▇▇▇▇▇▇▇▇▇▇▇▇ 766 |
+| 2026-09 | ▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇ 349 | ▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇ 1,712 |
+| 2026-10 | ▇▇▇▇▇▇▇▇▇▇▇▇▇ 194 | ▇▇▇▇▇▇▇▇▇▇▇▇▇▇ 826 |
+| 2026-11 | ▇▇▇▇▇▇▇▇▇▇▇▇▇ 192 | ▇▇▇▇▇▇▇▇▇ 575 |
+| 2026-12 | ▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇ 416 | ▇▇▇▇▇▇▇▇▇▇▇▇ 718 |
 
 ## The languages
 
-711,581 lines of code · 27 languages · 52 repos
+625,615 lines of code · 27 languages · 50 repos
 
 Code lines measured by `tokei` over each tracked repo's tree: reference clones and fork checkouts (the `[languages]` exclude) never count, and neither do lockfiles or data formats. A snapshot of the trees as they stand, not a measure of authorship pace.
 
 ```
-█████████████████████▓▓▓▓▓▓▓▓▓▓▓▒▒▒░░···
-█ Python 53%  ▓ Rust 28%  ▒ GDScript 7%  ░ C 4%  · other 7%
+███████████████████▓▓▓▓▓▓▓▓▓▓▓▓▓▒▒▒░░···
+█ Python 47%  ▓ Rust 32%  ▒ GDScript 8%  ░ C 5%  · other 8%
 ```
 
 | Language | Share | Code lines | Repos |
 |---|---|---:|---:|
-| Python | ▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇ 53.5% | 380,474 | 27 |
-| Rust | ▇▇▇▇▇▇▇▇▇▇▇▇ 28.1% | 200,201 | 13 |
-| GDScript | ▇▇▇ 7.0% | 49,568 | 6 |
-| C | ▇▇ 4.3% | 30,541 | 2 |
-| Lua | ▇▇ 4.1% | 29,023 | 6 |
-| CSS | ▇ 0.9% | 6,255 | 6 |
+| Python | ▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇ 47.1% | 294,536 | 25 |
+| Rust | ▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇ 32.0% | 200,201 | 13 |
+| GDScript | ▇▇▇▇ 7.9% | 49,568 | 6 |
+| C | ▇▇ 4.9% | 30,541 | 2 |
+| Lua | ▇▇ 4.6% | 29,023 | 6 |
+| CSS | ▇ 1.0% | 6,255 | 6 |
 | Autoconf | ▇ 0.5% | 3,420 | 4 |
-| Emacs Lisp | ▇ 0.3% | 2,320 | 2 |
-| Ruby | ▇ 0.3% | 2,315 | 1 |
-| Shell | ▇ 0.2% | 1,339 | 12 |
+| Emacs Lisp | ▇ 0.4% | 2,320 | 2 |
+| Ruby | ▇ 0.4% | 2,315 | 1 |
+| Shell | ▇ 0.2% | 1,311 | 10 |
 | C Header | ▇ 0.2% | 1,204 | 4 |
 | SQL | ▇ 0.2% | 1,085 | 3 |
-| other | ▇ 0.5% | 3,836 | - |
+| other | ▇ 0.6% | 3,836 | - |
 
 ## Adoption
 
@@ -150,6 +148,7 @@ Package downloads from PyPI and crates.io, without mirrors, as of 2026-12-25. Th
 - **12-26 · cquarry 2.23.0** · Add catalogue snapshot diffs and OPF contributor evidence
 - **12-26 · cquarry 2.22.0** · Add dependency-aware virtual library management and analytics
 - **12-26 · cquarry 2.21.3** · Verify installed wheels and repair the integration guide
+- **12-26 · cquarry-plugins 0.23.1** · Prevent unsafe plugin writes and misleading export results
 - **12-26 · lattice-music 6.12.1** · Verify exact bytes and block late collisions in flac2opus
 - **12-26 · opends darkfix-ds1 0.2.0-beta.7** · Make the final-battle edit an option
 - **12-26 · opends opends 0.2.0** · Find sibling tools and pass paths safely
@@ -180,9 +179,6 @@ Package downloads from PyPI and crates.io, without mirrors, as of 2026-12-25. Th
 - **12-24 · annals 0.9.1** · Warn about stale local release logs
 - **12-24 · bindery-cli 1.26.0** · Structured doctor diagnostics and automation quickstart
 - **12-24 · bindery-cli 1.25.7** · Fix atomic replacement of long filenames
-- **12-24 · bindery-pr279-review 1.25.7** · Fix atomic replacement of long filenames
-- **12-24 · bindery-release-1.26.0 1.26.0** · Structured doctor diagnostics and automation quickstart
-- **12-24 · bindery-release-1.26.0 1.25.7** · Fix atomic replacement of long filenames
 - **12-23 · cquarry 2.20.1** · Safe list_union template evaluation
 - **12-23 · opends xmi2mid 0.1.2** · Raise `XmiError` with the offset for truncated `TIMB`, `RBRN`, meta, SysEx, and channel events instead of a raw `struct.error`, an `IndexError`, or a corrupt SMF track whose meta length exceeds its data (#88).
 - **12-22 · 2-kobo-style-sleepscreen-banner-prettified 2.3.0** · Add live banner preview and dark-card night-mode polarity
@@ -200,18 +196,6 @@ Package downloads from PyPI and crates.io, without mirrors, as of 2026-12-25. Th
 - **12-22 · bindery-cli 1.25.3** · Preserve embedded media and XML literals during watermark removal
 - **12-22 · bindery-cli 1.25.2** · Preserve DTD entities and repair spaced void tags
 - **12-22 · bindery-cli 1.25.1** · Protect the Calibre catalog from fast-sweep output
-- **12-22 · bindery-pr279-review 1.25.6** · Fix audit URI, tocdrift, and duplicate-entry reporting; bump vir-tui floor
-- **12-22 · bindery-pr279-review 1.25.5** · Fix OPF pass ordering, comment shielding, and transform edge cases
-- **12-22 · bindery-pr279-review 1.25.4** · Harden archive, oracle, and evidence handling
-- **12-22 · bindery-pr279-review 1.25.3** · Preserve embedded media and XML literals during watermark removal
-- **12-22 · bindery-pr279-review 1.25.2** · Preserve DTD entities and repair spaced void tags
-- **12-22 · bindery-pr279-review 1.25.1** · Protect the Calibre catalog from fast-sweep output
-- **12-22 · bindery-release-1.26.0 1.25.6** · Fix audit URI, tocdrift, and duplicate-entry reporting; bump vir-tui floor
-- **12-22 · bindery-release-1.26.0 1.25.5** · Fix OPF pass ordering, comment shielding, and transform edge cases
-- **12-22 · bindery-release-1.26.0 1.25.4** · Harden archive, oracle, and evidence handling
-- **12-22 · bindery-release-1.26.0 1.25.3** · Preserve embedded media and XML literals during watermark removal
-- **12-22 · bindery-release-1.26.0 1.25.2** · Preserve DTD entities and repair spaced void tags
-- **12-22 · bindery-release-1.26.0 1.25.1** · Protect the Calibre catalog from fast-sweep output
 - **12-22 · cquarry 2.20.0** · Composable queries, OPF diagnostics, and the consolidation pass
 - **12-22 · cquarry 2.19.4** · Write-edge value and preview parity fixes
 - **12-22 · cquarry 2.19.3** · OPF round-trip and recovery integrity
@@ -258,26 +242,6 @@ Package downloads from PyPI and crates.io, without mirrors, as of 2026-12-25. Th
 - **12-20 · bindery-cli 1.23.2** · Share the measured-residual rule and document equal residuals
 - **12-20 · bindery-cli 1.23.1** · Quote fast-sweep CSV paths and report unreadable audit files
 - **12-20 · bindery-cli 1.23.0** · Refuse report collisions and stage forced repair copies
-- **12-20 · bindery-pr279-review 1.25.0** · Bounded validator evidence on rejected repairs
-- **12-20 · bindery-pr279-review 1.24.5** · Correct guard and fast-sweep paths; sync contributor docs
-- **12-20 · bindery-pr279-review 1.24.4** · Stop DTD text rewrites and NCX UID corruption in the repair core
-- **12-20 · bindery-pr279-review 1.24.3** · Guard report destinations against library state and census inputs
-- **12-20 · bindery-pr279-review 1.24.2** · Bump the cquarry floor to 2.18.0
-- **12-20 · bindery-pr279-review 1.24.1** · Rebuild the plugin ZIP byte-identically
-- **12-20 · bindery-pr279-review 1.24.0** · Doctor diagnoses undiscoverable EPUBCheck JARs; the ZIP setup route documented
-- **12-20 · bindery-pr279-review 1.23.2** · Share the measured-residual rule and document equal residuals
-- **12-20 · bindery-pr279-review 1.23.1** · Quote fast-sweep CSV paths and report unreadable audit files
-- **12-20 · bindery-pr279-review 1.23.0** · Refuse report collisions and stage forced repair copies
-- **12-20 · bindery-release-1.26.0 1.25.0** · Bounded validator evidence on rejected repairs
-- **12-20 · bindery-release-1.26.0 1.24.5** · Correct guard and fast-sweep paths; sync contributor docs
-- **12-20 · bindery-release-1.26.0 1.24.4** · Stop DTD text rewrites and NCX UID corruption in the repair core
-- **12-20 · bindery-release-1.26.0 1.24.3** · Guard report destinations against library state and census inputs
-- **12-20 · bindery-release-1.26.0 1.24.2** · Bump the cquarry floor to 2.18.0
-- **12-20 · bindery-release-1.26.0 1.24.1** · Rebuild the plugin ZIP byte-identically
-- **12-20 · bindery-release-1.26.0 1.24.0** · Doctor diagnoses undiscoverable EPUBCheck JARs; the ZIP setup route documented
-- **12-20 · bindery-release-1.26.0 1.23.2** · Share the measured-residual rule and document equal residuals
-- **12-20 · bindery-release-1.26.0 1.23.1** · Quote fast-sweep CSV paths and report unreadable audit files
-- **12-20 · bindery-release-1.26.0 1.23.0** · Refuse report collisions and stage forced repair copies
 - **12-20 · cquarry 2.19.0** · Write-path safety, recovery reporting, and export budget fixes
 - **12-20 · cquarry 2.18.0** · Audit enhancements, split test suites, and package metadata
 - **12-20 · cquarry 2.17.2** · Write, read, and docs fix sweep
@@ -294,8 +258,6 @@ Package downloads from PyPI and crates.io, without mirrors, as of 2026-12-25. Th
 - **12-19 · CalibreQuarry 4.22.0** · Native annotations and notes surfaces on the shipped engine tiers (issue #188
 - **12-19 · CalibreQuarry 4.21.0** · The notes.db write seam behind the write rails (issue #113 seam 3
 - **12-19 · bindery-cli 1.22.1** · Extend the #62 residual rule to equal repair records
-- **12-19 · bindery-pr279-review 1.22.1** · Extend the #62 residual rule to equal repair records
-- **12-19 · bindery-release-1.26.0 1.22.1** · Extend the #62 residual rule to equal repair records
 - **12-19 · cquarry 2.17.1** · Trash containment, batch rollback, and recovery-integrity hotfixes
 - **12-19 · cquarry 2.17.0** · Real book scoping for the annotation reindex
 - **12-19 · cquarry 2.16.0** · Public book-directory reader on the write handle
@@ -351,16 +313,6 @@ Package downloads from PyPI and crates.io, without mirrors, as of 2026-12-25. Th
 - **12-18 · bindery-cli 1.21.1** · Retire the audit's raw metadata.db queries
 - **12-18 · bindery-cli 1.21.0** · Keep name-anchor note links when stripping broken anchors
 - **12-18 · bindery-cli 1.20.1** · Preflight the format-stem guard before placing the file
-- **12-18 · bindery-pr279-review 1.22.0** · Record occurrence counts beside the oracle's aggregated counts
-- **12-18 · bindery-pr279-review 1.21.2** · Install through cquarry's transactional format APIs
-- **12-18 · bindery-pr279-review 1.21.1** · Retire the audit's raw metadata.db queries
-- **12-18 · bindery-pr279-review 1.21.0** · Keep name-anchor note links when stripping broken anchors
-- **12-18 · bindery-pr279-review 1.20.1** · Preflight the format-stem guard before placing the file
-- **12-18 · bindery-release-1.26.0 1.22.0** · Record occurrence counts beside the oracle's aggregated counts
-- **12-18 · bindery-release-1.26.0 1.21.2** · Install through cquarry's transactional format APIs
-- **12-18 · bindery-release-1.26.0 1.21.1** · Retire the audit's raw metadata.db queries
-- **12-18 · bindery-release-1.26.0 1.21.0** · Keep name-anchor note links when stripping broken anchors
-- **12-18 · bindery-release-1.26.0 1.20.1** · Preflight the format-stem guard before placing the file
 - **12-18 · cquarry 2.15.0** · Opt-in notes sidecar writer through Calibre's own notes API
 - **12-18 · cquarry 2.14.0** · Public write-handle format-path reader and an adopt-untracked add mode
 - **12-18 · cquarry 2.13.0** · One-query sidecar path index for the OPF drift lane
@@ -415,22 +367,6 @@ Package downloads from PyPI and crates.io, without mirrors, as of 2026-12-25. Th
 - **12-15 · bindery-cli 1.18.0** · Repair EPUB 2 blockquote and table markup
 - **12-15 · bindery-cli 1.17.0** · Replace catalogue EPUBs transactionally
 - **12-15 · bindery-cli 1.16.1** · Fix EPUB 2 captions and contamination advisories
-- **12-15 · bindery-pr279-review 1.20.0** · Retry rejected single-book repairs with fewer flags
-- **12-15 · bindery-pr279-review 1.19.1** · Share validator discovery and census code
-- **12-15 · bindery-pr279-review 1.19.0** · Recover document titles and broken local links
-- **12-15 · bindery-pr279-review 1.18.2** · Share reference rewriting across repair passes
-- **12-15 · bindery-pr279-review 1.18.1** · Use one registry for audit analyzers
-- **12-15 · bindery-pr279-review 1.18.0** · Repair EPUB 2 blockquote and table markup
-- **12-15 · bindery-pr279-review 1.17.0** · Replace catalogue EPUBs transactionally
-- **12-15 · bindery-pr279-review 1.16.1** · Fix EPUB 2 captions and contamination advisories
-- **12-15 · bindery-release-1.26.0 1.20.0** · Retry rejected single-book repairs with fewer flags
-- **12-15 · bindery-release-1.26.0 1.19.1** · Share validator discovery and census code
-- **12-15 · bindery-release-1.26.0 1.19.0** · Recover document titles and broken local links
-- **12-15 · bindery-release-1.26.0 1.18.2** · Share reference rewriting across repair passes
-- **12-15 · bindery-release-1.26.0 1.18.1** · Use one registry for audit analyzers
-- **12-15 · bindery-release-1.26.0 1.18.0** · Repair EPUB 2 blockquote and table markup
-- **12-15 · bindery-release-1.26.0 1.17.0** · Replace catalogue EPUBs transactionally
-- **12-15 · bindery-release-1.26.0 1.16.1** · Fix EPUB 2 captions and contamination advisories
 - **12-15 · cquarry 2.3.0** · Expand catalogue reads, notes export, trash inspection, and duplicate grouping
 - **12-15 · cquarry 2.2.0** · Add compiled search queries, virtual library CRUD, and deprecations
 - **12-15 · cquarry 2.1.5** · Reduce search scans and reconcile the API guides
@@ -453,28 +389,6 @@ Package downloads from PyPI and crates.io, without mirrors, as of 2026-12-25. Th
 - **12-13 · bindery-cli 1.9.11** · Keep validator counts accurate and clean up failed runs
 - **12-13 · bindery-cli 1.9.10** · Report accessibility findings and preserve audit exit codes
 - **12-13 · bindery-cli 1.9.9** · Strengthen compatibility checks and refresh the Calibre lock
-- **12-13 · bindery-pr279-review 1.16.0** · Repair unambiguous spine references and verify the EPUB corpus
-- **12-13 · bindery-pr279-review 1.15.0** · Repair case-colliding paths and missing local CSS imports
-- **12-13 · bindery-pr279-review 1.14.0** · Repair SVG XLink and scripted properties
-- **12-13 · bindery-pr279-review 1.13.0** · Normalize EPUB encodings and ZIP compression
-- **12-13 · bindery-pr279-review 1.12.0** · Repair package identifiers and remove unused package self-references
-- **12-13 · bindery-pr279-review 1.11.0** · Repair package and container metadata without dropping renditions
-- **12-13 · bindery-pr279-review 1.10.0** · Improve repair previews and command diagnostics
-- **12-13 · bindery-pr279-review 1.9.12** · Keep EPUB reference repairs and plugin imports consistent
-- **12-13 · bindery-pr279-review 1.9.11** · Keep validator counts accurate and clean up failed runs
-- **12-13 · bindery-pr279-review 1.9.10** · Report accessibility findings and preserve audit exit codes
-- **12-13 · bindery-pr279-review 1.9.9** · Strengthen compatibility checks and refresh the Calibre lock
-- **12-13 · bindery-release-1.26.0 1.16.0** · Repair unambiguous spine references and verify the EPUB corpus
-- **12-13 · bindery-release-1.26.0 1.15.0** · Repair case-colliding paths and missing local CSS imports
-- **12-13 · bindery-release-1.26.0 1.14.0** · Repair SVG XLink and scripted properties
-- **12-13 · bindery-release-1.26.0 1.13.0** · Normalize EPUB encodings and ZIP compression
-- **12-13 · bindery-release-1.26.0 1.12.0** · Repair package identifiers and remove unused package self-references
-- **12-13 · bindery-release-1.26.0 1.11.0** · Repair package and container metadata without dropping renditions
-- **12-13 · bindery-release-1.26.0 1.10.0** · Improve repair previews and command diagnostics
-- **12-13 · bindery-release-1.26.0 1.9.12** · Keep EPUB reference repairs and plugin imports consistent
-- **12-13 · bindery-release-1.26.0 1.9.11** · Keep validator counts accurate and clean up failed runs
-- **12-13 · bindery-release-1.26.0 1.9.10** · Report accessibility findings and preserve audit exit codes
-- **12-13 · bindery-release-1.26.0 1.9.9** · Strengthen compatibility checks and refresh the Calibre lock
 - **12-13 · cquarry 2.1.1** · Keep JPEG cover dimensions within the first image
 - **12-13 · cquarry-plugins 0.16.2** · Skip malformed JPEG dimensions in plugin cover checks
 - **12-13 · cquarry-plugins 0.16.1** · Batch plugin scans and remove unused code
@@ -501,8 +415,6 @@ Package downloads from PyPI and crates.io, without mirrors, as of 2026-12-25. Th
 - **12-12 · Framework 1.0.5** · Harden DjVu, MOBI and PDF parsing
 - **12-12 · Framework 1.0.4** · Make rendering and search teardown safe
 - **12-12 · bindery-cli 1.9.8** · Preserve audit counts and report remaining validation errors
-- **12-12 · bindery-pr279-review 1.9.8** · Preserve audit counts and report remaining validation errors
-- **12-12 · bindery-release-1.26.0 1.9.8** · Preserve audit counts and report remaining validation errors
 - **12-12 · cquarry 2.1.0** · Add mixed sorting, note attachments, and typed packaging
 - **12-12 · cquarry 2.0.6** · Consolidate snapshot and entity resolution
 - **12-12 · cquarry 2.0.5** · Reduce catalogue scan and search overhead
@@ -527,20 +439,6 @@ Package downloads from PyPI and crates.io, without mirrors, as of 2026-12-25. Th
 - **12-11 · bindery-cli 1.9.3** · Preserve live navigation and page targets during cleanup
 - **12-11 · bindery-cli 1.9.2** · Keep XML comments and multiline attributes out of repair decisions
 - **12-11 · bindery-cli 1.9.1** · Warn before lossy library writes and handle report errors cleanly
-- **12-11 · bindery-pr279-review 1.9.7** · Preserve EPUB reading order and alternate renditions
-- **12-11 · bindery-pr279-review 1.9.6** · Preserve authored EPUB examples and infer manifest properties from markup
-- **12-11 · bindery-pr279-review 1.9.5** · Document the shipped commands and audit findings
-- **12-11 · bindery-pr279-review 1.9.4** · Keep references intact when renaming assets and cleaning markup
-- **12-11 · bindery-pr279-review 1.9.3** · Preserve live navigation and page targets during cleanup
-- **12-11 · bindery-pr279-review 1.9.2** · Keep XML comments and multiline attributes out of repair decisions
-- **12-11 · bindery-pr279-review 1.9.1** · Warn before lossy library writes and handle report errors cleanly
-- **12-11 · bindery-release-1.26.0 1.9.7** · Preserve EPUB reading order and alternate renditions
-- **12-11 · bindery-release-1.26.0 1.9.6** · Preserve authored EPUB examples and infer manifest properties from markup
-- **12-11 · bindery-release-1.26.0 1.9.5** · Document the shipped commands and audit findings
-- **12-11 · bindery-release-1.26.0 1.9.4** · Keep references intact when renaming assets and cleaning markup
-- **12-11 · bindery-release-1.26.0 1.9.3** · Preserve live navigation and page targets during cleanup
-- **12-11 · bindery-release-1.26.0 1.9.2** · Keep XML comments and multiline attributes out of repair decisions
-- **12-11 · bindery-release-1.26.0 1.9.1** · Warn before lossy library writes and handle report errors cleanly
 - **12-10 · CalibreQuarry 4.1.6** · Require safer cquarry database and file writes
 - **12-10 · CalibreQuarry 4.1.5** · Preserve book files during reconciliation and stamping
 - **12-10 · CalibreQuarry 4.1.4** · Fix CLI routing and database recovery
@@ -571,24 +469,6 @@ Package downloads from PyPI and crates.io, without mirrors, as of 2026-12-25. Th
 - **12-04 · bindery-cli 1.7.1** · Repair reports share their fields and EPUB tests share their fixtures
 - **12-04 · bindery-cli 1.7.0** · Fast sweeps can compare epubcheck with epubveri
 - **12-04 · bindery-cli 1.6.1** · Placeholder titles stay quiet and mislabeled images get their extensions back
-- **12-04 · bindery-pr279-review 1.9.0** · Observe uses the selected validator and compares findings between engines
-- **12-04 · bindery-pr279-review 1.8.0** · epubveri is an optional repair oracle
-- **12-04 · bindery-pr279-review 1.7.5** · The anchor census and archive writer use the same prepared document
-- **12-04 · bindery-pr279-review 1.7.4** · Overlapping repairs reuse source text reads
-- **12-04 · bindery-pr279-review 1.7.3** · Repair flag selection and acceptance share one inventory
-- **12-04 · bindery-pr279-review 1.7.2** · The CLI and Calibre plugin share the epubcheck comparison
-- **12-04 · bindery-pr279-review 1.7.1** · Repair reports share their fields and EPUB tests share their fixtures
-- **12-04 · bindery-pr279-review 1.7.0** · Fast sweeps can compare epubcheck with epubveri
-- **12-04 · bindery-pr279-review 1.6.1** · Placeholder titles stay quiet and mislabeled images get their extensions back
-- **12-04 · bindery-release-1.26.0 1.9.0** · Observe uses the selected validator and compares findings between engines
-- **12-04 · bindery-release-1.26.0 1.8.0** · epubveri is an optional repair oracle
-- **12-04 · bindery-release-1.26.0 1.7.5** · The anchor census and archive writer use the same prepared document
-- **12-04 · bindery-release-1.26.0 1.7.4** · Overlapping repairs reuse source text reads
-- **12-04 · bindery-release-1.26.0 1.7.3** · Repair flag selection and acceptance share one inventory
-- **12-04 · bindery-release-1.26.0 1.7.2** · The CLI and Calibre plugin share the epubcheck comparison
-- **12-04 · bindery-release-1.26.0 1.7.1** · Repair reports share their fields and EPUB tests share their fixtures
-- **12-04 · bindery-release-1.26.0 1.7.0** · Fast sweeps can compare epubcheck with epubveri
-- **12-04 · bindery-release-1.26.0 1.6.1** · Placeholder titles stay quiet and mislabeled images get their extensions back
 - **12-04 · cquarry 1.34.0** · Add `WritableCalibreDB.update_path(book_id)` for repairing a book's catalogued directory and format names from its current metadata (CalibreQuarry #113).
 - **12-04 · cquarry-plugins 0.13.0** · Released 2026-12-04.
 - **12-04 · dragon-agents codex 0.1.0** · Native Codex research roles and routing
@@ -619,12 +499,6 @@ Package downloads from PyPI and crates.io, without mirrors, as of 2026-12-25. Th
 - **12-02 · bindery-cli 1.6.0** · The OPF-hygiene flags, an advisory accessibility lens, and a window into the diff
 - **12-02 · bindery-cli 1.5.0** · The resource graph sees the whole book, and a renamed id stops stranding its accessibility references
 - **12-02 · bindery-cli 1.4.0** · The sweep folds into the tool, the styling gets one surface, and the hot loops stop rescanning
-- **12-02 · bindery-pr279-review 1.6.0** · The OPF-hygiene flags, an advisory accessibility lens, and a window into the diff
-- **12-02 · bindery-pr279-review 1.5.0** · The resource graph sees the whole book, and a renamed id stops stranding its accessibility references
-- **12-02 · bindery-pr279-review 1.4.0** · The sweep folds into the tool, the styling gets one surface, and the hot loops stop rescanning
-- **12-02 · bindery-release-1.26.0 1.6.0** · The OPF-hygiene flags, an advisory accessibility lens, and a window into the diff
-- **12-02 · bindery-release-1.26.0 1.5.0** · The resource graph sees the whole book, and a renamed id stops stranding its accessibility references
-- **12-02 · bindery-release-1.26.0 1.4.0** · The sweep folds into the tool, the styling gets one surface, and the hot loops stop rescanning
 - **12-02 · cquarry-plugins 0.7.0** · Released 2026-12-02. Resolves issues #7 and #9 (`extract_isbn` 0.4.0, `find_duplicates` 0.6.0, `quality_check` 0.7.0).
 - **12-02 · cquarry-plugins 0.6.0** · Released 2026-12-02. Resolves issue #6 and the in-repo items of issue #5 (`extract_isbn` 0.3.0, `find_duplicates` 0.5.0, `quality_check` 0.6.0).
 - **12-02 · cquarry-plugins 0.5.4** · Released 2026-12-02. Fixes issues #2 and #3 in `quality_check` (manifest 0.5.2).
@@ -647,16 +521,6 @@ Package downloads from PyPI and crates.io, without mirrors, as of 2026-12-25. Th
 - **12-01 · bindery-cli 1.3.3** · The oracle budget survives a slow book, and the detectors read the real formats
 - **12-01 · bindery-cli 1.3.2** · The sweep reports what it measured, and the acceptance bars hold their order
 - **12-01 · bindery-cli 1.3.1** · The default pass keeps its text, the scope flag keeps its scope, and backups keep their books
-- **12-01 · bindery-pr279-review 1.3.5** · The rename rewrite escapes the ampersands its rebuilt references carry
-- **12-01 · bindery-pr279-review 1.3.4** · Extensionless spine documents count as prose, and the dependency floors move
-- **12-01 · bindery-pr279-review 1.3.3** · The oracle budget survives a slow book, and the detectors read the real formats
-- **12-01 · bindery-pr279-review 1.3.2** · The sweep reports what it measured, and the acceptance bars hold their order
-- **12-01 · bindery-pr279-review 1.3.1** · The default pass keeps its text, the scope flag keeps its scope, and backups keep their books
-- **12-01 · bindery-release-1.26.0 1.3.5** · The rename rewrite escapes the ampersands its rebuilt references carry
-- **12-01 · bindery-release-1.26.0 1.3.4** · Extensionless spine documents count as prose, and the dependency floors move
-- **12-01 · bindery-release-1.26.0 1.3.3** · The oracle budget survives a slow book, and the detectors read the real formats
-- **12-01 · bindery-release-1.26.0 1.3.2** · The sweep reports what it measured, and the acceptance bars hold their order
-- **12-01 · bindery-release-1.26.0 1.3.1** · The default pass keeps its text, the scope flag keeps its scope, and backups keep their books
 - **12-01 · cquarry 1.32.0** · Issue #35 completion and #36 module decomposition
 - **12-01 · cquarry 1.31.0** · The deepening wave (issues #36 remainder, #35 first tranche)
 - **12-01 · cquarry 1.30.0** · The scale wave (issues #31, #36)
@@ -694,18 +558,6 @@ Package downloads from PyPI and crates.io, without mirrors, as of 2026-12-25. Th
 - **11-30 · bindery-cli 1.2.12** · The known-limitations release: five rewrites stop leaving their scope
 - **11-30 · bindery-cli 1.2.11** · The audit battery's library mode tells the truth about unreadable books
 - **11-30 · bindery-cli 1.2.10** · The backup ring copies first, an equal repair writes nothing, and a failed census refuses
-- **11-30 · bindery-pr279-review 1.3.0** · The intake pipeline sees page scans, asks the right consent, and reads EPUB 3 identifiers
-- **11-30 · bindery-pr279-review 1.2.14** · The rename composition: one layout, checked where it is written
-- **11-30 · bindery-pr279-review 1.2.13** · Foreign content stays foreign, and the strip reads documents by name
-- **11-30 · bindery-pr279-review 1.2.12** · The known-limitations release: five rewrites stop leaving their scope
-- **11-30 · bindery-pr279-review 1.2.11** · The audit battery's library mode tells the truth about unreadable books
-- **11-30 · bindery-pr279-review 1.2.10** · The backup ring copies first, an equal repair writes nothing, and a failed census refuses
-- **11-30 · bindery-release-1.26.0 1.3.0** · The intake pipeline sees page scans, asks the right consent, and reads EPUB 3 identifiers
-- **11-30 · bindery-release-1.26.0 1.2.14** · The rename composition: one layout, checked where it is written
-- **11-30 · bindery-release-1.26.0 1.2.13** · Foreign content stays foreign, and the strip reads documents by name
-- **11-30 · bindery-release-1.26.0 1.2.12** · The known-limitations release: five rewrites stop leaving their scope
-- **11-30 · bindery-release-1.26.0 1.2.11** · The audit battery's library mode tells the truth about unreadable books
-- **11-30 · bindery-release-1.26.0 1.2.10** · The backup ring copies first, an equal repair writes nothing, and a failed census refuses
 - **11-30 · cquarry 1.29.5** · The batch-semantics wave (issues #16, #18)
 - **11-30 · cquarry 1.29.4** · The write-side surgical wave (issues #17, #19)
 - **11-30 · cquarry 1.29.3** · The read-side wave (issues #20-#23)
@@ -720,10 +572,6 @@ Package downloads from PyPI and crates.io, without mirrors, as of 2026-12-25. Th
 - **11-24 · CalibreQuarry 3.95.0** · The plugin API contract grows to 2: the per-plugin config seam
 - **11-24 · bindery-cli 1.2.9** · The docs pass: one flag reference, a spec without history, a README that is the manual
 - **11-24 · bindery-cli 1.2.8** · The stub drop's existence set reaches the prune: links into dropped stubs read as absent (the Goldfinger ten)
-- **11-24 · bindery-pr279-review 1.2.9** · The docs pass: one flag reference, a spec without history, a README that is the manual
-- **11-24 · bindery-pr279-review 1.2.8** · The stub drop's existence set reaches the prune: links into dropped stubs read as absent (the Goldfinger ten)
-- **11-24 · bindery-release-1.26.0 1.2.9** · The docs pass: one flag reference, a spec without history, a README that is the manual
-- **11-24 · bindery-release-1.26.0 1.2.8** · The stub drop's existence set reaches the prune: links into dropped stubs read as absent (the Goldfinger ten)
 - **11-24 · cquarry-plugins 0.5.2** · TESTS: the quality_check suite's own `_load_plugin` helper never registered the loaded module in sys.modules before exec_module -- the harness's loader does exactly that, and a multi-file package's relative imports resolve their parent THROUGH sys.modules, so the suite failed to import wherever the harness's registration hadn't already primed the name.
 - **11-24 · cquarry-plugins 0.5.1** · ERRATUM for v0.5.0, found by the dogfood drill the moment the package loaded outside its repository root: the package's imports were ABSOLUTE (`from quality_check import ...`), which only resolve when the repo root happens to be on sys.path -- everywhere else the battery died with ModuleNotFoundError before the first check ran.
 - **11-24 · cquarry-plugins 0.5.0** · The quality_check port lands (Phase 3): the battery as a multi-file package riding host 3.96.0's package loader (api_version 3, floor calibrequarry >= 3.96.1).
@@ -734,8 +582,6 @@ Package downloads from PyPI and crates.io, without mirrors, as of 2026-12-25. Th
 - **11-23 · CalibreQuarry 3.94.0** · The plugin system host (Phase 21): git-sourced plugins over a registry
 - **11-23 · Viaduct 4.4.4** · Reddit feeds stop getting fetched
 - **11-23 · bindery-cli 1.2.7** · The EPUB2 fixes read a prefixed package, image carriers keep their placeholder text, and every prune drops the guide references it orphans (the Morimoto cookbook)
-- **11-23 · bindery-pr279-review 1.2.7** · The EPUB2 fixes read a prefixed package, image carriers keep their placeholder text, and every prune drops the guide references it orphans (the Morimoto cookbook)
-- **11-23 · bindery-release-1.26.0 1.2.7** · The EPUB2 fixes read a prefixed package, image carriers keep their placeholder text, and every prune drops the guide references it orphans (the Morimoto cookbook)
 - **11-23 · cquarry-plugins 0.4.2** · CARRIERS: v0.4.1 shipped with the root VERSION still reading 0.4.0 (the bump script updated pyproject and patchnotes but missed the VERSION file and pyproject), and the actions suite's version pin still asserted 0.4.0 -- the version-sync gate caught both, and the release went out anyway, which is exactly the failure mode the gate exists to prevent.
 - **11-23 · cquarry-plugins 0.4.1** · ERRATUM for v0.4.0, whose CI ran red after the tag: the merge verb's fill/union fields plan through seven WriteGate methods (plan_set_authors, plan_add_tags, plan_set_languages, plan_set_rating, plan_set_pubdate, plan_set_publisher, plan_set_comments) that were written but left UNCOMMITTED in the host repo when v0.4.0 shipped, so every merge test failed on the released host (`plan_set_authors` missing).
 - **11-23 · cquarry-plugins 0.4.0** · The find_duplicates actions land (Phase 2's actions half, contract 3): `merge --keeper ID --ids ID,ID [--fields ...]` carries calibre's merge behind the gates -- formats copied into the keeper's directory and registered (a format the keeper already carries stays), the chosen fields fill/union into the keeper (a conflicting identifier is reviewer-visible and never overwritten), and the absorbed rows are removed in the same one-batch transaction; the plan prints in BOTH modes (the plan is the record under --apply too, so a CONFLICT line is never invisible), and the file copies happen outside the batch.
@@ -747,10 +593,6 @@ Package downloads from PyPI and crates.io, without mirrors, as of 2026-12-25. Th
 - **11-22 · lattice-music 6.6.0** · --exportDb: the library hierarchy as a SQLite database
 - **11-21 · bindery-cli 1.2.6** · The strip never takes a document's own numbering (issue #38: Don Juan lost 62 stanza numbers)
 - **11-21 · bindery-cli 1.2.5** · The pagination strip refuses layout it does not own (the All About Cake cookbook)
-- **11-21 · bindery-pr279-review 1.2.6** · The strip never takes a document's own numbering (issue #38: Don Juan lost 62 stanza numbers)
-- **11-21 · bindery-pr279-review 1.2.5** · The pagination strip refuses layout it does not own (the All About Cake cookbook)
-- **11-21 · bindery-release-1.26.0 1.2.6** · The strip never takes a document's own numbering (issue #38: Don Juan lost 62 stanza numbers)
-- **11-21 · bindery-release-1.26.0 1.2.5** · The pagination strip refuses layout it does not own (the All About Cake cookbook)
 - **11-20 · Commonplace 0.6.1** · vir-gtk 1.5.0 adoption: the app-tier quiet-toggle shim is gone; the upstream default now does what it was fighting for.
 - **11-20 · Commonplace 0.6.0** · The app rises, Phases 10-11 of the roadmap: the first GTK4 window, the live list, and the search-field state machine that is the whole reason the port exists.
 - **11-20 · Commonplace 0.5.0** · The CLI arc, Phases 8-9 of the roadmap: the first runnable artifact.
@@ -759,10 +601,6 @@ Package downloads from PyPI and crates.io, without mirrors, as of 2026-12-25. Th
 - **11-20 · Greyfall 0.1.0** · Project Seeded
 - **11-20 · bindery-cli 1.2.4** · The cover analyzer resolves hrefs against the OPF (issue #36)
 - **11-20 · bindery-cli 1.2.3** · The census cap fix: observe against epubcheck 5.4.0
-- **11-20 · bindery-pr279-review 1.2.4** · The cover analyzer resolves hrefs against the OPF (issue #36)
-- **11-20 · bindery-pr279-review 1.2.3** · The census cap fix: observe against epubcheck 5.4.0
-- **11-20 · bindery-release-1.26.0 1.2.4** · The cover analyzer resolves hrefs against the OPF (issue #36)
-- **11-20 · bindery-release-1.26.0 1.2.3** · The census cap fix: observe against epubcheck 5.4.0
 - **11-20 · dragon-agents 1.6.2** · One charter patch from the standing debug-report duty (issue #12): the pixel-judge Bash allowlist gains `magick` (`convert` as the ImageMagick 6 name) so a dispatch can crop a capture region and print channel statistics instead of eyeballing a low-amplitude artifact (recorded live on a phase-10 window acceptance, where the seat could not quantify a faint ghost region because only full-file `identify` was allowlisted).
 - **11-20 · dragon-agents 1.6.1** · Four charter patches from the standing debug-report duty, batched under the 2026-11-13 policy.
 - **11-20 · vir-gtk 1.5.0** · The base sheet's checked default goes quiet: state display stops spending the accent (issue #1).
@@ -790,8 +628,6 @@ Package downloads from PyPI and crates.io, without mirrors, as of 2026-12-25. Th
 - **11-17 · Hearth 0.13.70** · The move-catalog sync test: the drift class both tracker issues exemplified can no longer ride a release.
 - **11-17 · Hearth 0.13.69** · The tracker-close release: issues #1 and #2 re-verified against the tree, their live residuals fixed, and the docs brought to the post-blitz truth.
 - **11-17 · bindery-cli 1.2.2** · The half-spine veto (issue #35): the shell census read the wrong layout
-- **11-17 · bindery-pr279-review 1.2.2** · The half-spine veto (issue #35): the shell census read the wrong layout
-- **11-17 · bindery-release-1.26.0 1.2.2** · The half-spine veto (issue #35): the shell census read the wrong layout
 - **11-17 · dragon-agents 1.3.3** · Two latro charter patches from the standing debug-report duty, batched under the charter-patch policy.
 - **11-17 · opends darkfix-ds1 0.2.0-beta.4** · `darkfix-ds1` v0.2.0-beta.4
 - **11-17 · opends darkfix-ds1 0.2.0-beta.3** · `darkfix-ds1` v0.2.0-beta.3
@@ -819,12 +655,6 @@ Package downloads from PyPI and crates.io, without mirrors, as of 2026-12-25. Th
 - **11-16 · bindery-cli 1.2.1** · The latent-lookbehind cleanup (issue #34)
 - **11-16 · bindery-cli 1.2.0** · The CSS dead-font drop (issue #27)
 - **11-16 · bindery-cli 1.1.1** · The audit batch (issues #28-#33)
-- **11-16 · bindery-pr279-review 1.2.1** · The latent-lookbehind cleanup (issue #34)
-- **11-16 · bindery-pr279-review 1.2.0** · The CSS dead-font drop (issue #27)
-- **11-16 · bindery-pr279-review 1.1.1** · The audit batch (issues #28-#33)
-- **11-16 · bindery-release-1.26.0 1.2.1** · The latent-lookbehind cleanup (issue #34)
-- **11-16 · bindery-release-1.26.0 1.2.0** · The CSS dead-font drop (issue #27)
-- **11-16 · bindery-release-1.26.0 1.1.1** · The audit batch (issues #28-#33)
 - **11-16 · cquarry 1.29.2** · The audit-fix wave (issues #12-#15)
 - **11-16 · dragon-agents 1.3.2** · Two charter patches from dispatch Debug Reports, batched under the charter-patch policy.
 - **11-16 · lattice-music 6.5.0** · The report discipline: every report mode prints to stdout by default
@@ -847,8 +677,6 @@ Package downloads from PyPI and crates.io, without mirrors, as of 2026-12-25. Th
 - **11-09 · CalibreQuarry 3.86.0** · The cquarry 1.29.1 floor: author_sort flip assembly reaches the import path (issue #52)
 - **11-09 · CalibreQuarry 3.85.0** · The duplicate screen judges the placeholder pair instead of refusing it (issue #50)
 - **11-09 · bindery-cli 1.1.0** · The delimiter-damage repair (issue #26)
-- **11-09 · bindery-pr279-review 1.1.0** · The delimiter-damage repair (issue #26)
-- **11-09 · bindery-release-1.26.0 1.1.0** · The delimiter-damage repair (issue #26)
 - **11-09 · cquarry 1.29.1** · The author_sort flip assembly (issue #11)
 - **11-09 · hex 0.23.0** · The money kit, from the economy-doc mining: the currency tables pinned verbatim, the purse line parsed, and the documented money commands one alias away.
 - **11-09 · hex 0.22.0** · Phase 5's offline remainder: the travel annotations, in the shape the data actually supports.
@@ -876,10 +704,6 @@ Package downloads from PyPI and crates.io, without mirrors, as of 2026-12-25. Th
 - **11-05 · Carrel-calibre-web 0.6.48** · The Python 3.15 venv rebuild
 - **11-05 · bindery-cli 1.0.0** · 1.0: the contract is the promise
 - **11-05 · bindery-cli 0.64.0** · --prune-dead-spine: the shell repair
-- **11-05 · bindery-pr279-review 1.0.0** · 1.0: the contract is the promise
-- **11-05 · bindery-pr279-review 0.64.0** · --prune-dead-spine: the shell repair
-- **11-05 · bindery-release-1.26.0 1.0.0** · 1.0: the contract is the promise
-- **11-05 · bindery-release-1.26.0 0.64.0** · --prune-dead-spine: the shell repair
 - **11-05 · cquarry 1.29.0** · The Calibre 9.18 date-search vocabulary
 - **11-05 · hex 0.11.0** · Phase 8's golden-test engine lands, and pays for itself in its first hour: the synthetic layer caught two real shipped bugs in the Quow query builders before it even left the workshop.
 - **11-05 · hex 0.10.0** · Phase 5 slice 2 opens: the written-map people tracker (MDT), the first consumer of GMCP `room.writtenmap`.
@@ -902,24 +726,10 @@ Package downloads from PyPI and crates.io, without mirrors, as of 2026-12-25. Th
 - **11-04 · bindery-cli 0.63.0** · The harvest census: two new flags, the id scope, and the shell detector
 - **11-04 · bindery-cli 0.62.2** · The review batch: the insert-branch fix and the inventories, closed
 - **11-04 · bindery-cli 0.62.1** · --fix-double-colon-tags: the pseudo-tag escape, and the last fatal's repair
-- **11-04 · bindery-pr279-review 0.63.1** · Two single-flag live-verification catches
-- **11-04 · bindery-pr279-review 0.63.0** · The harvest census: two new flags, the id scope, and the shell detector
-- **11-04 · bindery-pr279-review 0.62.2** · The review batch: the insert-branch fix and the inventories, closed
-- **11-04 · bindery-pr279-review 0.62.1** · --fix-double-colon-tags: the pseudo-tag escape, and the last fatal's repair
-- **11-04 · bindery-release-1.26.0 0.63.1** · Two single-flag live-verification catches
-- **11-04 · bindery-release-1.26.0 0.63.0** · The harvest census: two new flags, the id scope, and the shell detector
-- **11-04 · bindery-release-1.26.0 0.62.2** · The review batch: the insert-branch fix and the inventories, closed
-- **11-04 · bindery-release-1.26.0 0.62.1** · --fix-double-colon-tags: the pseudo-tag escape, and the last fatal's repair
 - **11-03 · bindery-cli 0.62.0** · The observatory batch: three predicate repairs and four new flags
 - **11-03 · bindery-cli 0.61.1** · The hex-ref href crash, and the sweep that survives it
-- **11-03 · bindery-pr279-review 0.62.0** · The observatory batch: three predicate repairs and four new flags
-- **11-03 · bindery-pr279-review 0.61.1** · The hex-ref href crash, and the sweep that survives it
-- **11-03 · bindery-release-1.26.0 0.62.0** · The observatory batch: three predicate repairs and four new flags
-- **11-03 · bindery-release-1.26.0 0.61.1** · The hex-ref href crash, and the sweep that survives it
 - **11-02 · CalibreQuarry 3.83.0** · The duplicate screen judges new editions instead of passing silently (issue #48)
 - **11-02 · bindery-cli 0.61.0** · Issue #25: fix-empty-body injects `<p>&#160;</p>`, not bare `&nbsp;`
-- **11-02 · bindery-pr279-review 0.61.0** · Issue #25: fix-empty-body injects `<p>&#160;</p>`, not bare `&nbsp;`
-- **11-02 · bindery-release-1.26.0 0.61.0** · Issue #25: fix-empty-body injects `<p>&#160;</p>`, not bare `&nbsp;`
 - **11-01 · CalibreQuarry 3.82.0** · The audit's corroboration reads the ebook block (issue #47)
 - **11-01 · CalibreQuarry 3.81.0** · The cquarry 1.28.3 floor: covers are cover.jpg-only (issue #46)
 - **11-01 · CalibreQuarry 3.80.0** · `run cover-source`: the coverless-import pipeline as a verb (issue #45)
@@ -927,8 +737,6 @@ Package downloads from PyPI and crates.io, without mirrors, as of 2026-12-25. Th
 - **11-01 · Hermitage 1.8.8** · The Flatpak carries the 1.28.3 contract: the compat sync landed
 - **11-01 · Hermitage 1.8.7** · The cquarry 1.28.3 cover contract: docs truth for the jpg-only reads
 - **11-01 · bindery-cli 0.60.0** · Issue #24: the oracle budget also scales on archive entry count
-- **11-01 · bindery-pr279-review 0.60.0** · Issue #24: the oracle budget also scales on archive entry count
-- **11-01 · bindery-release-1.26.0 0.60.0** · Issue #24: the oracle budget also scales on archive entry count
 - **11-01 · cquarry 1.28.3** · The cover.jpg-only fix (issue #10)
 - **11-01 · opends ovr-carve 0.1.0** · `ovr-carve` v0.1.0
 - **11-01 · opends ovr-map 0.4.0** · `ovr-map` v0.4.0
@@ -945,37 +753,19 @@ Package downloads from PyPI and crates.io, without mirrors, as of 2026-12-25. Th
 - **10-29 · annals 0.4.0** · The audited record and the feed: the record now checks its own completeness against git, publishes as Atom, and its headlines stopped quoting whole paragraphs.
 - **10-29 · cquarry 1.28.2** · The set_format extension-name guard (issue #9)
 - **10-28 · bindery-cli 0.59.0** · Issue #23: the dangling NCX navPoint, pruned and re-sequenced in one gate
-- **10-28 · bindery-pr279-review 0.59.0** · Issue #23: the dangling NCX navPoint, pruned and re-sequenced in one gate
-- **10-28 · bindery-release-1.26.0 0.59.0** · Issue #23: the dangling NCX navPoint, pruned and re-sequenced in one gate
 - **10-27 · annals 0.3.0** · The front-page ledger: the workspace totals now surface on the site's front door, one paragraph above the fold, not only on the patchnotes page.
 - **10-26 · annals 0.2.0** · The parser repair and the public-page grounding: every entry now carries its source's headline, the dashboard says what each repo is, and the page stops handing scrapers the raw email.
 - **10-26 · bindery-cli 0.58.0** · Issues #18-#21: the structural dry run's four rejects, read to the root
-- **10-26 · bindery-pr279-review 0.58.0** · Issues #18-#21: the structural dry run's four rejects, read to the root
-- **10-26 · bindery-release-1.26.0 0.58.0** · Issues #18-#21: the structural dry run's four rejects, read to the root
 - **10-25 · CalibreQuarry 3.75.0** · reconcile: the embed's NCX scar is healed by a third pass and the scars it cannot heal are on the record (issue #37)
 - **10-25 · Viaduct 4.4.1** · plain text renders as HTML
 - **10-25 · bindery-cli 0.57.1** · The prefixed dtb:uid sync: the issue #22 specimen's last finding
 - **10-25 · bindery-cli 0.57.0** · Issue #22: the embed scar's element half, and the end of the silent equal
 - **10-25 · bindery-cli 0.56.0** · The two boxed recipes, built: the OPF-030 wiring and the CSS-007 font half
 - **10-25 · bindery-cli 0.55.0** · The issue batch: the 2026-10-24 surgery's follow-ups, #11 through #16
-- **10-25 · bindery-pr279-review 0.57.1** · The prefixed dtb:uid sync: the issue #22 specimen's last finding
-- **10-25 · bindery-pr279-review 0.57.0** · Issue #22: the embed scar's element half, and the end of the silent equal
-- **10-25 · bindery-pr279-review 0.56.0** · The two boxed recipes, built: the OPF-030 wiring and the CSS-007 font half
-- **10-25 · bindery-pr279-review 0.55.0** · The issue batch: the 2026-10-24 surgery's follow-ups, #11 through #16
-- **10-25 · bindery-release-1.26.0 0.57.1** · The prefixed dtb:uid sync: the issue #22 specimen's last finding
-- **10-25 · bindery-release-1.26.0 0.57.0** · Issue #22: the embed scar's element half, and the end of the silent equal
-- **10-25 · bindery-release-1.26.0 0.56.0** · The two boxed recipes, built: the OPF-030 wiring and the CSS-007 font half
-- **10-25 · bindery-release-1.26.0 0.55.0** · The issue batch: the 2026-10-24 surgery's follow-ups, #11 through #16
 - **10-24 · Viaduct 4.4.0** · the roadmap harvest
 - **10-24 · bindery-cli 0.54.0** · The error-code surgery fixes: the core pass stopped breaking valid books
 - **10-24 · bindery-cli 0.53.1** · The .observe artifact now carries its per-book census rows
 - **10-24 · bindery-cli 0.53.0** · `bindery observe`: the whole-library census, one artifact per run
-- **10-24 · bindery-pr279-review 0.54.0** · The error-code surgery fixes: the core pass stopped breaking valid books
-- **10-24 · bindery-pr279-review 0.53.1** · The .observe artifact now carries its per-book census rows
-- **10-24 · bindery-pr279-review 0.53.0** · `bindery observe`: the whole-library census, one artifact per run
-- **10-24 · bindery-release-1.26.0 0.54.0** · The error-code surgery fixes: the core pass stopped breaking valid books
-- **10-24 · bindery-release-1.26.0 0.53.1** · The .observe artifact now carries its per-book census rows
-- **10-24 · bindery-release-1.26.0 0.53.0** · `bindery observe`: the whole-library census, one artifact per run
 - **10-24 · saforums.koplugin 0.5.4** · One fix from the first v0.5.3 device pass.
 - **10-24 · saforums.koplugin 0.5.3** · Avatars fetch in the background; nothing blocks the reader anymore.
 - **10-24 · saforums.koplugin 0.5.2** · One change over v0.5.1: the avatar pass can no longer freeze the reader.
@@ -1002,20 +792,14 @@ Package downloads from PyPI and crates.io, without mirrors, as of 2026-12-25. Th
 - **10-21 · CalibreQuarry 3.71.0** · The notation-and-initials batch: the duplicate screen reads a 10-form and its 13-form as the ONE edition they are, and a middle initial no longer splits one author in two (issue #33)
 - **10-21 · CalibreQuarry 3.70.0** · The staging-dir batch: phase 1's inventory walk skips a populated completed/ under the vetted root (issue #32)
 - **10-21 · bindery-cli 0.52.0** · The repairer's own prune could destroy the book it was repairing (issue #10)
-- **10-21 · bindery-pr279-review 0.52.0** · The repairer's own prune could destroy the book it was repairing (issue #10)
-- **10-21 · bindery-release-1.26.0 0.52.0** · The repairer's own prune could destroy the book it was repairing (issue #10)
 - **10-17 · CalibreQuarry 3.69.0** · The identifier residual batch: the reconcile diff collapses identifier whitespace on both sides, and the package-slot rewrite no longer skips uuid-typed slots (issue #31)
 - **10-17 · Carrel-calibre-web 0.6.45** · The Continue Reading row retires
 - **10-17 · bindery-cli 0.51.0** · The unbound-prefix repair: the Calibre embed scar comes off the OPF (issue #9)
-- **10-17 · bindery-pr279-review 0.51.0** · The unbound-prefix repair: the Calibre embed scar comes off the OPF (issue #9)
-- **10-17 · bindery-release-1.26.0 0.51.0** · The unbound-prefix repair: the Calibre embed scar comes off the OPF (issue #9)
 - **10-15 · CalibreQuarry 3.68.0** · The duplicate-triage batch: identifier bindings shape-gated, match evidence in every refusal detail, and the wave stamp driver as a tool (issues #28, #29, #30)
 - **10-14 · CalibreQuarry 3.67.0** · The triage batch: machine-format stdout hygiene for the ISBN audit, the fetch-apply seam pinned field-limited, and the provenance stamp proven live (issues #25, #26, #27)
 - **10-14 · CalibreQuarry 3.66.0** · The wave-lessons batch: the research extractor stops being hand-rolled, the PDF stamper heals bad xrefs and arbitrates blind read-backs, and bare-name provenance seeds Z-Lib (issues #21, #22, #23, #24)
 - **10-14 · CalibreQuarry 3.65.0** · The version-skew batch: the scripts self-identify their toolchain, reconcile floors its module, and the read-back arbiters a refused normalization (issue #20)
 - **10-14 · bindery-cli 0.50.0** · The contamination analyzer: fan-bundle cosmetics get reported (issue #8)
-- **10-14 · bindery-pr279-review 0.50.0** · The contamination analyzer: fan-bundle cosmetics get reported (issue #8)
-- **10-14 · bindery-release-1.26.0 0.50.0** · The contamination analyzer: fan-bundle cosmetics get reported (issue #8)
 - **10-13 · CalibreQuarry 3.64.0** · The evening-wave batch: edition-tag stripping, the refusal-split detail, and the preempted-consent record (issues #17, #18, #19)
 - **10-13 · CalibreQuarry 3.63.7** · The duplicate-screen keypair and imprint batch (issue #13)
 - **10-13 · CalibreQuarry 3.63.6** · The unreadable classification fix (issue #15)
@@ -1023,8 +807,6 @@ Package downloads from PyPI and crates.io, without mirrors, as of 2026-12-25. Th
 - **10-13 · Docket 1.0.0** · The fold command cluster: Expand and Collapse Items with their Completely variants and the All By Level pair, keyed to the reference semantics.
 - **10-13 · Docket 0.3.0** · Outline behavior: folding (gutter markers, click to toggle, fold state persisted to a content-hash-keyed sidecar), smart enter with the spec's enter semantics (a project continues with a child task, an empty item exits the list), Tab/Shift-Tab indent, backspace-outdent, duplicate, group, branch moves, paste depth-shifting, Ctrl+D done toggling, and Archive Done on Ctrl+Shift+A, which indents its children under the archive.
 - **10-13 · bindery-cli 0.49.0** · The single-file repair probe writes nothing (issue #7)
-- **10-13 · bindery-pr279-review 0.49.0** · The single-file repair probe writes nothing (issue #7)
-- **10-13 · bindery-release-1.26.0 0.49.0** · The single-file repair probe writes nothing (issue #7)
 - **10-12 · CalibreQuarry 3.63.4** · The cquarry 1.28.0 floor (the entity case-change wave)
 - **10-12 · Docket 0.2.0** · The format engine: the complete document model with the reference classification rules (project colon after the trailing tag run, three task markers, blank lines as empty note items), the tag engine with boundary and escaping rules, and a lossless idempotent writer proven over a fixture corpus of real-world quirks.
 - **10-12 · Docket 0.1.0** · Initial skeleton: two-crate workspace (docket-core engine, docket GTK4 app), spec and roadmap seeded from the public TaskPaper format and search documentation, CI (rustfmt, clippy, tests), and a placeholder logo.
@@ -1103,18 +885,6 @@ Package downloads from PyPI and crates.io, without mirrors, as of 2026-12-25. Th
 - **10-06 · bindery-cli 0.47.2** · The --help-repairs reference keeps argparse's color
 - **10-06 · bindery-cli 0.47.1** · The two-level help: compact grouped --help, full --help-repairs reference
 - **10-06 · bindery-cli 0.47.0** · The intake-wave batch: five repair surfaces from five open issues
-- **10-06 · bindery-pr279-review 0.48.2** · The 12-agent docs audit: README/spec/CLAUDE tell the v0.48 truth
-- **10-06 · bindery-pr279-review 0.48.1** · The 12-agent audit: the exit contracts tell the truth
-- **10-06 · bindery-pr279-review 0.48.0** · The closed-Calibre guard, stated contracts, and --help-json
-- **10-06 · bindery-pr279-review 0.47.2** · The --help-repairs reference keeps argparse's color
-- **10-06 · bindery-pr279-review 0.47.1** · The two-level help: compact grouped --help, full --help-repairs reference
-- **10-06 · bindery-pr279-review 0.47.0** · The intake-wave batch: five repair surfaces from five open issues
-- **10-06 · bindery-release-1.26.0 0.48.2** · The 12-agent docs audit: README/spec/CLAUDE tell the v0.48 truth
-- **10-06 · bindery-release-1.26.0 0.48.1** · The 12-agent audit: the exit contracts tell the truth
-- **10-06 · bindery-release-1.26.0 0.48.0** · The closed-Calibre guard, stated contracts, and --help-json
-- **10-06 · bindery-release-1.26.0 0.47.2** · The --help-repairs reference keeps argparse's color
-- **10-06 · bindery-release-1.26.0 0.47.1** · The two-level help: compact grouped --help, full --help-repairs reference
-- **10-06 · bindery-release-1.26.0 0.47.0** · The intake-wave batch: five repair surfaces from five open issues
 - **10-06 · crash-course 0.17.0** · The city testbed (Brandon's brief: the whole map is buildings, so no matter where we go there are buildings).
 - **10-06 · crash-course 0.16.0** · Phase 13: World I, the airport.
 - **10-06 · deadbeef-cui 2.0.1** · Facet activation now plays from the viewer playlist under shuffle.
@@ -1163,10 +933,6 @@ Package downloads from PyPI and crates.io, without mirrors, as of 2026-12-25. Th
 - **10-02 · Viaduct 4.0.3** · the vir-gtk final-audit wave and sponsorship hooks
 - **10-02 · bindery-cli 0.46.1** · The closing sweep: documentation truth after the 0.46 line
 - **10-02 · bindery-cli 0.46.0** · The last open repair class closes: RSC-016, plus the RepairFlags refactor
-- **10-02 · bindery-pr279-review 0.46.1** · The closing sweep: documentation truth after the 0.46 line
-- **10-02 · bindery-pr279-review 0.46.0** · The last open repair class closes: RSC-016, plus the RepairFlags refactor
-- **10-02 · bindery-release-1.26.0 0.46.1** · The closing sweep: documentation truth after the 0.46 line
-- **10-02 · bindery-release-1.26.0 0.46.0** · The last open repair class closes: RSC-016, plus the RepairFlags refactor
 - **10-02 · cquarry 1.26.1** · The closing sweep: documentation truth after the audit wave
 - **10-02 · cquarry 1.26.0** · The parity audit's fix wave: every confirmed bug and divergence lands
 - **10-02 · cquarry 1.25.0** · The parity program's second release: Phases 16, 17, and 18 land
@@ -1180,8 +946,6 @@ Package downloads from PyPI and crates.io, without mirrors, as of 2026-12-25. Th
 - **09-21 · CalibreQuarry 3.51.0** · The bindery structured-fix records adoption: lossy consent reads data, with a version gate on the PATH binary
 - **09-21 · CalibreQuarry 3.50.0** · The calibre-touched PDF fix: stamp_pdf erases the stale author_sort that failed verify and would have poisoned imports
 - **09-21 · bindery-cli 0.45.0** · The structured fix breakdown in the JSON records
-- **09-21 · bindery-pr279-review 0.45.0** · The structured fix breakdown in the JSON records
-- **09-21 · bindery-release-1.26.0 0.45.0** · The structured fix breakdown in the JSON records
 - **09-20 · dragon-agents 0.2.1** · Maintenance release from the 2026-09-20 setup audit (ci-posture-auditor, doc-drift-auditor, and claim-verifier findings, independently verified). No roster or charter changes.
 - **09-20 · dragon-agents 0.2.0** · Ten new read-only research agents; the roster grows from six to sixteen.
 - **09-19 · lattice-music 5.7.0** · Contract amendment: the package now touches the network in exactly one place.
@@ -1192,24 +956,16 @@ Package downloads from PyPI and crates.io, without mirrors, as of 2026-12-25. Th
 - **09-18 · Catagotchi 4.48.0** · The Curl Comes Down Softly
 - **09-18 · Catagotchi 4.47.0** · The Cat Moves Like a Cat
 - **09-18 · bindery-cli 0.44.1** · Doctor names its interpreter
-- **09-18 · bindery-pr279-review 0.44.1** · Doctor names its interpreter
-- **09-18 · bindery-release-1.26.0 0.44.1** · Doctor names its interpreter
 - **09-18 · deadbeef-cui 2.0.0** · Diagnostics now flow into DeaDBeeF's own log.
 - **09-18 · deadbeef-cui 1.3.8** · The viewer playlist no longer holds stale library data.
 - **09-17 · CalibreQuarry 3.48.0** · The wave-2 refactor and consent batch: one dest-list source, one backup helper, and the lossy consent moves into the manifest
 - **09-17 · bindery-cli 0.44.0** · The wave-2 batch: PKG-010 entry renames, the cover and ToC-drift audit slices, and the roman grammar unified
-- **09-17 · bindery-pr279-review 0.44.0** · The wave-2 batch: PKG-010 entry renames, the cover and ToC-drift audit slices, and the roman grammar unified
-- **09-17 · bindery-release-1.26.0 0.44.0** · The wave-2 batch: PKG-010 entry renames, the cover and ToC-drift audit slices, and the roman grammar unified
 - **09-17 · lattice-music** · no version bump: refactor + tests + a companion script
 - **09-16 · CalibreQuarry 3.47.0** · The engine predicates adopted: identifierless listing, tag-tree rollups, pace year buckets, engine-driven duplicates
 - **09-16 · CalibreQuarry 3.46.0** · The L4 headliners land -- Markdown search results, a machine-readable health digest, a TUI that finally covers the whole read surface, and honest format refusals
 - **09-16 · Framework 1.0.2** · The post-blitz verification release: one real bug, found by launching the app against real books on verification day.
 - **09-16 · bindery-cli 0.43.0** · The stdlib XML hardening: untrusted metadata is bounded and entity-refused, no dependency
 - **09-16 · bindery-cli 0.42.0** · The matcher audit executed: every quote-aware tag matcher hardened
-- **09-16 · bindery-pr279-review 0.43.0** · The stdlib XML hardening: untrusted metadata is bounded and entity-refused, no dependency
-- **09-16 · bindery-pr279-review 0.42.0** · The matcher audit executed: every quote-aware tag matcher hardened
-- **09-16 · bindery-release-1.26.0 0.43.0** · The stdlib XML hardening: untrusted metadata is bounded and entity-refused, no dependency
-- **09-16 · bindery-release-1.26.0 0.42.0** · The matcher audit executed: every quote-aware tag matcher hardened
 - **09-16 · cquarry 1.23.2** · The version guard runs again; every carrier agrees
 - **09-16 · cquarry 1.23.1** · Series clears no longer crash on real libraries
 - **09-16 · deadbeef-cui 1.3.7** · The whole-library facet transition no longer freezes the player.
@@ -1258,10 +1014,6 @@ Package downloads from PyPI and crates.io, without mirrors, as of 2026-12-25. Th
 - **09-15 · Viaduct 4.0.1** · light mode, readable
 - **09-15 · bindery-cli 0.41.1** · The 0.41.0 CPU-spin regression: possessive bounds on the quote-aware tag matchers
 - **09-15 · bindery-cli 0.41.0** · The final-audit blitz: robust analyzers, the stub-docs strip, and a privacy untrack
-- **09-15 · bindery-pr279-review 0.41.1** · The 0.41.0 CPU-spin regression: possessive bounds on the quote-aware tag matchers
-- **09-15 · bindery-pr279-review 0.41.0** · The final-audit blitz: robust analyzers, the stub-docs strip, and a privacy untrack
-- **09-15 · bindery-release-1.26.0 0.41.1** · The 0.41.0 CPU-spin regression: possessive bounds on the quote-aware tag matchers
-- **09-15 · bindery-release-1.26.0 0.41.0** · The final-audit blitz: robust analyzers, the stub-docs strip, and a privacy untrack
 - **09-15 · cquarry 1.23.0** · The final blitz: the integrity family closes, staleness gets cheap, the snapshot turns consistent
 - **09-15 · cquarry 1.22.0** · The precedent-tags read comes home, and the publish path hardens
 - **09-15 · deadbeef-cui 1.3.5** · A user playlist named "Library Viewer" is no longer wiped on every quit.
@@ -1312,8 +1064,6 @@ Package downloads from PyPI and crates.io, without mirrors, as of 2026-12-25. Th
 - **09-13 · Vestibule 0.9.0** · The amendments lane: the six 2026-09-12 checkpoint decisions land, led by the six-lens audit's HIGH bug fix.
 - **09-13 · Viaduct 3.8.0** · the vir-gtk widget kit and the gtk4 0.11 platform
 - **09-13 · bindery-cli 0.40.0** · The plugin loads on Calibre again: the Python floor drops to 3.12
-- **09-13 · bindery-pr279-review 0.40.0** · The plugin loads on Calibre again: the Python floor drops to 3.12
-- **09-13 · bindery-release-1.26.0 0.40.0** · The plugin loads on Calibre again: the Python floor drops to 3.12
 - **09-13 · cquarry 1.21.0** · The two blitz candidates with live demand
 - **09-13 · cquarry 1.20.1** · The six-lens audit's write-path findings
 - **09-13 · deadbeef-cui 1.3.4** · Fixed the crash when confirming the "Configure Facets" dialog (issue #1).
@@ -1335,14 +1085,6 @@ Package downloads from PyPI and crates.io, without mirrors, as of 2026-12-25. Th
 - **09-12 · bindery-cli 0.38.0** · Phase 16: package-structure repairs
 - **09-12 · bindery-cli 0.37.0** · The Bindery Repair Calibre plugin (Phase 3)
 - **09-12 · bindery-cli 0.36.0** · The completeness spot-check: `audit completeness` (Phase 15)
-- **09-12 · bindery-pr279-review 0.39.0** · The cover-wiring repair (`--fix-cover`) and the executed rulings
-- **09-12 · bindery-pr279-review 0.38.0** · Phase 16: package-structure repairs
-- **09-12 · bindery-pr279-review 0.37.0** · The Bindery Repair Calibre plugin (Phase 3)
-- **09-12 · bindery-pr279-review 0.36.0** · The completeness spot-check: `audit completeness` (Phase 15)
-- **09-12 · bindery-release-1.26.0 0.39.0** · The cover-wiring repair (`--fix-cover`) and the executed rulings
-- **09-12 · bindery-release-1.26.0 0.38.0** · Phase 16: package-structure repairs
-- **09-12 · bindery-release-1.26.0 0.37.0** · The Bindery Repair Calibre plugin (Phase 3)
-- **09-12 · bindery-release-1.26.0 0.36.0** · The completeness spot-check: `audit completeness` (Phase 15)
 - **09-12 · cquarry 1.20.0** · The last two promotion candidates, figured out
 - **09-12 · cquarry 1.19.0** · The approved promotion candidates: the four loop-closers
 - **09-12 · cquarry 1.18.0** · Phase 13: the upstream comparison (FTS reads, search honesty, write completions)
@@ -1380,22 +1122,12 @@ Package downloads from PyPI and crates.io, without mirrors, as of 2026-12-25. Th
 - **09-10 · bindery-cli 0.34.0** · Brandon's three calls: partial books are trouble, the contract reconciled, the daemon decision informed
 - **09-10 · bindery-cli 0.33.0** · Phase 14 hardening: the apply path, the audit, and the safety contract's tests
 - **09-10 · bindery-cli 0.32.0** · The four Bug Reports fixes (2026-09-08 sweep) and the anchored-attribute cluster
-- **09-10 · bindery-pr279-review 0.35.0** · The epubcheck daemon, reconciled: oracle-identical counts at ~15x the speed
-- **09-10 · bindery-pr279-review 0.34.0** · Brandon's three calls: partial books are trouble, the contract reconciled, the daemon decision informed
-- **09-10 · bindery-pr279-review 0.33.0** · Phase 14 hardening: the apply path, the audit, and the safety contract's tests
-- **09-10 · bindery-pr279-review 0.32.0** · The four Bug Reports fixes (2026-09-08 sweep) and the anchored-attribute cluster
-- **09-10 · bindery-release-1.26.0 0.35.0** · The epubcheck daemon, reconciled: oracle-identical counts at ~15x the speed
-- **09-10 · bindery-release-1.26.0 0.34.0** · Brandon's three calls: partial books are trouble, the contract reconciled, the daemon decision informed
-- **09-10 · bindery-release-1.26.0 0.33.0** · Phase 14 hardening: the apply path, the audit, and the safety contract's tests
-- **09-10 · bindery-release-1.26.0 0.32.0** · The four Bug Reports fixes (2026-09-08 sweep) and the anchored-attribute cluster
 - **09-10 · vir-gtk 1.2.0** · Phase 2 continues: the managed stylesheet lifecycle and the forced-palette subtree override.
 - **09-09 · CalibreQuarry 3.33.0** · Batch B: the run verbs and the write path (Phase 18)
 - **09-09 · CalibreQuarry 3.32.0** · The four P0s from the deep-dive backlog (Phase 18, batch A)
 - **09-09 · CalibreQuarry 3.31.0** · Cascade: cquarry 1.17 adoption
 - **09-09 · Hermitage 1.8.2** · Cascade: cquarry 1.17 adoption
 - **09-09 · bindery-cli 0.31.0** · Cascade: install through cquarry 1.17's set_format
-- **09-09 · bindery-pr279-review 0.31.0** · Cascade: install through cquarry 1.17's set_format
-- **09-09 · bindery-release-1.26.0 0.31.0** · Cascade: install through cquarry 1.17's set_format
 - **09-09 · cquarry 1.17.0** · The approved promotion candidates
 - **09-09 · cquarry 1.16.1** · Tests and docs hygiene (the sweep's Batch C)
 - **09-09 · cquarry 1.16.0** · Search parity: the upstream-fidelity batch
@@ -1453,10 +1185,6 @@ Package downloads from PyPI and crates.io, without mirrors, as of 2026-12-25. Th
 - **09-06 · Viaduct 3.7.4** · vir-gtk adoption records and the blitz record repairs
 - **09-06 · bindery-cli 0.30.0** · Phase 8 stretch: concurrent sweep workers
 - **09-06 · bindery-cli 0.29.0** · Phase 13: machine-readable audit and the acquisition run slices
-- **09-06 · bindery-pr279-review 0.30.0** · Phase 8 stretch: concurrent sweep workers
-- **09-06 · bindery-pr279-review 0.29.0** · Phase 13: machine-readable audit and the acquisition run slices
-- **09-06 · bindery-release-1.26.0 0.30.0** · Phase 8 stretch: concurrent sweep workers
-- **09-06 · bindery-release-1.26.0 0.29.0** · Phase 13: machine-readable audit and the acquisition run slices
 - **09-06 · cquarry 1.14.0** · `add_book`: the creation path
 - **09-06 · cquarry 1.13.0** · Write-module conveniences for set operations
 - **09-06 · cquarry 1.12.0** · genre_distribution: genre shares for the whole library
@@ -1496,8 +1224,6 @@ Package downloads from PyPI and crates.io, without mirrors, as of 2026-12-25. Th
 - **09-05 · Hearth 0.13.22** · The 2026-09-04 workspace audit found seven doc-drift facts in Hearth; this commit is their disposition, and no engine code changed.
 - **09-05 · Viaduct 1.6.0** · Stable
 - **09-05 · bindery-cli 0.28.0** · Phase 12: repairs for the top epubcheck error codes
-- **09-05 · bindery-pr279-review 0.28.0** · Phase 12: repairs for the top epubcheck error codes
-- **09-05 · bindery-release-1.26.0 0.28.0** · Phase 12: repairs for the top epubcheck error codes
 - **09-04 · Atrium 0.72.1** · Consumer wave: vir-gtk 1.0.3 + vir-search 1.4.0 adopted.
 - **09-04 · Atrium 0.72.0** · the vault stops losing things, and narrow tiles get usable
 - **09-04 · Atrium 0.71.1** · the note-body serif resolves on fresh installs
@@ -1562,16 +1288,6 @@ Package downloads from PyPI and crates.io, without mirrors, as of 2026-12-25. Th
 - **09-02 · bindery-cli 0.25.0** · Phase 10: OPF/NCX edge cases (--fix-page-map)
 - **09-02 · bindery-cli 0.24.0** · Phase 11: native format installation (the calibredb subprocess is gone)
 - **09-02 · bindery-cli 0.23.1** · Fixed: `bindery library --install-to-calibre` crashed swapping repaired files back into the library.
-- **09-02 · bindery-pr279-review 0.27.0** · RSC-005 verdict, part two: --downgrade-epub3-tags
-- **09-02 · bindery-pr279-review 0.26.0** · RSC-005 verdict, part one: --strip-epub3-attrs
-- **09-02 · bindery-pr279-review 0.25.0** · Phase 10: OPF/NCX edge cases (--fix-page-map)
-- **09-02 · bindery-pr279-review 0.24.0** · Phase 11: native format installation (the calibredb subprocess is gone)
-- **09-02 · bindery-pr279-review 0.23.1** · Fixed: `bindery library --install-to-calibre` crashed swapping repaired files back into the library.
-- **09-02 · bindery-release-1.26.0 0.27.0** · RSC-005 verdict, part two: --downgrade-epub3-tags
-- **09-02 · bindery-release-1.26.0 0.26.0** · RSC-005 verdict, part one: --strip-epub3-attrs
-- **09-02 · bindery-release-1.26.0 0.25.0** · Phase 10: OPF/NCX edge cases (--fix-page-map)
-- **09-02 · bindery-release-1.26.0 0.24.0** · Phase 11: native format installation (the calibredb subprocess is gone)
-- **09-02 · bindery-release-1.26.0 0.23.1** · Fixed: `bindery library --install-to-calibre` crashed swapping repaired files back into the library.
 - **09-02 · cquarry 1.9.0** · Custom-column lookup parity (the read side catches up to the write side)
 
 #### August 2026
@@ -1588,26 +1304,12 @@ Package downloads from PyPI and crates.io, without mirrors, as of 2026-12-25. Th
 - **08-30 · bindery-cli 0.21.0** · Phase 7: the monolithic analyzer
 - **08-30 · bindery-cli 0.20.0** · cquarry 1.8 adoption (Phase 9 sync)
 - **08-30 · bindery-cli 0.19.2** · Fixed: `bindery audit --id` was unreachable from the CLI.
-- **08-30 · bindery-pr279-review 0.23.0** · Phase 8: batch-scoped sweeps + spine-integrity reporting
-- **08-30 · bindery-pr279-review 0.22.0** · Phase 9: archive-integrity reporting in audit
-- **08-30 · bindery-pr279-review 0.21.0** · Phase 7: the monolithic analyzer
-- **08-30 · bindery-pr279-review 0.20.0** · cquarry 1.8 adoption (Phase 9 sync)
-- **08-30 · bindery-pr279-review 0.19.2** · Fixed: `bindery audit --id` was unreachable from the CLI.
-- **08-30 · bindery-release-1.26.0 0.23.0** · Phase 8: batch-scoped sweeps + spine-integrity reporting
-- **08-30 · bindery-release-1.26.0 0.22.0** · Phase 9: archive-integrity reporting in audit
-- **08-30 · bindery-release-1.26.0 0.21.0** · Phase 7: the monolithic analyzer
-- **08-30 · bindery-release-1.26.0 0.20.0** · cquarry 1.8 adoption (Phase 9 sync)
-- **08-30 · bindery-release-1.26.0 0.19.2** · Fixed: `bindery audit --id` was unreachable from the CLI.
 - **08-30 · cquarry 1.8.0** · Phase 9: the approved full mine (composed reads, integrity, analytics)
 - **08-30 · cquarry 1.7.1** · `WritableCalibreDB.transaction()` restored as an exact alias of `batch()`.
 - **08-28 · CalibreQuarry 3.23.0** · Feature
 - **08-28 · CalibreQuarry 3.22.0** · Upgrade
 - **08-28 · bindery-cli 0.19.1** · Dependency bump (deliberate pin move).
 - **08-28 · bindery-cli 0.19.0** · Phase 4 complete: full cquarry integration
-- **08-28 · bindery-pr279-review 0.19.1** · Dependency bump (deliberate pin move).
-- **08-28 · bindery-pr279-review 0.19.0** · Phase 4 complete: full cquarry integration
-- **08-28 · bindery-release-1.26.0 0.19.1** · Dependency bump (deliberate pin move).
-- **08-28 · bindery-release-1.26.0 0.19.0** · Phase 4 complete: full cquarry integration
 - **08-28 · cquarry 1.7.0** · Phase 8: write-path completeness
 - **08-28 · cquarry 1.6.1** · Bug sweep & hardening
 - **08-28 · lattice-music 4.17.0** · Refactor
@@ -1623,8 +1325,6 @@ Package downloads from PyPI and crates.io, without mirrors, as of 2026-12-25. Th
 - **08-26 · Hermitage 1.5.0** · cquarry 1.4.0 Adoption
 - **08-26 · Hermitage 1.4.0** · cquarry 1.3.0 Adoption
 - **08-26 · bindery-cli 0.18.1** · cquarry 1.2 adoption: audit tagging now actually reaches the write path, and tagged books regenerate their OPFs.
-- **08-26 · bindery-pr279-review 0.18.1** · cquarry 1.2 adoption: audit tagging now actually reaches the write path, and tagged books regenerate their OPFs.
-- **08-26 · bindery-release-1.26.0 0.18.1** · cquarry 1.2 adoption: audit tagging now actually reaches the write path, and tagged books regenerate their OPFs.
 - **08-26 · cquarry 1.6.0** · Completeness mining: every table, view, and query shape (Phase 6+)
 - **08-26 · cquarry 1.5.0** · Write-side expansion (Phase 6)
 - **08-26 · cquarry 1.4.0** · Read-side coverage (Phase 6, batch 2)
@@ -1638,10 +1338,6 @@ Package downloads from PyPI and crates.io, without mirrors, as of 2026-12-25. Th
 - **08-25 · Hermitage 1.3.0** · cquarry 1.1.0 Adoption
 - **08-25 · bindery-cli 0.18.0** · cquarry 1.1 adoption: canonical format-path resolution and an opt-in tagging pass.
 - **08-25 · bindery-cli 0.17.0** · The default repair pass is well-formedness only again.
-- **08-25 · bindery-pr279-review 0.18.0** · cquarry 1.1 adoption: canonical format-path resolution and an opt-in tagging pass.
-- **08-25 · bindery-pr279-review 0.17.0** · The default repair pass is well-formedness only again.
-- **08-25 · bindery-release-1.26.0 0.18.0** · cquarry 1.1 adoption: canonical format-path resolution and an opt-in tagging pass.
-- **08-25 · bindery-release-1.26.0 0.17.0** · The default repair pass is well-formedness only again.
 - **08-25 · cquarry 1.2.0** · Write-path correctness (Phase 6)
 - **08-25 · cquarry 1.1.1** · Fix
 - **08-25 · cquarry 1.1.0** · Search parity (Phase 4; now actually true)
@@ -1657,12 +1353,6 @@ Package downloads from PyPI and crates.io, without mirrors, as of 2026-12-25. Th
 - **08-24 · bindery-cli 0.16.3** · Fix
 - **08-24 · bindery-cli 0.16.2** · Replaced local `ui.py` module with standardized `vir-tui` package.
 - **08-24 · bindery-cli 0.16.1** · Build: Cleaned up orphaned scratch files to resolve strict ruff linting failures.
-- **08-24 · bindery-pr279-review 0.16.3** · Fix
-- **08-24 · bindery-pr279-review 0.16.2** · Replaced local `ui.py` module with standardized `vir-tui` package.
-- **08-24 · bindery-pr279-review 0.16.1** · Build: Cleaned up orphaned scratch files to resolve strict ruff linting failures.
-- **08-24 · bindery-release-1.26.0 0.16.3** · Fix
-- **08-24 · bindery-release-1.26.0 0.16.2** · Replaced local `ui.py` module with standardized `vir-tui` package.
-- **08-24 · bindery-release-1.26.0 0.16.1** · Build: Cleaned up orphaned scratch files to resolve strict ruff linting failures.
 - **08-24 · cquarry 1.0.3** · Fix
 - **08-24 · cquarry 1.0.2** · Build: Configured pyproject.toml to ignore strict ruff lints blocking the CI pipeline.
 - **08-24 · lattice-music 4.16.0** · Refactor
@@ -1683,10 +1373,6 @@ Package downloads from PyPI and crates.io, without mirrors, as of 2026-12-25. Th
 - **08-23 · Viaduct 3.3.1** · Build: chore: format source code to fix CI
 - **08-23 · bindery-cli 0.16.0** · Core Upgrades
 - **08-23 · bindery-cli 0.15.0** · Integrated EPUB Auditing (`bindery audit`): Successfully absorbed the external `audit_epub` codebase directly into bindery-cli as a native subcommand.
-- **08-23 · bindery-pr279-review 0.16.0** · Core Upgrades
-- **08-23 · bindery-pr279-review 0.15.0** · Integrated EPUB Auditing (`bindery audit`): Successfully absorbed the external `audit_epub` codebase directly into bindery-cli as a native subcommand.
-- **08-23 · bindery-release-1.26.0 0.16.0** · Core Upgrades
-- **08-23 · bindery-release-1.26.0 0.15.0** · Integrated EPUB Auditing (`bindery audit`): Successfully absorbed the external `audit_epub` codebase directly into bindery-cli as a native subcommand.
 - **08-23 · cquarry 1.0.1** · Lazy-Loaded Comments & Custom Columns: `db.py` no longer eagerly loads the `comments` HTML payloads or large custom column tables into memory when building the search view.
 - **08-23 · cquarry 1.0.0** · Extract & Launch
 - **08-23 · lattice-music 4.15.0** · TUI Extraction (`vir-tui`): The generic CLI/curses interface has been extracted into a shared library, `vir-tui`.
@@ -1701,18 +1387,6 @@ Package downloads from PyPI and crates.io, without mirrors, as of 2026-12-25. Th
 - **08-22 · bindery-cli 0.12.2** · CLI Help Upgrade: Explicitly surfaced the `--install-to-calibre` option on the root `bindery --help` menu by creating a dedicated `library-specific integration` argparse group.
 - **08-22 · bindery-cli 0.12.1** · CLI Help Formatting: Restructured the root `bindery --help` menu to natively render the shared fix flags as a properly aligned `argparse` table, matching the clean visual style of the subcommands and other portfolio tools.
 - **08-22 · bindery-cli 0.12.0** · Oceanstrip Merged: Fully incorporated the `oceanstrip` standalone tool directly into bindery-cli's primary pipeline.
-- **08-22 · bindery-pr279-review 0.14.0** · Supplementary Phase Structural Repairs: Integrated six highly targeted regex-based transforms to resolve the most common markup-level EPUB errors across the library, all safely guarded by the EPUBCheck gate: - **Duplicate NCX `playOrder`:** Safely rewrites duplicated playOrder attributes sequentially.
-- **08-22 · bindery-pr279-review 0.13.0** · Structural Changes
-- **08-22 · bindery-pr279-review 0.12.3** · UI Upgrade: Integrated `tqdm` progress bars directly into the core `bindery library` command, providing a real-time visual progress bar and ETA during the long-running sweep and candidate-processing phases.
-- **08-22 · bindery-pr279-review 0.12.2** · CLI Help Upgrade: Explicitly surfaced the `--install-to-calibre` option on the root `bindery --help` menu by creating a dedicated `library-specific integration` argparse group.
-- **08-22 · bindery-pr279-review 0.12.1** · CLI Help Formatting: Restructured the root `bindery --help` menu to natively render the shared fix flags as a properly aligned `argparse` table, matching the clean visual style of the subcommands and other portfolio tools.
-- **08-22 · bindery-pr279-review 0.12.0** · Oceanstrip Merged: Fully incorporated the `oceanstrip` standalone tool directly into bindery-cli's primary pipeline.
-- **08-22 · bindery-release-1.26.0 0.14.0** · Supplementary Phase Structural Repairs: Integrated six highly targeted regex-based transforms to resolve the most common markup-level EPUB errors across the library, all safely guarded by the EPUBCheck gate: - **Duplicate NCX `playOrder`:** Safely rewrites duplicated playOrder attributes sequentially.
-- **08-22 · bindery-release-1.26.0 0.13.0** · Structural Changes
-- **08-22 · bindery-release-1.26.0 0.12.3** · UI Upgrade: Integrated `tqdm` progress bars directly into the core `bindery library` command, providing a real-time visual progress bar and ETA during the long-running sweep and candidate-processing phases.
-- **08-22 · bindery-release-1.26.0 0.12.2** · CLI Help Upgrade: Explicitly surfaced the `--install-to-calibre` option on the root `bindery --help` menu by creating a dedicated `library-specific integration` argparse group.
-- **08-22 · bindery-release-1.26.0 0.12.1** · CLI Help Formatting: Restructured the root `bindery --help` menu to natively render the shared fix flags as a properly aligned `argparse` table, matching the clean visual style of the subcommands and other portfolio tools.
-- **08-22 · bindery-release-1.26.0 0.12.0** · Oceanstrip Merged: Fully incorporated the `oceanstrip` standalone tool directly into bindery-cli's primary pipeline.
 - **08-22 · vir-gtk 1.0.0** · Initial Extraction and Release
 - **08-21 · Hearthfall 0.13.0** · TUI Rebuild: `tui/app.py` has been completely replaced with a responsive Textual UI built around the new `ChronicleEntry` spine.
 - **08-21 · Hearthfall 0.12.0** · The Chronicle Backend (Sub-project 3, Slice 1).
@@ -1720,10 +1394,6 @@ Package downloads from PyPI and crates.io, without mirrors, as of 2026-12-25. Th
 - **08-21 · Hermitage 1.0.0** · 1.0 Milestone and Stable Release
 - **08-21 · bindery-cli 0.11.0** · `--strip-broken-tags`
 - **08-21 · bindery-cli 0.10.3** · UI Upgrade: CLI scripts now feature rich terminal output with ANSI formatting, `tqdm` progress bars, and clear summary blocks.
-- **08-21 · bindery-pr279-review 0.11.0** · `--strip-broken-tags`
-- **08-21 · bindery-pr279-review 0.10.3** · UI Upgrade: CLI scripts now feature rich terminal output with ANSI formatting, `tqdm` progress bars, and clear summary blocks.
-- **08-21 · bindery-release-1.26.0 0.11.0** · `--strip-broken-tags`
-- **08-21 · bindery-release-1.26.0 0.10.3** · UI Upgrade: CLI scripts now feature rich terminal output with ANSI formatting, `tqdm` progress bars, and clear summary blocks.
 - **08-21 · lattice-music 4.14.0** · `cleaner.py` now supports an `--all` flag to run all normalization passes concurrently.
 - **08-21 · lattice-music** · flac2opus.py v1.0.0
 - **08-21 · lattice-music** · slipcover.py v1.1.0
@@ -1758,10 +1428,6 @@ Package downloads from PyPI and crates.io, without mirrors, as of 2026-12-25. Th
 - **08-09 · Hermitage 0.18.1** · Secondary Windows Report the Right `app_id`
 - **08-09 · bindery-cli 0.10.2** · Repairing the same book twice now produces identical bytes.
 - **08-09 · bindery-cli 0.10.1** · A maintenance sweep, plus the roadmap decision recorded below.
-- **08-09 · bindery-pr279-review 0.10.2** · Repairing the same book twice now produces identical bytes.
-- **08-09 · bindery-pr279-review 0.10.1** · A maintenance sweep, plus the roadmap decision recorded below.
-- **08-09 · bindery-release-1.26.0 0.10.2** · Repairing the same book twice now produces identical bytes.
-- **08-09 · bindery-release-1.26.0 0.10.1** · A maintenance sweep, plus the roadmap decision recorded below.
 - **08-09 · kanagawa-dragon-nvim-emacs 0.1.4** · Roadmap correction, no theme change.
 - **08-09 · lattice-music 4.11.0** · Second full-repo sweep on top of v4.10.2 (suite 487 to 520). One fix corrects a defect that made report values non-reproducible between runs, and one performance finding reverses a long-standing default; both are called out first.
 - **08-09 · lattice-music** · apestrip.py v1.2.0
@@ -1779,8 +1445,6 @@ Package downloads from PyPI and crates.io, without mirrors, as of 2026-12-25. Th
 - **08-08 · Carrel 0.9.1** · Reader-theme fix, found during the Phase 5 sign-off read.
 - **08-08 · Hearthfall 0.1.1** · The allocation stops being a guess.
 - **08-08 · bindery-cli 0.10.0** · Locale hardening for the epubcheck wrapper (roadmap 5.2, the last open Phase 5 item).
-- **08-08 · bindery-pr279-review 0.10.0** · Locale hardening for the epubcheck wrapper (roadmap 5.2, the last open Phase 5 item).
-- **08-08 · bindery-release-1.26.0 0.10.0** · Locale hardening for the epubcheck wrapper (roadmap 5.2, the last open Phase 5 item).
 - **08-08 · kanagawa-dragon-nvim-emacs 0.1.3** · Tests only; no face or palette change.
 - **08-08 · raindrop-cli 0.4.0** · `rd open <id>...` opens raindrops in your browser.
 - **08-07 · CalibreQuarry 3.8.1** · A full-repository bug, maintenance, and documentation sweep: the package, all seven companion scripts, the tests, and every doc.
@@ -1883,8 +1547,6 @@ Package downloads from PyPI and crates.io, without mirrors, as of 2026-12-25. Th
 - **07-09 · Catagotchi 0.9.3** · Legacy Prestige, endless ladders & puzzle rework
 - **07-09 · Colophon 1.1.0** · Plug in the Kindle and the numbers are already right.
 - **07-09 · bindery-cli 0.9.0** · Two new fixes, born from a Dan Brown import batch whose books opened fine but carried 89 and 225 epubcheck errors.
-- **07-09 · bindery-pr279-review 0.9.0** · Two new fixes, born from a Dan Brown import batch whose books opened fine but carried 89 and 225 epubcheck errors.
-- **07-09 · bindery-release-1.26.0 0.9.0** · Two new fixes, born from a Dan Brown import batch whose books opened fine but carried 89 and 225 epubcheck errors.
 - **07-08 · Catagotchi 0.8** · Seasonal Events
 - **07-08 · Catagotchi 0.7** · World Map & Exploration
 - **07-08 · Catagotchi 0.6** · Crafting & Equipment
@@ -1925,12 +1587,6 @@ Package downloads from PyPI and crates.io, without mirrors, as of 2026-12-25. Th
 - **07-02 · bindery-cli 0.8.0** · New: `--escape-unknown-entities` (opt-in).
 - **07-02 · bindery-cli 0.7.0** · Phase 2 closes out: the audit workflow is now self-contained, and the mimetype fix joins the core repair set.
 - **07-02 · bindery-cli 0.6.0** · The Phase 5 audit sweep: three confirmed safety bugs fixed, packaging honesty, and a round of CLI hardening and UX. Every fix ships with a unittest regression test.
-- **07-02 · bindery-pr279-review 0.8.0** · New: `--escape-unknown-entities` (opt-in).
-- **07-02 · bindery-pr279-review 0.7.0** · Phase 2 closes out: the audit workflow is now self-contained, and the mimetype fix joins the core repair set.
-- **07-02 · bindery-pr279-review 0.6.0** · The Phase 5 audit sweep: three confirmed safety bugs fixed, packaging honesty, and a round of CLI hardening and UX. Every fix ships with a unittest regression test.
-- **07-02 · bindery-release-1.26.0 0.8.0** · New: `--escape-unknown-entities` (opt-in).
-- **07-02 · bindery-release-1.26.0 0.7.0** · Phase 2 closes out: the audit workflow is now self-contained, and the mimetype fix joins the core repair set.
-- **07-02 · bindery-release-1.26.0 0.6.0** · The Phase 5 audit sweep: three confirmed safety bugs fixed, packaging honesty, and a round of CLI hardening and UX. Every fix ships with a unittest regression test.
 - **07-02 · lattice-music 4.10.0** · The persistent-curses-screen rework: audit item T7, the last parked entry from the 2026-07-01 TUI/UX audit. Purely a lifecycle change; no menu, prompt, or mode behavior differs.
 - **07-02 · lattice-music 4.9.0** · TUI parity and UX release, closing the 2026-07-01 audit's T1 to T6 (T7, the persistent-curses-screen rework, stays deliberately parked). One deliberate behavior change is called out below.
 - **07-02 · lattice-music** · cleaner.py v1.3.3
@@ -1985,8 +1641,6 @@ Package downloads from PyPI and crates.io, without mirrors, as of 2026-12-25. Th
 - **06-15 · lattice-music** · apestrip.py v1.0.0
 - **06-14 · CalibreQuarry 3.0.2** · `scripts/audit_epub_pagenumbers.py`: find print page numbers baked into EPUB body text.
 - **06-14 · bindery-cli 0.5.0** · New: `--strip-pagination` (opt-in, lossy).
-- **06-14 · bindery-pr279-review 0.5.0** · New: `--strip-pagination` (opt-in, lossy).
-- **06-14 · bindery-release-1.26.0 0.5.0** · New: `--strip-pagination` (opt-in, lossy).
 - **06-12 · CalibreQuarry 3.0.1** · `scripts/spot_check.py`: randomized metadata + file-integrity audit.
 - **06-11 · Carrel 0.6.0** · Phases 5 and 6: the EPUB reader theme and the test suite.
 - **06-11 · Carrel 0.5.0** · Phase 4: Wings. The library's 31 virtual libraries (plus Unsorted) are now first-class browse sections in the web UI.
@@ -1996,24 +1650,12 @@ Package downloads from PyPI and crates.io, without mirrors, as of 2026-12-25. Th
 - **06-11 · Carrel 0.1.0** · Project scaffold.
 - **06-11 · bindery-cli 0.4.2** · EPUB 3 namespace prefixes are preserved.
 - **06-11 · bindery-cli 0.4.1** · Bugfix and cleanup sweep. No new fixes or flags; several of these close real holes in the safety contract.
-- **06-11 · bindery-pr279-review 0.4.2** · EPUB 3 namespace prefixes are preserved.
-- **06-11 · bindery-pr279-review 0.4.1** · Bugfix and cleanup sweep. No new fixes or flags; several of these close real holes in the safety contract.
-- **06-11 · bindery-release-1.26.0 0.4.2** · EPUB 3 namespace prefixes are preserved.
-- **06-11 · bindery-release-1.26.0 0.4.1** · Bugfix and cleanup sweep. No new fixes or flags; several of these close real holes in the safety contract.
 - **06-10 · lattice-music 4.8.1** · Bugfix release from a full code review; no new features.
 - **06-10 · opends** · dialog-extract v0.7.1, gpl-asm v0.8.1
 - **06-09 · bindery-cli 0.4.0** · New `--strip-bad-attrs`.
 - **06-09 · bindery-cli 0.3.0** · New `--reserialize` (structural repair).
 - **06-09 · bindery-cli 0.2.0** · Hardened `self_close_void`.
 - **06-09 · bindery-cli 0.1.0** · First release. A focused EPUB repair tool, sibling to oceanstrip, born from auditing a 3713-book Calibre library where 38 books carried fatal parse errors.
-- **06-09 · bindery-pr279-review 0.4.0** · New `--strip-bad-attrs`.
-- **06-09 · bindery-pr279-review 0.3.0** · New `--reserialize` (structural repair).
-- **06-09 · bindery-pr279-review 0.2.0** · Hardened `self_close_void`.
-- **06-09 · bindery-pr279-review 0.1.0** · First release. A focused EPUB repair tool, sibling to oceanstrip, born from auditing a 3713-book Calibre library where 38 books carried fatal parse errors.
-- **06-09 · bindery-release-1.26.0 0.4.0** · New `--strip-bad-attrs`.
-- **06-09 · bindery-release-1.26.0 0.3.0** · New `--reserialize` (structural repair).
-- **06-09 · bindery-release-1.26.0 0.2.0** · Hardened `self_close_void`.
-- **06-09 · bindery-release-1.26.0 0.1.0** · First release. A focused EPUB repair tool, sibling to oceanstrip, born from auditing a 3713-book Calibre library where 38 books carried fatal parse errors.
 - **06-01 · lattice-music** · genre_foldermap.py v1.2.0
 - **06-01 · lattice-music** · replaygain.py v1.1.1
 - **06-01 · lattice-music 4.8.0** · Feature: ReplayGain audit (`--auditReplayGain`).
@@ -2333,14 +1975,12 @@ commits that are not this workspace's work.
 | VirInvictus.github.io | 0 | 0 | 0 | 0 | 0 | 0 | - |
 | annals | 13 | 13 | 0 | 0 | 0 | 0 | 0 |
 | bindery-cli | 192 | 192 | 0 | 0 | 0 | 0 | 0 |
-| bindery-pr279-review | 178 | 178 | 0 | 0 | 0 | 0 | 14 |
-| bindery-release-1.26.0 | 179 | 179 | 0 | 0 | 0 | 0 | 13 |
 | bindery-web | 1 | 0 | 0 | 0 | 1 | 0 | 0 |
 | bindery-windows | 1 | 0 | 0 | 0 | 1 | 0 | 0 |
 | calibrequarry-windows | 1 | 0 | 0 | 0 | 1 | 0 | 0 |
 | commonplace-windows | 1 | 0 | 0 | 0 | 1 | 0 | 0 |
 | cquarry | 114 | 114 | 0 | 0 | 0 | 0 | 0 |
-| cquarry-plugins | 45 | 26 | 18 | 0 | 1 | 0 | 0 |
+| cquarry-plugins | 46 | 27 | 18 | 0 | 1 | 0 | 0 |
 | crash-course | 19 | 19 | 0 | 0 | 0 | 0 | 0 |
 | dead-reckoning-bookend-preset | 0 | 0 | 0 | 0 | 0 | 0 | - |
 | deadbeef-cui | 43 | 0 | 10 | 0 | 33 | 0 | 0 |
@@ -2837,39 +2477,6 @@ disagree.
 - 0.6.11 (2026-11-05)
 - 0.6.10 (2026-11-05)
 - 0.6.0 (2026-11-05)
-
-#### bindery-pr279-review
-
-- v1.32.3 (2026-12-26)
-- v1.32.2 (2026-12-26)
-- v1.32.1 (2026-12-26)
-- v1.32.0 (2026-12-26)
-- v1.31.0 (2026-12-26)
-- v1.30.0 (2026-12-26)
-- v1.29.0 (2026-12-26)
-- v1.28.0 (2026-12-26)
-- v1.27.0 (2026-12-26)
-- v1.26.4 (2026-12-26)
-- v1.26.3 (2026-12-26)
-- v1.26.2 (2026-12-26)
-- v1.26.1 (2026-12-26)
-- v1.26.0 (2026-12-24)
-
-#### bindery-release-1.26.0
-
-- v1.32.3 (2026-12-26)
-- v1.32.2 (2026-12-26)
-- v1.32.1 (2026-12-26)
-- v1.32.0 (2026-12-26)
-- v1.31.0 (2026-12-26)
-- v1.30.0 (2026-12-26)
-- v1.29.0 (2026-12-26)
-- v1.28.0 (2026-12-26)
-- v1.27.0 (2026-12-26)
-- v1.26.4 (2026-12-26)
-- v1.26.3 (2026-12-26)
-- v1.26.2 (2026-12-26)
-- v1.26.1 (2026-12-26)
 
 #### dragon-agents
 
