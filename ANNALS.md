@@ -8,25 +8,25 @@ remain canonical; this file is a projection, reproducible with
 
 ## The shape of the work
 
-- **53 repositories tracked · 2,471 releases recorded · 7,092 commits, authored by Brandon LaRocque**
-- Span: 2025-08-10 to 2026-12-25
-- This month (2026-12): 508 releases across 21 repos · 864 commits
+- **53 repositories tracked · 2,513 releases recorded · 7,135 commits, authored by Brandon LaRocque**
+- Span: 2025-08-10 to 2026-12-26
+- This month (2026-12): 550 releases across 21 repos · 907 commits
 
 | Repository | What it is | Releases | Latest | Last release | Commits | Active since |
 |---|---|---:|---|---|---:|---|
-| [CalibreQuarry](https://github.com/VirInvictus/CalibreQuarry) | CLI toolkit over Calibre's metadata.db: catalogs, stats, audits, parity search, and a pre-import curation screen. | 227 | 4.31.1 | 2026-12-22 | 546 | 2026-03-27 |
-| [bindery-cli](https://github.com/VirInvictus/bindery-cli) | CLI that repairs broken EPUBs with deterministic, epubcheck-gated fixes, atomically and in place inside a Calibre library. | 179 | 1.26.0 | 2026-12-24 | 447 | 2026-06-09 |
+| [CalibreQuarry](https://github.com/VirInvictus/CalibreQuarry) | CLI toolkit over Calibre's metadata.db: catalogs, stats, audits, parity search, and a pre-import curation screen. | 231 | 5.0.0 | 2026-12-26 | 550 | 2026-03-27 |
+| [bindery-cli](https://github.com/VirInvictus/bindery-cli) | CLI that repairs broken EPUBs with deterministic, epubcheck-gated fixes, atomically and in place inside a Calibre library. | 192 | 1.32.3 | 2026-12-26 | 473 | 2026-06-09 |
 | bindery-release-1.26.0 |  | 179 | 1.26.0 | 2026-12-24 | 446 | 2026-06-09 |
 | bindery-pr279-review |  | 178 | 1.25.7 | 2026-12-24 | 444 | 2026-06-09 |
 | [Atrium](https://github.com/VirInvictus/Atrium) | Native Linux task manager: Org-mode internals, Things 3 / OmniFocus surface, local-first SQLite. | 173 | 0.77.0 | 2026-11-17 | 368 | 2026-05-05 |
 | [Conservatory](https://github.com/VirInvictus/Conservatory) | Calibre for audio: a native library manager that owns and moves music, podcasts, and audiobooks on disk, with a libmpv player. | 173 | 0.10.11 | 2026-12-21 | 317 | 2026-05-27 |
 | [Viaduct](https://github.com/VirInvictus/Viaduct) | Linux port of NetNewsWire: local-first RSS reader, single-writer SQLite, FTS5 search, Inoreader sync. | 135 | 4.6.1 | 2026-12-20 | 300 | 2026-04-19 |
-| [lattice-music](https://github.com/VirInvictus/lattice-music) | CLI/TUI for music collections: ~30 read-only audit and visualization modes with the filesystem as source of truth; writes are explicit and opt-in. | 133 | 6.12.0 | 2026-12-18 | 378 | 2025-08-10 |
-| [cquarry](https://github.com/VirInvictus/cquarry) | Canonical read-only Calibre database layer with a faithful port of Calibre's search grammar; the opt-in write module is the one sanctioned mutation path. | 111 | 2.21.2 | 2026-12-25 | 412 | 2026-08-23 |
+| [lattice-music](https://github.com/VirInvictus/lattice-music) | CLI/TUI for music collections: ~30 read-only audit and visualization modes with the filesystem as source of truth; writes are explicit and opt-in. | 134 | 6.12.1 | 2026-12-26 | 378 | 2025-08-10 |
+| [cquarry](https://github.com/VirInvictus/cquarry) | Canonical read-only Calibre database layer with a faithful port of Calibre's search grammar; the opt-in write module is the one sanctioned mutation path. | 114 | 2.23.0 | 2026-12-26 | 415 | 2026-08-23 |
 | [Framework](https://github.com/VirInvictus/Framework) | Native GTK4 document viewer for PDF, DjVu, comics, and EPUB-class ebooks, on twin render pipelines. | 110 | 1.0.15 | 2026-12-20 | 189 | 2026-04-06 |
 | Catagotchi | Cozy cat tamagotchi wrapped around an idle empire; everything on screen is generated in code (Godot). | 106 | 4.51.2 | 2026-11-17 | 169 | 2026-07-10 |
 | Hearth | Two-player LAN digital build of A Feast for Odin on the same engine shape (private: the faithful dataset is git-ignored). | 103 | 0.13.70 | 2026-11-17 | 132 | 2026-06-14 |
-| [opends](https://github.com/VirInvictus/opends) | Open toolkit and bugfix patches for SSI's Dark Sun CRPGs: save inspectors, format extractors, disassemblers, darkfixes. | 64 | xmi2mid 0.1.2 | 2026-12-23 | 525 | 2026-05-03 |
+| [opends](https://github.com/VirInvictus/opends) | Open toolkit and bugfix patches for SSI's Dark Sun CRPGs: save inspectors, format extractors, disassemblers, darkfixes. | 85 | darkfix-ds1 0.2.0-beta.7 | 2026-12-26 | 535 | 2026-05-03 |
 | [dragon-agents](https://github.com/VirInvictus/dragon-agents) | Local ZCode plugin of twenty-three read-only research subagents: repo mapping, release audits, CI triage, markets and finance briefs. | 59 | 1.10.6 | 2026-12-22 | 100 | 2026-09-03 |
 | [Hermitage](https://github.com/VirInvictus/Hermitage) | Visually immersive GTK4 gallery browser for Calibre libraries, reading metadata.db read-only; ships a Flatpak. | 47 | 1.8.10 | 2026-12-05 | 129 | 2026-04-10 |
 | cquarry-plugins |  | 45 | 0.23.0 | 2026-12-21 | 53 | 2026-11-23 |
@@ -77,19 +77,19 @@ remain canonical; this file is a projection, reproducible with
 | 2025-12 | · | ▇ 19 |
 | 2026-01 | · | ▇ 7 |
 | 2026-03 | ▇ 1 | ▇ 13 |
-| 2026-04 | ▇▇▇▇ 66 | ▇▇▇▇▇ 373 |
-| 2026-05 | ▇▇▇▇▇▇▇▇▇▇▇ 197 | ▇▇▇▇▇▇▇ 485 |
+| 2026-04 | ▇▇▇ 66 | ▇▇▇▇▇ 373 |
+| 2026-05 | ▇▇▇▇▇▇▇▇▇▇ 197 | ▇▇▇▇▇▇▇ 485 |
 | 2026-06 | ▇▇▇ 57 | ▇▇▇ 236 |
-| 2026-07 | ▇▇▇▇▇▇▇▇▇ 162 | ▇▇▇▇▇▇▇ 487 |
-| 2026-08 | ▇▇▇▇▇▇▇▇▇▇▇▇ 216 | ▇▇▇▇▇▇▇▇▇▇▇▇▇ 944 |
-| 2026-09 | ▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇ 399 | ▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇ 1,978 |
-| 2026-10 | ▇▇▇▇▇▇▇▇▇▇▇▇▇ 236 | ▇▇▇▇▇▇▇▇▇▇▇▇▇ 924 |
-| 2026-11 | ▇▇▇▇▇▇▇▇▇▇▇▇▇▇ 248 | ▇▇▇▇▇▇▇▇▇▇ 701 |
-| 2026-12 | ▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇ 508 | ▇▇▇▇▇▇▇▇▇▇▇▇ 864 |
+| 2026-07 | ▇▇▇▇▇▇▇▇ 162 | ▇▇▇▇▇▇▇ 487 |
+| 2026-08 | ▇▇▇▇▇▇▇▇▇▇▇ 216 | ▇▇▇▇▇▇▇▇▇▇▇▇▇ 944 |
+| 2026-09 | ▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇ 399 | ▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇ 1,978 |
+| 2026-10 | ▇▇▇▇▇▇▇▇▇▇▇▇ 236 | ▇▇▇▇▇▇▇▇▇▇▇▇▇ 924 |
+| 2026-11 | ▇▇▇▇▇▇▇▇▇▇▇▇▇ 248 | ▇▇▇▇▇▇▇▇▇▇ 701 |
+| 2026-12 | ▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇ 550 | ▇▇▇▇▇▇▇▇▇▇▇▇▇ 907 |
 
 ## The languages
 
-697,839 lines of code · 27 languages · 52 repos
+711,581 lines of code · 27 languages · 52 repos
 
 Code lines measured by `tokei` over each tracked repo's tree: reference clones and fork checkouts (the `[languages]` exclude) never count, and neither do lockfiles or data formats. A snapshot of the trees as they stand, not a measure of authorship pace.
 
@@ -100,19 +100,19 @@ Code lines measured by `tokei` over each tracked repo's tree: reference clones a
 
 | Language | Share | Code lines | Repos |
 |---|---|---:|---:|
-| Python | ▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇ 52.8% | 368,553 | 27 |
-| Rust | ▇▇▇▇▇▇▇▇▇▇▇▇ 28.4% | 198,381 | 13 |
-| GDScript | ▇▇▇ 7.1% | 49,568 | 6 |
-| C | ▇▇ 4.4% | 30,541 | 2 |
-| Lua | ▇▇ 4.2% | 29,023 | 6 |
+| Python | ▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇ 53.5% | 380,474 | 27 |
+| Rust | ▇▇▇▇▇▇▇▇▇▇▇▇ 28.1% | 200,201 | 13 |
+| GDScript | ▇▇▇ 7.0% | 49,568 | 6 |
+| C | ▇▇ 4.3% | 30,541 | 2 |
+| Lua | ▇▇ 4.1% | 29,023 | 6 |
 | CSS | ▇ 0.9% | 6,255 | 6 |
 | Autoconf | ▇ 0.5% | 3,420 | 4 |
 | Emacs Lisp | ▇ 0.3% | 2,320 | 2 |
 | Ruby | ▇ 0.3% | 2,315 | 1 |
-| Shell | ▇ 0.2% | 1,348 | 12 |
+| Shell | ▇ 0.2% | 1,339 | 12 |
 | C Header | ▇ 0.2% | 1,204 | 4 |
 | SQL | ▇ 0.2% | 1,085 | 3 |
-| other | ▇ 0.5% | 3,826 | - |
+| other | ▇ 0.5% | 3,836 | - |
 
 ## Adoption
 
@@ -131,6 +131,48 @@ Package downloads from PyPI and crates.io, without mirrors, as of 2026-12-25. Th
 
 #### December 2026
 
+- **12-26 · CalibreQuarry 5.0.0** · Bind acquisition approvals and receipts to reviewed books
+- **12-26 · CalibreQuarry 4.31.4** · Preserve EPUB structure and publication identity
+- **12-26 · CalibreQuarry 4.31.3** · Reject blank write arguments and preserve intake review decisions
+- **12-26 · bindery-cli 1.32.3** · Move page cover declarations to their image
+- **12-26 · bindery-cli 1.32.2** · Keep cover declarations on the image
+- **12-26 · bindery-cli 1.32.1** · Split the audit module and unify shared helpers
+- **12-26 · bindery-cli 1.32.0** · Add bounded iterative repair
+- **12-26 · bindery-cli 1.31.0** · Expose validator codes, epubveri evidence and accessibility metadata states
+- **12-26 · bindery-cli 1.30.0** · Repair EPUB 3 landmarks, body roles and dead guide targets
+- **12-26 · bindery-cli 1.29.0** · Repair legacy EPUB 2 attributes without losing presentation
+- **12-26 · bindery-cli 1.28.0** · Repair EPUB 2 body-level inline content and nested anchors
+- **12-26 · bindery-cli 1.27.0** · Repair unclosed inline elements and bare XHTML fragments
+- **12-26 · bindery-cli 1.26.4** · Correct the manual, contracts and PyPI links
+- **12-26 · bindery-cli 1.26.3** · Balance nested span unwrapping and check sweep options up front
+- **12-26 · bindery-cli 1.26.2** · Refuse repairs on signed or contradictorily encrypted books
+- **12-26 · bindery-cli 1.26.1** · Bind library installs to the bytes that were validated
+- **12-26 · cquarry 2.23.0** · Add catalogue snapshot diffs and OPF contributor evidence
+- **12-26 · cquarry 2.22.0** · Add dependency-aware virtual library management and analytics
+- **12-26 · cquarry 2.21.3** · Verify installed wheels and repair the integration guide
+- **12-26 · lattice-music 6.12.1** · Verify exact bytes and block late collisions in flac2opus
+- **12-26 · opends darkfix-ds1 0.2.0-beta.7** · Make the final-battle edit an option
+- **12-26 · opends opends 0.2.0** · Find sibling tools and pass paths safely
+- **12-26 · opends dialog-extract 0.7.2** · Find debug builds and add a selftest
+- **12-26 · opends opcode-fuzz 0.3.2** · Find debug builds and add a selftest
+- **12-26 · opends gpl-disasm 0.11.0** · Locate every string and name requests
+- **12-26 · opends gpl-asm 0.10.3** · Fix includes and short lines
+- **12-26 · opends gpl-text 0.2.0** · Edit safely and translate in batches
+- **12-26 · opends region-render 0.10.0** · Overlay blocked tiles and triggers
+- **12-26 · opends gff-edit 0.7.0** · Keep extracted files inside the output folder
+- **12-26 · opends image-extract 0.6.0** · Keep frame order and share GIF assembly
+- **12-26 · opends font-extract 0.1.1** · Check glyph dimensions
+- **12-26 · opends ovr-carve 0.1.2** · Reject malformed maps
+- **12-26 · opends region-render 0.9.1** · Draw DS2 entities upright
+- **12-26 · opends repro 0.5.1** · Keep the overlay on paths with spaces
+- **12-26 · opends save-inspect 0.9.10** · Refuse corrupt saves and write safely
+- **12-26 · opends audio-extract 0.1.2** · Bound malformed VOC blocks
+- **12-26 · opends ovr-map 0.4.2** · Escape Ghidra scripts and check header bounds
+- **12-26 · opends atlas 0.1.2** · Fix dialog navigation
+- **12-26 · opends darkfix-ds1 0.2.0-beta.6** · Recover cleanly and choose fixes by flag
+- **12-26 · opends darkfix-ds2 0.2.0** · Match the DS1 applier
+- **12-26 · opends verify-install 0.4.0** · Report repairs truthfully and accept any filename case
+- **12-25 · CalibreQuarry 4.31.2** · Reject misplaced CLI modifiers consistently
 - **12-25 · cquarry 2.21.2** · Preserve OPF metadata and validate catalogue writes
 - **12-25 · cquarry 2.21.1** · Correct search matching and catalogue read edge cases
 - **12-25 · cquarry 2.21.0** · Verify format candidates and report write plans
@@ -2268,7 +2310,7 @@ commits that are not this workspace's work.
 | 2-kobo-style-sleepscreen-banner-prettified | 12 | 4 | 2 | 0 | 6 | 0 | 1 |
 | Atrium | 173 | 164 | 0 | 1 | 8 | 0 | 0 |
 | AudiobookTools | 6 | 6 | 0 | 0 | 0 | 0 | 0 |
-| CalibreQuarry | 227 | 227 | 0 | 0 | 0 | 0 | 0 |
+| CalibreQuarry | 231 | 231 | 0 | 0 | 0 | 0 | 0 |
 | Carrel | 20 | 20 | 0 | 0 | 0 | 0 | 0 |
 | Carrel-calibre-web | 27 | 26 | 0 | 1 | 0 | 0 | 26 |
 | Catagotchi | 106 | 106 | 0 | 0 | 0 | 0 | 0 |
@@ -2290,14 +2332,14 @@ commits that are not this workspace's work.
 | VirInvictus | 0 | 0 | 0 | 0 | 0 | 0 | - |
 | VirInvictus.github.io | 0 | 0 | 0 | 0 | 0 | 0 | - |
 | annals | 13 | 13 | 0 | 0 | 0 | 0 | 0 |
-| bindery-cli | 179 | 179 | 0 | 0 | 0 | 0 | 0 |
-| bindery-pr279-review | 178 | 178 | 0 | 0 | 0 | 0 | 1 |
-| bindery-release-1.26.0 | 179 | 179 | 0 | 0 | 0 | 0 | 0 |
+| bindery-cli | 192 | 192 | 0 | 0 | 0 | 0 | 0 |
+| bindery-pr279-review | 178 | 178 | 0 | 0 | 0 | 0 | 14 |
+| bindery-release-1.26.0 | 179 | 179 | 0 | 0 | 0 | 0 | 13 |
 | bindery-web | 1 | 0 | 0 | 0 | 1 | 0 | 0 |
 | bindery-windows | 1 | 0 | 0 | 0 | 1 | 0 | 0 |
 | calibrequarry-windows | 1 | 0 | 0 | 0 | 1 | 0 | 0 |
 | commonplace-windows | 1 | 0 | 0 | 0 | 1 | 0 | 0 |
-| cquarry | 111 | 111 | 0 | 0 | 0 | 0 | 0 |
+| cquarry | 114 | 114 | 0 | 0 | 0 | 0 | 0 |
 | cquarry-plugins | 45 | 26 | 18 | 0 | 1 | 0 | 0 |
 | crash-course | 19 | 19 | 0 | 0 | 0 | 0 | 0 |
 | dead-reckoning-bookend-preset | 0 | 0 | 0 | 0 | 0 | 0 | - |
@@ -2306,8 +2348,8 @@ commits that are not this workspace's work.
 | dragon-agents | 59 | 59 | 0 | 0 | 0 | 0 | 1 |
 | hex | 35 | 35 | 0 | 0 | 0 | 0 | 0 |
 | kanagawa-dragon-nvim-emacs | 7 | 7 | 0 | 0 | 0 | 0 | 0 |
-| lattice-music | 133 | 133 | 0 | 0 | 0 | 0 | 0 |
-| opends | 64 | 63 | 1 | 0 | 0 | 0 | 5 |
+| lattice-music | 134 | 134 | 0 | 0 | 0 | 0 | 0 |
+| opends | 85 | 84 | 1 | 0 | 0 | 0 | 5 |
 | project-void | 0 | 0 | 0 | 0 | 0 | 0 | - |
 | project-yeschef | 0 | 0 | 0 | 0 | 0 | 0 | - |
 | quire-windows | 1 | 0 | 0 | 0 | 1 | 0 | 0 |
@@ -2798,7 +2840,36 @@ disagree.
 
 #### bindery-pr279-review
 
+- v1.32.3 (2026-12-26)
+- v1.32.2 (2026-12-26)
+- v1.32.1 (2026-12-26)
+- v1.32.0 (2026-12-26)
+- v1.31.0 (2026-12-26)
+- v1.30.0 (2026-12-26)
+- v1.29.0 (2026-12-26)
+- v1.28.0 (2026-12-26)
+- v1.27.0 (2026-12-26)
+- v1.26.4 (2026-12-26)
+- v1.26.3 (2026-12-26)
+- v1.26.2 (2026-12-26)
+- v1.26.1 (2026-12-26)
 - v1.26.0 (2026-12-24)
+
+#### bindery-release-1.26.0
+
+- v1.32.3 (2026-12-26)
+- v1.32.2 (2026-12-26)
+- v1.32.1 (2026-12-26)
+- v1.32.0 (2026-12-26)
+- v1.31.0 (2026-12-26)
+- v1.30.0 (2026-12-26)
+- v1.29.0 (2026-12-26)
+- v1.28.0 (2026-12-26)
+- v1.27.0 (2026-12-26)
+- v1.26.4 (2026-12-26)
+- v1.26.3 (2026-12-26)
+- v1.26.2 (2026-12-26)
+- v1.26.1 (2026-12-26)
 
 #### dragon-agents
 
@@ -2816,6 +2887,6 @@ disagree.
 
 No `patchnotes.md`, not in `stats_only`, not excluded by name:
 
-`ARTEX`, `DarkSunTools`, `calibre_plugins`, `epub-test-books`, `pka2xml`, `playDB-CNT`, `pt-pc`, `rea`, `tt_dw`, `unhingedbot`, `yt-dlp`, `yuan-ti`
+`ARTEX`, `DarkSunTools`, `calibre_plugins`, `dotfiles`, `epub-test-books`, `pka2xml`, `playDB-CNT`, `pt-pc`, `rea`, `tt_dw`, `unhingedbot`, `yt-dlp`, `yuan-ti`
 
 Owned ones belong in `stats_only`; everything else in `exclude`.
