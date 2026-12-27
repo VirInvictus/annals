@@ -159,6 +159,10 @@ Python 3.14, standard library only. The parser contract lives in
 `spec.md`; new heading shapes get a fixture in `tests/test_parse.py`
 first.
 
+## On the site
+
+The [annals entry](https://virinvictus.github.io/codex/annals/) in the Vir Invictus software catalogue.
+
 ## License
 
 MIT. See `LICENSE`.
