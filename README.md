@@ -68,7 +68,7 @@ at `annals init`, never a silent default.
 | Section | Key | Meaning |
 |---|---|---|
 | `[workspace]` | `root` (required) | The directory containing your repos |
-| `[workspace]` | `exclude` | Directory names never read (reference clones, forks) |
+| `[workspace]` | `exclude` | Directory names never read, including any symlink alias resolving into one (reference clones, forks) |
 | `[workspace]` | `stats_only` | Owned repos without a `patchnotes.md`: commits count, no releases |
 | `[patchnotes]` | per repo | List of relative release-log paths inside a repo (default: `patchnotes.md`) |
 | `[run]` | `output` | Record path; relative resolves against the config file's directory |

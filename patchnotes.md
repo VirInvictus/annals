@@ -1,5 +1,11 @@
 # Patchnotes
 
+## v0.9.3 (2026-12-29) - Exclusion follows resolved paths through symlink aliases
+
+- Exclusion was name-based only, so a differently named symlink aimed at an excluded directory bypassed the exclude list and rendered a full dashboard row reading the excluded repo's release logs and git history under the alias name. Discovery now resolves every entry before classification and never tracks one whose real path is, or lives inside, an excluded real directory (closes #11).
+- Exclusion propagates through real directories only: an excluded name that is itself a symlink still excludes just that name, and an exclude entry resolving outside the workspace, or to the workspace root itself, propagates nothing, so no single entry can silently empty the record.
+- Tests lock the alias-of-excluded and link-into-excluded-subdirectory cases, the excluded-symlink-name contract, both confinement guard-rails, and an excluded name with no directory behind it.
+
 ## v0.9.2 (2026-12-29) - Collapse duplicate repository paths to one row
 
 - Two workspace entries resolving to the same real path (a symlink alias) used to render as two independent dashboard rows, one under each name. Discovery now collapses them to one repository: the configured name ([patchnotes]/[stats_only]) wins, then the real directory over a symlink alias, then sort order, and every dropped name is warned on stderr, so the same repository can never render twice and an alias never silently disappears (closes #10).

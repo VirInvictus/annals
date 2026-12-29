@@ -175,3 +175,75 @@ def test_chained_aliases_pair_against_the_survivor(tmp_path: Path) -> None:
     assert [r.name for r in repos] == ["c"]
     assert ignored == []
     assert sorted(duplicates) == [("a", "c"), ("b", "c")]
+
+
+def test_alias_of_excluded_repo_is_excluded(tmp_path: Path) -> None:
+    """A differently named symlink aimed at an excluded directory must not
+    render the excluded repo's row under the alias name (#11)."""
+    ws = tmp_path / "ws"
+    _release(ws, "calibre")
+    (ws / "cal").symlink_to(ws / "calibre")
+    config = _config(ws, exclude=frozenset({"calibre"}))
+    repos, ignored, duplicates = discover(config)
+    assert repos == []
+    assert ignored == []
+    assert duplicates == []
+
+
+def test_link_into_excluded_subdirectory_is_excluded(tmp_path: Path) -> None:
+    ws = tmp_path / "ws"
+    sub = ws / "calibre" / "sub"
+    sub.mkdir(parents=True)
+    (sub / "patchnotes.md").write_text("## v1.0.0 (2026-01-01)\n", encoding="utf-8")
+    (ws / "logs").symlink_to(sub)
+    config = _config(ws, exclude=frozenset({"calibre"}))
+    repos, ignored, duplicates = discover(config)
+    assert repos == []
+    assert ignored == []
+    assert duplicates == []
+
+
+def test_missing_excluded_name_leaves_discovery_untouched(tmp_path: Path) -> None:
+    ws = tmp_path / "ws"
+    _release(ws, "alpha")
+    config = _config(ws, exclude=frozenset({"ghost"}))
+    repos, ignored, duplicates = discover(config)
+    assert [r.name for r in repos] == ["alpha"]
+    assert ignored == []
+    assert duplicates == []
+
+
+def test_excluding_the_alias_name_keeps_the_real_repo(tmp_path: Path) -> None:
+    """Exclusion propagates through real directories only: naming a
+    symlink in exclude drops that name alone, never the repo it points
+    to."""
+    ws = tmp_path / "ws"
+    _release(ws, "calibre")
+    (ws / "cal").symlink_to(ws / "calibre")
+    config = _config(ws, exclude=frozenset({"cal"}))
+    repos, ignored, duplicates = discover(config)
+    assert [r.name for r in repos] == ["calibre"]
+    assert ignored == []
+    assert duplicates == []
+
+
+def test_exclude_outside_workspace_propagates_nothing(tmp_path: Path) -> None:
+    ws = tmp_path / "ws"
+    _release(ws, "alpha")
+    (ws / "all").symlink_to(tmp_path)
+    config = _config(ws, exclude=frozenset({"all"}))
+    repos, ignored, duplicates = discover(config)
+    assert [r.name for r in repos] == ["alpha"]
+    assert ignored == []
+    assert duplicates == []
+
+
+def test_exclude_of_workspace_root_propagates_nothing(tmp_path: Path) -> None:
+    ws = tmp_path / "ws"
+    _release(ws, "alpha")
+    (ws / "self").symlink_to(ws)
+    config = _config(ws, exclude=frozenset({"self"}))
+    repos, ignored, duplicates = discover(config)
+    assert [r.name for r in repos] == ["alpha"]
+    assert ignored == []
+    assert duplicates == []

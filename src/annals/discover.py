@@ -23,9 +23,14 @@ def discover(config: Config) -> tuple[list[Repo], list[str], list[tuple[str, str
     repository path).
 
     A directory with a patchnotes.md (or configured [patchnotes] paths) is a
-    release repo; a stats_only name is tracked for commit activity alone; an
-    excluded name is never read; anything else is reported as ignored so an
-    owned repo is never silently missed.
+    release repo; a stats_only name is tracked for commit activity alone;
+    anything else is reported as ignored so an owned repo is never silently
+    missed. An excluded name is never read, and neither is an entry
+    resolving into an excluded real directory (a symlink alias into it,
+    whatever its own name). An excluded name that is itself a symlink
+    excludes only that name, and exclusion never propagates from outside
+    the workspace or from the workspace root itself, so no single exclude
+    entry can empty the record.
 
     Two entries resolving to the same real path (a symlink alias) collapse
     to one repo so the record never renders the same repository twice: the
@@ -34,12 +39,31 @@ def discover(config: Config) -> tuple[list[Repo], list[str], list[tuple[str, str
     returned paired against the survivor so the caller can warn; they never
     silently disappear.
     """
+    ws_real = config.workspace.resolve()
+    excluded_paths: list[Path] = []
+    for name in config.exclude:
+        entry = config.workspace / name
+        resolved = entry.resolve()
+        # Propagate exclusion through real directories only: a symlink's
+        # own name excludes just that name, and a path resolving outside
+        # the workspace (or to the workspace root) would otherwise empty
+        # the whole record through one ancestor match.
+        if (
+            entry.is_symlink()
+            or not resolved.exists()
+            or resolved == ws_real
+            or not resolved.is_relative_to(ws_real)
+        ):
+            continue
+        excluded_paths.append(resolved)
     repos: list[Repo] = []
     ignored: list[str] = []
     for child in sorted(config.workspace.iterdir(), key=lambda p: p.name):
         if not child.is_dir() or child.name.startswith("."):
             continue
         if child.name in config.exclude:
+            continue
+        if any(child.resolve().is_relative_to(path) for path in excluded_paths):
             continue
         if child.name in config.stats_only:
             repos.append(Repo(child.name, child, has_patchnotes=False, stats_only=True))

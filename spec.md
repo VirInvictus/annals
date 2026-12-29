@@ -44,7 +44,12 @@ file's directory.
 ### Discovery
 
 Walk the `[workspace]` root one level deep. A directory in `exclude` is
-never read. A directory in `stats_only` is tracked for commit statistics
+never read, and neither is an entry that resolves into an excluded real
+directory's path (a symlink alias into it, whatever its own name); an
+excluded name that is itself a symlink excludes only that name, and
+exclusion never propagates from a path outside the workspace or from the
+workspace root itself. A directory in `stats_only` is tracked for commit
+statistics
 only. A directory configured under `[patchnotes]` (mapping a repo name
 to a non-empty list of relative paths inside that checkout; missing or
 escaping paths exit 2) or carrying a root `patchnotes.md` is a **release
