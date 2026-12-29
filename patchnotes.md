@@ -1,5 +1,10 @@
 # Patchnotes
 
+## v0.9.2 (2026-12-29) - Collapse duplicate repository paths to one row
+
+- Two workspace entries resolving to the same real path (a symlink alias) used to render as two independent dashboard rows, one under each name. Discovery now collapses them to one repository: the configured name ([patchnotes]/[stats_only]) wins, then the real directory over a symlink alias, then sort order, and every dropped name is warned on stderr, so the same repository can never render twice and an alias never silently disappears (closes #10).
+- Regression tests lock the collapse shapes (configured name, plain directory, both names configured, configured multi-log alias) and the unchanged classifications (unconfigured multi-log alias and other non-repos stay ignored, distinct directories keep both rows); spec.md's Discovery section states the contract.
+
 ## v0.9.1 (2026-12-24) - Warn about stale local release logs
 
 - Warn on stderr when commits in a repository's locally known upstream tracking ref touch a configured release log that is not yet in the checked-out branch. The checked-out files remain canonical; the warning never fetches or changes member repositories (closes #7).

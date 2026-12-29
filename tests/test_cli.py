@@ -265,6 +265,27 @@ def test_cli_stdout_end_to_end(tmp_path: Path, capsys) -> None:
     assert not (tmp_path / "site" / "patchnotes" / "feed.xml").exists()
 
 
+def test_cli_alias_collapses_to_one_row(tmp_path: Path, capsys) -> None:
+    ws = make_workspace(tmp_path)
+    (ws / "alias").symlink_to(ws / "repo-a")
+    output = tmp_path / "RECORD.md"
+    cfg = make_config(ws, output)
+
+    assert main(["--config", str(cfg), "--stdout"]) == 0
+    captured = capsys.readouterr()
+    text, summary = captured.out, captured.err
+
+    row = "| [repo-a](https://example.com/repo-a) | The first repo | 2 | 1.1.0"
+    assert text.count(row) == 1
+    assert "| alias |" not in text
+    assert (
+        "annals: warning: alias resolves to the same repository as repo-a; "
+        "collapsed to one row." in summary
+    )
+    # The alias is collapsed, not ignored; the genuine stray still is.
+    assert "ignored (no patchnotes.md, not in stats_only): stray" in summary
+
+
 def test_cli_write_then_check(tmp_path: Path, capsys) -> None:
     ws = make_workspace(tmp_path)
     output = tmp_path / "RECORD.md"

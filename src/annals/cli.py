@@ -26,7 +26,13 @@ from .render import (
 
 
 def build(config: Config) -> Record:
-    repos, ignored = discover(config)
+    repos, ignored, duplicates = discover(config)
+    for dropped, kept_name in duplicates:
+        print(
+            f"annals: warning: {dropped} resolves to the same repository as "
+            f"{kept_name}; collapsed to one row.",
+            file=sys.stderr,
+        )
     records: list[RepoRecord] = []
     for repo in repos:
         stats = repo_stats(repo.path, config.authors, config.exclude_messages)

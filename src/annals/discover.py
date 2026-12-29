@@ -17,13 +17,22 @@ class Repo:
     patchnotes_paths: tuple[Path, ...] = ()
 
 
-def discover(config: Config) -> tuple[list[Repo], list[str]]:
-    """Return (tracked repos sorted by name, ignored directory names).
+def discover(config: Config) -> tuple[list[Repo], list[str], list[tuple[str, str]]]:
+    """Return (tracked repos sorted by name, ignored directory names,
+    (dropped, kept) name pairs for entries resolving to an already kept
+    repository path).
 
     A directory with a patchnotes.md (or configured [patchnotes] paths) is a
     release repo; a stats_only name is tracked for commit activity alone; an
     excluded name is never read; anything else is reported as ignored so an
     owned repo is never silently missed.
+
+    Two entries resolving to the same real path (a symlink alias) collapse
+    to one repo so the record never renders the same repository twice: the
+    configured name ([patchnotes]/[stats_only]) wins, then the real
+    directory over a symlink alias, then sort order. The dropped names are
+    returned paired against the survivor so the caller can warn; they never
+    silently disappear.
     """
     repos: list[Repo] = []
     ignored: list[str] = []
@@ -67,4 +76,36 @@ def discover(config: Config) -> tuple[list[Repo], list[str]]:
             )
         else:
             ignored.append(child.name)
-    return repos, ignored
+    kept: list[Repo] = []
+    kept_at: dict[str, int] = {}
+    dropped_by_path: dict[str, list[str]] = {}
+    for repo in repos:
+        real = str(repo.path.resolve())
+        at = kept_at.get(real)
+        if at is None:
+            kept_at[real] = len(kept)
+            kept.append(repo)
+            continue
+        winner = kept[at]
+        if _collapse_rank(repo, config) < _collapse_rank(winner, config):
+            kept[at] = repo
+            dropped_by_path.setdefault(real, []).append(winner.name)
+        else:
+            dropped_by_path.setdefault(real, []).append(repo.name)
+    # Keep the documented name order even when a late alias displaced an
+    # earlier entry, and pair every dropped name against the survivor that
+    # actually renders.
+    kept.sort(key=lambda r: r.name)
+    duplicates = [
+        (dropped, winner.name)
+        for winner in kept
+        for dropped in dropped_by_path.get(str(winner.path.resolve()), ())
+    ]
+    return kept, ignored, duplicates
+
+
+def _collapse_rank(repo: Repo, config: Config) -> tuple[int, int, str]:
+    """Collapse preference: configured names first, real directories over
+    symlink aliases, then sort order."""
+    configured = repo.name in config.patchnotes or repo.name in config.stats_only
+    return (0 if configured else 1, 1 if repo.path.is_symlink() else 0, repo.name)

@@ -49,7 +49,12 @@ only. A directory configured under `[patchnotes]` (mapping a repo name
 to a non-empty list of relative paths inside that checkout; missing or
 escaping paths exit 2) or carrying a root `patchnotes.md` is a **release
 repo**. Anything else is reported in the run summary as ignored, never
-silently dropped. When multiple release logs are configured for one
+silently dropped. Two entries resolving to the same real path (a symlink
+alias) collapse to one repository: the
+configured name wins, then the real directory over a symlink alias, then
+sort order, and every dropped name is warned on stderr so an alias never
+renders a duplicate row and never silently disappears. When multiple
+release logs are configured for one
 repository, each file is parsed and date-resolved independently before
 combining entries newest-first, keeping component identities distinct
 across logs while counting the repository's git activity once.
