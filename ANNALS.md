@@ -8,32 +8,32 @@ remain canonical; this file is a projection, reproducible with
 
 ## The shape of the work
 
-- **51 repositories tracked · 2,398 releases recorded · 6,578 commits, authored by Brandon LaRocque**
-- Span: 2025-08-10 to 2026-12-29
-- This month (2026-12): 657 releases across 20 repos · 1,050 commits
+- **51 repositories tracked · 2,422 releases recorded · 6,646 commits, authored by Brandon LaRocque**
+- Span: 2025-08-10 to 2026-12-30
+- This month (2026-12): 681 releases across 20 repos · 1,118 commits
 
 | Repository | What it is | Releases | Latest | Last release | Commits | Active since |
 |---|---|---:|---|---|---:|---|
-| [CalibreQuarry](https://github.com/VirInvictus/CalibreQuarry) | CLI toolkit over Calibre's metadata.db: catalogs, stats, audits, parity search, and a pre-import curation screen. | 273 | 5.26.2 | 2026-12-29 | 598 | 2026-03-27 |
-| [bindery-cli](https://github.com/VirInvictus/bindery-cli) | CLI that repairs broken EPUBs with deterministic, epubcheck-gated fixes, atomically and in place inside a Calibre library. | 215 | 1.47.7 | 2026-12-29 | 523 | 2026-06-09 |
+| [CalibreQuarry](https://github.com/VirInvictus/CalibreQuarry) | CLI toolkit over Calibre's metadata.db: catalogs, stats, audits, parity search, and a pre-import curation screen. | 279 | 5.28.1 | 2026-12-30 | 607 | 2026-03-27 |
+| [bindery-cli](https://github.com/VirInvictus/bindery-cli) | CLI that repairs broken EPUBs with deterministic, epubcheck-gated fixes, atomically and in place inside a Calibre library. | 216 | 1.47.8 | 2026-12-30 | 527 | 2026-06-09 |
 | [Conservatory](https://github.com/VirInvictus/Conservatory) | Calibre for audio: a native library manager that owns and moves music, podcasts, and audiobooks on disk, with a libmpv player. | 178 | 0.13.0 | 2026-12-26 | 323 | 2026-05-27 |
 | [Atrium](https://github.com/VirInvictus/Atrium) | Native Linux task manager: Org-mode internals, Things 3 / OmniFocus surface, local-first SQLite. | 173 | 0.77.0 | 2026-11-17 | 369 | 2026-05-05 |
-| [cquarry](https://github.com/VirInvictus/cquarry) | Canonical read-only Calibre database layer with a faithful port of Calibre's search grammar; the opt-in write module is the one sanctioned mutation path. | 145 | 3.14.0 | 2026-12-29 | 452 | 2026-08-23 |
+| [cquarry](https://github.com/VirInvictus/cquarry) | Canonical read-only Calibre database layer with a faithful port of Calibre's search grammar; the opt-in write module is the one sanctioned mutation path. | 157 | 3.15.0 | 2026-12-30 | 496 | 2026-08-23 |
 | [Viaduct](https://github.com/VirInvictus/Viaduct) | Linux port of NetNewsWire: local-first RSS reader, single-writer SQLite, FTS5 search, Inoreader sync. | 137 | 4.6.3 | 2026-12-28 | 305 | 2026-04-19 |
 | [lattice-music](https://github.com/VirInvictus/lattice-music) | CLI/TUI for music collections: ~30 read-only audit and visualization modes with the filesystem as source of truth; writes are explicit and opt-in. | 137 | 6.14.1 | 2026-12-27 | 383 | 2025-08-10 |
+| [opends](https://github.com/VirInvictus/opends) | Open toolkit and bugfix patches for SSI's Dark Sun CRPGs: save inspectors, format extractors, disassemblers, darkfixes. | 112 | opcode-fuzz 0.3.3 | 2026-12-30 | 557 | 2026-05-03 |
 | [Framework](https://github.com/VirInvictus/Framework) | Native GTK4 document viewer for PDF, DjVu, comics, and EPUB-class ebooks, on twin render pipelines. | 110 | 1.0.15 | 2026-12-20 | 190 | 2026-04-06 |
-| [opends](https://github.com/VirInvictus/opends) | Open toolkit and bugfix patches for SSI's Dark Sun CRPGs: save inspectors, format extractors, disassemblers, darkfixes. | 110 | darkfix-ds1 0.2.0-beta.9 | 2026-12-29 | 551 | 2026-05-03 |
 | Catagotchi | Cozy cat tamagotchi wrapped around an idle empire; everything on screen is generated in code (Godot). | 106 | 4.51.2 | 2026-11-17 | 169 | 2026-07-10 |
 | Hearth | Two-player LAN digital build of A Feast for Odin on the same engine shape (private: the faithful dataset is git-ignored). | 103 | 0.13.70 | 2026-11-17 | 132 | 2026-06-14 |
-| cquarry-plugins |  | 91 | 0.42.1 | 2026-12-29 | 109 | 2026-11-23 |
+| cquarry-plugins |  | 92 | 0.42.2 | 2026-12-30 | 110 | 2026-11-23 |
 | [dragon-agents](https://github.com/VirInvictus/dragon-agents) | Local ZCode plugin of twenty-three read-only research subagents: repo mapping, release audits, CI triage, markets and finance briefs. | 70 | 1.11.2 | 2026-12-29 | 113 | 2026-09-03 |
 | [Hermitage](https://github.com/VirInvictus/Hermitage) | Visually immersive GTK4 gallery browser for Calibre libraries, reading metadata.db read-only; ships a Flatpak. | 48 | 1.9.0 | 2026-12-28 | 130 | 2026-04-10 |
 | [Quire](https://github.com/VirInvictus/Quire) | Soulver-style notepad calculator for Linux: plain-text sheets where prose and expressions share the page and answers fill a results column. | 47 | 1.13.0 | 2026-12-29 | 149 | 2026-10-05 |
 | [deadbeef-cui](https://github.com/VirInvictus/deadbeef-cui) | Faceted library-browser plugin for DeaDBeeF in the Columns UI style, on medialib and scriptable presets. | 43 | 2.2.1 | 2026-10-22 | 202 | 2026-04-09 |
 | [Colophon](https://github.com/VirInvictus/Colophon) | GTK4 statistics viewer for KOReader reading logs; imports a copy of statistics.sqlite3, Cairo charts. | 37 | 2.7.0 | 2026-12-27 | 113 | 2026-07-03 |
+| [vir-tui](https://github.com/VirInvictus/vir-tui) | TUI primitive library (curses menus, prompts, progress, mouse plus type-to-filter) powering the Python CLI toolchain. | 36 | 2.14.5 | 2026-12-30 | 95 | 2026-08-23 |
 | [Hearthfall](https://github.com/VirInvictus/Hearthfall) | Grimdark clan-survival terminal game: stdlib-only engine, single seeded RNG, Textual TUI. | 35 | 0.28.0 | 2026-09-15 | 91 | 2026-07-19 |
 | hex |  | 35 | 0.23.0 | 2026-11-09 | 111 | 2026-11-04 |
-| [vir-tui](https://github.com/VirInvictus/vir-tui) | TUI primitive library (curses menus, prompts, progress, mouse plus type-to-filter) powering the Python CLI toolchain. | 34 | 2.14.3 | 2026-12-29 | 91 | 2026-08-23 |
 | [Carrel-calibre-web](https://github.com/VirInvictus/Carrel-calibre-web) | Fork of calibre-web carrying Carrel's code: single-user, database attached read-only, reads through cquarry. | 29 | 0.6.54 | 2026-12-28 | 139 | 2026-06-11 |
 | Commonplace |  | 28 | 0.16.0 | 2026-12-29 | 68 | 2026-11-17 |
 | Haveli | Two-player LAN digital build of Jaipur on a content-agnostic deterministic engine (private: the faithful dataset is git-ignored). | 28 | 1.2.0 | 2026-09-15 | 66 | 2026-06-15 |
@@ -78,28 +78,28 @@ remain canonical; this file is a projection, reproducible with
 | 2026-04 | ▇▇▇ 66 | ▇▇▇▇▇▇ 373 |
 | 2026-05 | ▇▇▇▇▇▇▇▇ 197 | ▇▇▇▇▇▇▇▇ 485 |
 | 2026-06 | ▇▇ 43 | ▇▇▇▇ 216 |
-| 2026-07 | ▇▇▇▇▇▇▇ 154 | ▇▇▇▇▇▇▇▇ 475 |
+| 2026-07 | ▇▇▇▇▇▇ 154 | ▇▇▇▇▇▇▇▇ 475 |
 | 2026-08 | ▇▇▇▇▇▇▇ 164 | ▇▇▇▇▇▇▇▇▇▇▇▇▇ 766 |
-| 2026-09 | ▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇ 349 | ▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇ 1,712 |
+| 2026-09 | ▇▇▇▇▇▇▇▇▇▇▇▇▇▇ 349 | ▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇ 1,712 |
 | 2026-10 | ▇▇▇▇▇▇▇▇ 194 | ▇▇▇▇▇▇▇▇▇▇▇▇▇▇ 826 |
 | 2026-11 | ▇▇▇▇▇▇▇▇ 192 | ▇▇▇▇▇▇▇▇▇ 575 |
-| 2026-12 | ▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇ 657 | ▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇ 1,050 |
+| 2026-12 | ▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇ 681 | ▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇ 1,118 |
 
 ## The languages
 
-742,081 lines of code · 27 languages · 50 repos
+745,344 lines of code · 27 languages · 50 repos
 
 Code lines measured by `tokei` over each tracked repo's tree: reference clones and fork checkouts (the `[languages]` exclude) never count, and neither do lockfiles or data formats. A snapshot of the trees as they stand, not a measure of authorship pace.
 
 ```
 ████████████████████▓▓▓▓▓▓▓▓▓▓▓▓▒▒▒░░···
-█ Python 51%  ▓ Rust 30%  ▒ GDScript 7%  ░ C 4%  · other 8%
+█ Python 52%  ▓ Rust 30%  ▒ GDScript 7%  ░ C 4%  · other 8%
 ```
 
 | Language | Share | Code lines | Repos |
 |---|---|---:|---:|
-| Python | ▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇ 51.3% | 380,712 | 26 |
-| Rust | ▇▇▇▇▇▇▇▇▇▇▇▇▇ 30.2% | 224,336 | 13 |
+| Python | ▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇ 51.5% | 383,982 | 26 |
+| Rust | ▇▇▇▇▇▇▇▇▇▇▇▇▇ 30.1% | 224,336 | 13 |
 | GDScript | ▇▇▇ 6.7% | 49,568 | 6 |
 | C | ▇▇ 4.1% | 30,541 | 2 |
 | Lua | ▇▇ 3.9% | 29,028 | 6 |
@@ -108,20 +108,20 @@ Code lines measured by `tokei` over each tracked repo's tree: reference clones a
 | Autoconf | ▇ 0.5% | 3,420 | 4 |
 | Emacs Lisp | ▇ 0.3% | 2,320 | 2 |
 | Ruby | ▇ 0.3% | 2,315 | 1 |
-| Shell | ▇ 0.3% | 2,257 | 12 |
+| Shell | ▇ 0.3% | 2,250 | 12 |
 | C Header | ▇ 0.2% | 1,204 | 4 |
 | other | ▇ 0.7% | 4,859 | - |
 
 ## Adoption
 
-Package downloads from PyPI and crates.io, without mirrors, as of 2026-12-29. The cache refreshes nightly via `scripts/fetch-adoption`.
+Package downloads from PyPI and crates.io, without mirrors, as of 2026-12-30. The cache refreshes nightly via `scripts/fetch-adoption`.
 
 | Package | Registry | 7 days | 30 days | 3 months | Lifetime |
 |---|---|---:|---:|---:|---:|
-| [bindery-cli](https://pypi.org/project/bindery-cli/) | PyPI | 4,038 | 11,556 | 17,075 | 19,524 |
-| [lattice-music](https://pypi.org/project/lattice-music/) | PyPI | 523 | 2,415 | 3,803 | 4,791 |
-| [calibrequarry](https://pypi.org/project/calibrequarry/) | PyPI | 4,841 | 13,198 | 21,368 | 24,657 |
-| [cquarry](https://pypi.org/project/cquarry/) | PyPI | 4,948 | 11,677 | 14,202 | 16,745 |
+| [bindery-cli](https://pypi.org/project/bindery-cli/) | PyPI | 3,952 | 11,744 | 17,262 | 19,753 |
+| [lattice-music](https://pypi.org/project/lattice-music/) | PyPI | 532 | 2,457 | 3,847 | 4,835 |
+| [calibrequarry](https://pypi.org/project/calibrequarry/) | PyPI | 5,029 | 13,609 | 21,798 | 25,092 |
+| [cquarry](https://pypi.org/project/cquarry/) | PyPI | 5,540 | 12,513 | 15,055 | 17,600 |
 
 ## The record
 
@@ -129,6 +129,26 @@ Package downloads from PyPI and crates.io, without mirrors, as of 2026-12-29. Th
 
 #### December 2026
 
+- **12-30 · CalibreQuarry 5.28.1** · Report notes snapshot refusals from the previews
+- **12-30 · CalibreQuarry 5.28.0** · Raise the floors and adopt the cquarry 3.14 surfaces
+- **12-30 · CalibreQuarry 5.27.1** · Close the httpfetch DNS-rebinding window
+- **12-30 · CalibreQuarry 5.27.0** · Keep phase 3 resumable and surface intake failure causes
+- **12-30 · CalibreQuarry 5.26.4** · Correct, fill and regroup the guides
+- **12-30 · bindery-cli 1.47.8** · Bring the documentation up to date
+- **12-30 · cquarry 3.15.0** · Add EPUB CFI tools and KOReader fingerprints
+- **12-30 · cquarry 3.14.11** · Simplify deferred writes and reduce repeated catalogue work
+- **12-30 · cquarry 3.14.10** · Normalize read-side book IDs and strengthen regression coverage
+- **12-30 · cquarry 3.14.9** · Verify preservation receipts and repair evidence exports
+- **12-30 · cquarry 3.14.8** · Keep transaction recovery and write previews consistent
+- **12-30 · cquarry 3.14.7** · Contain sidecar and version-store paths and clean up release titles
+- **12-30 · cquarry 3.14.6** · Ignore EPUB quality workspace directories in disk checks (#490
+- **12-30 · cquarry 3.14.5** · Documentation and package page refresh (#438, #439, #449, #450
+- **12-30 · cquarry 3.14.4** · Preserve committed books and correct read-side results (#442, #444
+- **12-30 · cquarry-plugins 0.42.2** · Correct the docs against the code
+- **12-30 · opends opcode-fuzz 0.3.3** · Correct the help texts
+- **12-30 · opends darkfix-ds1 0.2.0-beta.10** · Works with only Python
+- **12-30 · vir-tui 2.14.5** · Bring the documentation up to date
+- **12-29 · CalibreQuarry 5.26.3** · Refuse conflicting plugin selectors
 - **12-29 · CalibreQuarry 5.26.2** · Robust refusals across the read and write seams
 - **12-29 · CalibreQuarry 5.26.1** · Data-safety refusals in run status, audit drm, and run merge
 - **12-29 · CalibreQuarry 5.26.0** · Merge missing metadata, rename tags in a set and summarize searches
@@ -158,6 +178,9 @@ Package downloads from PyPI and crates.io, without mirrors, as of 2026-12-29. Th
 - **12-29 · bindery-cli 1.47.4** · Keep repaired attributes, scripts, and stylesheets well-formed
 - **12-29 · bindery-cli 1.47.3** · Refuse report overwrites and empty recovery selectors
 - **12-29 · bindery-cli 1.47.2** · Correct inspection anchors and chapter spans
+- **12-29 · cquarry 3.14.3** · Normalize checked dates and harden snapshots/templates (#467
+- **12-29 · cquarry 3.14.2** · Nested transactions, citations, search, restoration and disk checks
+- **12-29 · cquarry 3.14.1** · Correct series merge numbering (#461
 - **12-29 · cquarry 3.14.0** · Integrity, interop, and the docs reconciliation (#389, #390-#393, #415-#417, #419-#420, #422
 - **12-29 · cquarry 3.13.10** · Internal hygiene cuts and shared-helper reuse (#395, #421, #422
 - **12-29 · cquarry 3.13.9** · Containment, recovery, and read-side audit fixes (#387, #407-#410, #412-#413
@@ -193,6 +216,7 @@ Package downloads from PyPI and crates.io, without mirrors, as of 2026-12-29. Th
 - **12-29 · opends gpl-disasm 0.12.0** · Correct request names, entry points and script exits
 - **12-29 · opends gpl-text 0.3.0** · Allow shorter strings on request
 - **12-29 · opends gff-edit 0.8.0** · Write files safely and replace chunks in one pass
+- **12-29 · vir-tui 2.14.4** · Validate graphics arguments before terminal checks
 - **12-29 · vir-tui 2.14.3** · Preserve review queue order and fallback scope
 - **12-29 · vir-tui 2.14.2** · Keep rich-text panels within their frame
 - **12-28 · CalibreQuarry 5.23.0** · The quality report's CSV export and pagination (#374
@@ -2193,7 +2217,7 @@ commits that are not this workspace's work.
 | 2-kobo-style-sleepscreen-banner-prettified | 12 | 4 | 2 | 0 | 6 | 0 | 1 |
 | Atrium | 173 | 164 | 0 | 1 | 8 | 0 | 0 |
 | AudiobookTools | 6 | 6 | 0 | 0 | 0 | 0 | 0 |
-| CalibreQuarry | 273 | 273 | 0 | 0 | 0 | 0 | 2 |
+| CalibreQuarry | 279 | 279 | 0 | 0 | 0 | 0 | 2 |
 | Carrel | 20 | 20 | 0 | 0 | 0 | 0 | 0 |
 | Carrel-calibre-web | 29 | 28 | 0 | 1 | 0 | 0 | 26 |
 | Catagotchi | 106 | 106 | 0 | 0 | 0 | 0 | 0 |
@@ -2215,13 +2239,13 @@ commits that are not this workspace's work.
 | VirInvictus | 0 | 0 | 0 | 0 | 0 | 0 | - |
 | VirInvictus.github.io | 0 | 0 | 0 | 0 | 0 | 0 | - |
 | annals | 15 | 15 | 0 | 0 | 0 | 0 | 0 |
-| bindery-cli | 215 | 215 | 0 | 0 | 0 | 0 | 0 |
+| bindery-cli | 216 | 216 | 0 | 0 | 0 | 0 | 0 |
 | bindery-web | 1 | 0 | 0 | 0 | 1 | 0 | 0 |
 | bindery-windows | 1 | 0 | 0 | 0 | 1 | 0 | 0 |
 | calibrequarry-windows | 1 | 0 | 0 | 0 | 1 | 0 | 0 |
 | commonplace-windows | 1 | 0 | 0 | 0 | 1 | 0 | 0 |
-| cquarry | 145 | 145 | 0 | 0 | 0 | 0 | 0 |
-| cquarry-plugins | 91 | 72 | 18 | 0 | 1 | 0 | 0 |
+| cquarry | 157 | 157 | 0 | 0 | 0 | 0 | 0 |
+| cquarry-plugins | 92 | 73 | 18 | 0 | 1 | 0 | 0 |
 | crash-course | 19 | 19 | 0 | 0 | 0 | 0 | 0 |
 | dead-reckoning-bookend-preset | 0 | 0 | 0 | 0 | 0 | 0 | - |
 | deadbeef-cui | 43 | 0 | 10 | 0 | 33 | 0 | 0 |
@@ -2230,7 +2254,7 @@ commits that are not this workspace's work.
 | hex | 35 | 35 | 0 | 0 | 0 | 0 | 0 |
 | kanagawa-dragon-nvim-emacs | 7 | 7 | 0 | 0 | 0 | 0 | 0 |
 | lattice-music | 137 | 137 | 0 | 0 | 0 | 0 | 0 |
-| opends | 110 | 109 | 1 | 0 | 0 | 0 | 5 |
+| opends | 112 | 111 | 1 | 0 | 0 | 0 | 5 |
 | project-void | 0 | 0 | 0 | 0 | 0 | 0 | - |
 | project-yeschef | 0 | 0 | 0 | 0 | 0 | 0 | - |
 | quire-windows | 1 | 0 | 0 | 0 | 1 | 0 | 0 |
@@ -2238,7 +2262,7 @@ commits that are not this workspace's work.
 | saforums.koplugin | 9 | 0 | 8 | 0 | 1 | 0 | 0 |
 | vir-gtk | 13 | 13 | 0 | 0 | 0 | 0 | 0 |
 | vir-search | 12 | 12 | 0 | 0 | 0 | 0 | 0 |
-| vir-tui | 34 | 34 | 0 | 0 | 0 | 0 | 0 |
+| vir-tui | 36 | 36 | 0 | 0 | 0 | 0 | 0 |
 | whisker-street | 12 | 12 | 0 | 0 | 0 | 0 | 0 |
 
 ### Undated records
