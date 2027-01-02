@@ -8,16 +8,16 @@ remain canonical; this file is a projection, reproducible with
 
 ## The shape of the work
 
-- **51 repositories tracked · 2,565 releases recorded · 6,844 commits, authored by Brandon LaRocque**
+- **51 repositories tracked · 2,570 releases recorded · 6,853 commits, authored by Brandon LaRocque**
 - Span: 2025-08-10 to 2027-01-02
-- This month (2027-01): 97 releases across 13 repos · 140 commits
+- This month (2027-01): 102 releases across 13 repos · 149 commits
 
 | Repository | What it is | Releases | Latest | Last release | Commits | Active since |
 |---|---|---:|---|---|---:|---|
 | [CalibreQuarry](https://github.com/VirInvictus/CalibreQuarry) | CLI toolkit over Calibre's metadata.db: catalogs, stats, audits, parity search, and a pre-import curation screen. | 294 | 5.35.3 | 2027-01-02 | 624 | 2026-03-27 |
-| [bindery-cli](https://github.com/VirInvictus/bindery-cli) | CLI that repairs broken EPUBs with deterministic, epubcheck-gated fixes, atomically and in place inside a Calibre library. | 233 | 1.57.0 | 2027-01-02 | 562 | 2026-06-09 |
+| [bindery-cli](https://github.com/VirInvictus/bindery-cli) | CLI that repairs broken EPUBs with deterministic, epubcheck-gated fixes, atomically and in place inside a Calibre library. | 234 | 1.58.0 | 2027-01-02 | 563 | 2026-06-09 |
+| [cquarry](https://github.com/VirInvictus/cquarry) | Canonical read-only Calibre database layer with a faithful port of Calibre's search grammar; the opt-in write module is the one sanctioned mutation path. | 181 | 3.24.0 | 2027-01-02 | 569 | 2026-08-23 |
 | [Conservatory](https://github.com/VirInvictus/Conservatory) | Calibre for audio: a native library manager that owns and moves music, podcasts, and audiobooks on disk, with a libmpv player. | 178 | 0.13.0 | 2026-12-26 | 323 | 2026-05-27 |
-| [cquarry](https://github.com/VirInvictus/cquarry) | Canonical read-only Calibre database layer with a faithful port of Calibre's search grammar; the opt-in write module is the one sanctioned mutation path. | 177 | 3.23.2 | 2027-01-02 | 561 | 2026-08-23 |
 | [Atrium](https://github.com/VirInvictus/Atrium) | Native Linux task manager: Org-mode internals, Things 3 / OmniFocus surface, local-first SQLite. | 173 | 0.77.0 | 2026-11-17 | 369 | 2026-05-05 |
 | [opends](https://github.com/VirInvictus/opends) | Open toolkit and bugfix patches for SSI's Dark Sun CRPGs: save inspectors, format extractors, disassemblers, darkfixes. | 141 | atlas 0.3.0 | 2027-01-01 | 565 | 2026-05-03 |
 | [lattice-music](https://github.com/VirInvictus/lattice-music) | CLI/TUI for music collections: ~30 read-only audit and visualization modes with the filesystem as source of truth; writes are explicit and opt-in. | 138 | 6.14.2 | 2027-01-01 | 384 | 2025-08-10 |
@@ -84,11 +84,11 @@ remain canonical; this file is a projection, reproducible with
 | 2026-10 | ▇▇▇▇▇▇▇ 194 | ▇▇▇▇▇▇▇▇▇▇▇▇▇▇ 826 |
 | 2026-11 | ▇▇▇▇▇▇▇ 192 | ▇▇▇▇▇▇▇▇▇ 575 |
 | 2026-12 | ▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇ 728 | ▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇ 1,176 |
-| 2027-01 | ▇▇▇▇ 97 | ▇▇ 140 |
+| 2027-01 | ▇▇▇▇ 102 | ▇▇ 149 |
 
 ## The languages
 
-778,433 lines of code · 27 languages · 50 repos
+779,810 lines of code · 27 languages · 50 repos
 
 Code lines measured by `tokei` over each tracked repo's tree: reference clones and fork checkouts (the `[languages]` exclude) never count, and neither do lockfiles or data formats. A snapshot of the trees as they stand, not a measure of authorship pace.
 
@@ -99,11 +99,11 @@ Code lines measured by `tokei` over each tracked repo's tree: reference clones a
 
 | Language | Share | Code lines | Repos |
 |---|---|---:|---:|
-| Python | ▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇ 52.9% | 411,492 | 27 |
+| Python | ▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇ 52.9% | 412,869 | 27 |
 | Rust | ▇▇▇▇▇▇▇▇▇▇▇▇ 28.9% | 225,214 | 13 |
 | GDScript | ▇▇▇ 6.4% | 49,589 | 6 |
 | C | ▇▇ 4.1% | 31,837 | 2 |
-| Lua | ▇▇ 4.1% | 31,574 | 6 |
+| Lua | ▇▇ 4.0% | 31,574 | 6 |
 | CSS | ▇ 0.9% | 6,690 | 7 |
 | JavaScript | ▇ 0.6% | 5,015 | 2 |
 | Autoconf | ▇ 0.4% | 3,455 | 4 |
@@ -132,6 +132,7 @@ Package downloads from PyPI and crates.io, without mirrors, as of 2027-01-01. Th
 
 - **01-02 · CalibreQuarry 5.35.3** · Fix acquisition evidence, resume and reconcile recovery
 - **01-02 · CalibreQuarry 5.35.2** · Load approved plugin source and reject invalid conversion formats
+- **01-02 · bindery-cli 1.58.0** · Recover readable content from damaged EPUB files
 - **01-02 · bindery-cli 1.57.0** · Review and approve repairs in the terminal
 - **01-02 · bindery-cli 1.56.0** · Describe every command's effects and results for programs
 - **01-02 · bindery-cli 1.55.0** · Compare how pages look before and after an edit
@@ -141,6 +142,10 @@ Package downloads from PyPI and crates.io, without mirrors, as of 2027-01-01. Th
 - **01-02 · bindery-cli 1.51.0** · Restore, reorder and merge chapters from a reviewed plan
 - **01-02 · bindery-cli 1.50.1** · Test the review commands against a shared set of sample books
 - **01-02 · bindery-cli 1.50.0** · Preserve navigation landmark names when repairing EPUB 3
+- **01-02 · cquarry 3.24.0** · Move versions between the repository and BagIt bags
+- **01-02 · cquarry 3.23.5** · Read only the selected books, and tidy internals
+- **01-02 · cquarry 3.23.4** · Fix merge previews, CFI ranges, and quiet wrong answers
+- **01-02 · cquarry 3.23.3** · Keep file changes inside one book's folder
 - **01-02 · cquarry 3.23.2** · Return clear errors for invalid annotation note text
 - **01-02 · cquarry 3.23.1** · Validate BagIt 0.97 metadata and verification options
 - **01-02 · cquarry 3.23.0** · Explain integrity findings, merge conflicts, and bag inventories
@@ -2388,12 +2393,12 @@ commits that are not this workspace's work.
 | VirInvictus | 0 | 0 | 0 | 0 | 0 | 0 | - |
 | VirInvictus.github.io | 0 | 0 | 0 | 0 | 0 | 0 | - |
 | annals | 15 | 15 | 0 | 0 | 0 | 0 | 0 |
-| bindery-cli | 233 | 233 | 0 | 0 | 0 | 0 | 0 |
+| bindery-cli | 234 | 234 | 0 | 0 | 0 | 0 | 0 |
 | bindery-web | 1 | 0 | 0 | 0 | 1 | 0 | 0 |
 | bindery-windows | 1 | 0 | 0 | 0 | 1 | 0 | 0 |
 | calibrequarry-windows | 1 | 0 | 0 | 0 | 1 | 0 | 0 |
 | commonplace-windows | 1 | 0 | 0 | 0 | 1 | 0 | 0 |
-| cquarry | 177 | 177 | 0 | 0 | 0 | 0 | 0 |
+| cquarry | 181 | 181 | 0 | 0 | 0 | 0 | 0 |
 | cquarry-plugins | 98 | 79 | 18 | 0 | 1 | 0 | 0 |
 | crash-course | 19 | 19 | 0 | 0 | 0 | 0 | 0 |
 | dead-reckoning-bookend-preset | 0 | 0 | 0 | 0 | 0 | 0 | - |
