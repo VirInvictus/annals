@@ -5,7 +5,7 @@ build-backend = "hatchling.build"
 [project]
 name = "annals"
 version = "0.9.3"
-description = "Workspace work-record generator: renders a directory of repos' patchnotes and git history into one ANNALS.md dashboard and timeline."
+description = "Generate a reproducible portfolio dashboard and release timeline from Git history and repository patchnotes, with language and package-adoption metrics plus Jekyll and Atom output."
 readme = "README.md"
 requires-python = ">=3.14"
 license = "MIT"
