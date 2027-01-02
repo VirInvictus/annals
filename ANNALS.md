@@ -8,14 +8,14 @@ remain canonical; this file is a projection, reproducible with
 
 ## The shape of the work
 
-- **51 repositories tracked · 2,570 releases recorded · 6,853 commits, authored by Brandon LaRocque**
+- **51 repositories tracked · 2,570 releases recorded · 6,862 commits, authored by Brandon LaRocque**
 - Span: 2025-08-10 to 2027-01-02
-- This month (2027-01): 102 releases across 13 repos · 149 commits
+- This month (2027-01): 102 releases across 13 repos · 158 commits
 
 | Repository | What it is | Releases | Latest | Last release | Commits | Active since |
 |---|---|---:|---|---|---:|---|
 | [CalibreQuarry](https://github.com/VirInvictus/CalibreQuarry) | CLI toolkit over Calibre's metadata.db: catalogs, stats, audits, parity search, and a pre-import curation screen. | 294 | 5.35.3 | 2027-01-02 | 624 | 2026-03-27 |
-| [bindery-cli](https://github.com/VirInvictus/bindery-cli) | CLI that repairs broken EPUBs with deterministic, epubcheck-gated fixes, atomically and in place inside a Calibre library. | 234 | 1.58.0 | 2027-01-02 | 563 | 2026-06-09 |
+| [bindery-cli](https://github.com/VirInvictus/bindery-cli) | CLI that repairs broken EPUBs with deterministic, epubcheck-gated fixes, atomically and in place inside a Calibre library. | 234 | 1.58.0 | 2027-01-02 | 572 | 2026-06-09 |
 | [cquarry](https://github.com/VirInvictus/cquarry) | Canonical read-only Calibre database layer with a faithful port of Calibre's search grammar; the opt-in write module is the one sanctioned mutation path. | 181 | 3.24.0 | 2027-01-02 | 569 | 2026-08-23 |
 | [Conservatory](https://github.com/VirInvictus/Conservatory) | Calibre for audio: a native library manager that owns and moves music, podcasts, and audiobooks on disk, with a libmpv player. | 178 | 0.13.0 | 2026-12-26 | 323 | 2026-05-27 |
 | [Atrium](https://github.com/VirInvictus/Atrium) | Native Linux task manager: Org-mode internals, Things 3 / OmniFocus surface, local-first SQLite. | 173 | 0.77.0 | 2026-11-17 | 369 | 2026-05-05 |
@@ -84,7 +84,7 @@ remain canonical; this file is a projection, reproducible with
 | 2026-10 | ▇▇▇▇▇▇▇ 194 | ▇▇▇▇▇▇▇▇▇▇▇▇▇▇ 826 |
 | 2026-11 | ▇▇▇▇▇▇▇ 192 | ▇▇▇▇▇▇▇▇▇ 575 |
 | 2026-12 | ▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇ 728 | ▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇ 1,176 |
-| 2027-01 | ▇▇▇▇ 102 | ▇▇ 149 |
+| 2027-01 | ▇▇▇▇ 102 | ▇▇▇ 158 |
 
 ## The languages
 
